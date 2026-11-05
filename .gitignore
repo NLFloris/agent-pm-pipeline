@@ -28,3 +28,6 @@ results/**/*.tmp
 
 # the sandboxes that run_maf.py leaves behind
 results/local_maf/*/
+
+experiments/explore_object_centric/
+results/judge/hybrid/
