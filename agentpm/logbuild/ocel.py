@@ -65,12 +65,19 @@ _LOGICAL_BOUND = 10_000_000_000
 _LOGICAL_BASE = datetime(2000, 1, 1, tzinfo=timezone.utc)
 
 
-def _event_time(ts: int) -> str:
-    """OCEL needs a datetime; a logical time becomes seconds on a fixed clock,
-    so that events issued together keep an identical time in the log."""
+def event_datetime(ts: int) -> datetime:
+    """The time of an event in a log: a logical time becomes seconds on a fixed
+    clock, epoch milliseconds stay clock time. Events issued together share a
+    logical time and therefore keep an identical time in the log. The XES export
+    uses the same function, so both logs give an event the same time."""
     if ts < _LOGICAL_BOUND:
-        return (_LOGICAL_BASE + timedelta(seconds=ts)).isoformat()
-    return _ms_to_iso(ts)
+        return _LOGICAL_BASE + timedelta(seconds=ts)
+    return datetime.fromtimestamp(ts / 1000, tz=timezone.utc)
+
+
+def _event_time(ts: int) -> str:
+    """OCEL needs a datetime, as ISO 8601 text."""
+    return event_datetime(ts).isoformat()
 
 
 def _val(v: Any) -> Any:

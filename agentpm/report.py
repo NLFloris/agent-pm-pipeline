@@ -124,7 +124,7 @@ def source_checks(traces: list[Trace], ocel: dict[str, Any], ocel_again: dict[st
     if s["steps_with_more_than_one_event"]:
         out.append(("info", f"{s['steps_with_more_than_one_event']} turns hold several tool calls issued together "
                             f"(largest {s['largest_step']}, in {s['traces_with_concurrency']} runs). They share a "
-                            "timestamp; flat logs and pm4py serialise them anyway."))
+                            "timestamp in both logs; pm4py serialises them anyway."))
     else:
         overlap = 0
         for t in traces:
@@ -253,11 +253,8 @@ def pm4py_outputs(traces: list[Trace], out: str, noise: float, say=print) -> Opt
     except ImportError:
         say("pm4py is not installed: no XES file and no mined models")
         return None
-    from datetime import datetime, timedelta, timezone
-    base = datetime(2000, 1, 1, tzinfo=timezone.utc)
-    rows = [{"case:concept:name": t.case_id, "concept:name": e.activity,
-             "time:timestamp": base + timedelta(seconds=i), "org:resource": e.resource}
-            for t in traces for i, e in enumerate(t.ordered())]
+    from .logbuild.xes import to_rows
+    rows = to_rows(traces)          # steps kept as identical times, plus step and position
     if not rows:
         return "pm4py: nothing to mine"
     log = pm4py.format_dataframe(pd.DataFrame(rows), case_id="case:concept:name",

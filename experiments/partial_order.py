@@ -3,29 +3,34 @@
     python experiments/partial_order.py --data ~/Downloads --out results
 
 The canonical trace keeps the partial order: tool calls a model issued in one
-turn share a timestamp. The object-centric log keeps it too. This script asks
-whether the discovery algorithms respect it, on tau2-bench airline, tool events
-only. Four directly-follows graphs are built from the same 200 runs:
+turn share a timestamp. Both logs keep it too, the XES export as identical
+times plus a step attribute and the OCEL 2.0 log as identical times. This
+script asks whether the discovery algorithms respect it, on tau2-bench airline,
+tool events only. Four directly-follows graphs are built from the same 200 runs:
 
   flat (pipeline)       consecutive pairs over the serialisation
   partial (pipeline)    pairs from one step to the next; concurrent events
                         never follow each other
-  pm4py DFG             pm4py.discover_dfg on a flat log whose timestamps carry
-                        the ties
-  pm4py OC-DFG          pm4py.discover_ocdfg on the OCEL 2.0 log, run object
+  pm4py DFG             pm4py.discover_dfg on the pipeline's XES file, read back
+  pm4py OC-DFG          pm4py.discover_ocdfg on the OCEL 2.0 file, read back,
+                        run object
 
 If an algorithm serialises, its edge multiset equals the flat one and it counts
 every within-turn pair as a succession. The output says which of the four do.
+It then counts the ties in the two files as pm4py reads them, and repeats both
+pm4py graphs on the same runs with the listing reversed inside every step: an
+algorithm that used the steps would return the same graph, one that follows the
+listing returns the flat graph of the reversed runs.
 """
 from __future__ import annotations
 
 import argparse
-import collections
+import dataclasses
+import json
 import os
 import sys
-from datetime import datetime, timedelta, timezone
+import tempfile
 
-import pandas as pd
 import pm4py
 
 from agentpm.analysis.discovery import (concurrency_summary, concurrent_pairs,
@@ -33,35 +38,61 @@ from agentpm.analysis.discovery import (concurrency_summary, concurrent_pairs,
 from agentpm.ingest import tau2
 from agentpm.logbuild.objects import BUILTIN
 from agentpm.logbuild.ocel import build_ocel_from_traces
+from agentpm.logbuild.xes import to_pm4py_eventlog
 from agentpm.model import Trace
 from data_dir import DATA   # noqa: E402
 
 MESSAGES = {"assistant_message", "user_message"}
-BASE = datetime(2000, 1, 1, tzinfo=timezone.utc)
 
 
 def tool_only(traces):
     return [Trace(t.case_id, [e for e in t.events if e.activity not in MESSAGES], t.outcome) for t in traces]
 
 
-def pm4py_flat_dfg(traces):
-    rows = []
+def reverse_within_steps(traces):
+    """The same runs, listed with the events of every step in reverse order."""
+    out = []
     for t in traces:
-        for pos, e in enumerate(t.ordered()):
-            rows.append({"case:concept:name": t.case_id, "concept:name": e.activity,
-                         "time:timestamp": BASE + timedelta(seconds=e.timestamp),   # ties kept
-                         "org:resource": e.resource, "pos": pos})
-    df = pm4py.format_dataframe(pd.DataFrame(rows), case_id="case:concept:name",
-                                activity_key="concept:name", timestamp_key="time:timestamp")
-    dfg, _, _ = pm4py.discover_dfg(df)
+        events = [e for step in t.steps() for e in reversed(step)]
+        out.append(Trace(t.case_id, [dataclasses.replace(e, sequence=i) for i, e in enumerate(events)], t.outcome))
+    return out
+
+
+def write_xes(traces, path):
+    pm4py.write_xes(to_pm4py_eventlog(traces), path)
+
+
+def write_ocel(traces, path):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(build_ocel_from_traces(traces, object_rules=BUILTIN["tau2"]), f, indent=1, sort_keys=True)
+
+
+def read_xes(path):
+    return pm4py.read_xes(path)
+
+
+def pm4py_xes_dfg(log):
+    dfg, _, _ = pm4py.discover_dfg(log)
     return {k: int(v) for k, v in dfg.items()}
 
 
-def pm4py_ocdfg(ocel_path):
-    ocel = pm4py.read_ocel2_json(ocel_path)
+def pm4py_ocdfg(ocel):
     ocdfg = pm4py.discover_ocdfg(ocel)
     couples = ocdfg["edges"]["event_couples"].get("run", {})
     return {k: len(v) for k, v in couples.items()}
+
+
+def xes_ties(log):
+    """Events whose time equals that of an earlier event of the same case."""
+    sizes = log.groupby(["case:concept:name", "time:timestamp"]).size()
+    return int((sizes - 1).sum()), len(log)
+
+
+def ocel_ties(ocel):
+    """Events whose time equals that of an earlier event of the same run."""
+    rel = ocel.relations[ocel.relations[ocel.object_type_column] == "run"]
+    sizes = rel.groupby([ocel.object_id_column, ocel.event_timestamp]).size()
+    return int((sizes - 1).sum()), len(rel)
 
 
 def compare(name, edges, flat, partial, within):
@@ -104,20 +135,49 @@ def main():
     os.makedirs(ocel_dir, exist_ok=True)
     ocel_path = os.path.join(ocel_dir, "tau2_airline.ocel.json")
     if not os.path.exists(ocel_path):
-        import json
-        with open(ocel_path, "w", encoding="utf-8") as f:
-            json.dump(build_ocel_from_traces(traces, object_rules=BUILTIN["tau2"]), f, indent=1, sort_keys=True)
+        write_ocel(traces, ocel_path)
+
+    rev = reverse_within_steps(traces)
+    flat_rev, partial_rev, within_rev = directly_follows_flat(rev), directly_follows(rev), concurrent_pairs(rev)
+    with tempfile.TemporaryDirectory() as tmp:
+        write_xes(traces, os.path.join(tmp, "listed.xes"))
+        write_xes(rev, os.path.join(tmp, "reversed.xes"))
+        write_ocel(rev, os.path.join(tmp, "reversed.ocel.json"))
+        xes, xes_rev = read_xes(os.path.join(tmp, "listed.xes")), read_xes(os.path.join(tmp, "reversed.xes"))
+        ocel, ocel_rev = (pm4py.read_ocel2_json(ocel_path),
+                          pm4py.read_ocel2_json(os.path.join(tmp, "reversed.ocel.json")))
 
     lines.append("\nfour directly-follows graphs from the same runs")
     lines.append(compare("flat (pipeline)", flat, flat, partial, within))
     lines.append(compare("partial (pipeline)", partial, flat, partial, within))
-    lines.append(compare("pm4py discover_dfg", pm4py_flat_dfg(traces), flat, partial, within))
-    lines.append(compare("pm4py discover_ocdfg", pm4py_ocdfg(ocel_path), flat, partial, within))
-    lines.append("\nReading: OCEL 2.0 can hold events with an identical time, and the log written here does.")
-    lines.append("Neither pm4py algorithm uses that: both sort by time and count consecutive pairs, so a")
-    lines.append("shared timestamp changes nothing. Respecting the partial order needs the discovery to read")
-    lines.append("steps, which the pipeline's own DFG does. The verdicts that flip under reshuffling")
-    lines.append("(experiments/run_three_corpora.py) are the conformance-side cost of the same serialisation.")
+    lines.append(compare("pm4py discover_dfg", pm4py_xes_dfg(xes), flat, partial, within) + "   (XES file)")
+    lines.append(compare("pm4py discover_ocdfg", pm4py_ocdfg(ocel), flat, partial, within) + "   (OCEL file)")
+
+    n_tied, n = xes_ties(xes)
+    lines.append("\nwhat the files hold, as pm4py reads them back")
+    lines.append(f"  XES   {n_tied} of {n} events share their time with an earlier event of the same run; "
+                 f"attributes: {', '.join(k for k in ('step', 'position') if k in xes.columns) or 'none'}")
+    n_tied, n = ocel_ties(ocel)
+    lines.append(f"  OCEL  {n_tied} of {n} events share their time with an earlier event of the same run")
+    lines.append(f"  canonical traces: {s['steps']} steps over {sum(len(t.events) for t in traces)} events, "
+                 f"so {sum(len(t.events) for t in traces) - s['steps']} events share a step with an earlier one")
+
+    lines.append("\nthe same runs with the listing reversed inside every step")
+    lines.append(f"  partial (pipeline)     {'unchanged' if partial_rev == partial else 'CHANGED'}")
+    lines.append(f"  flat (pipeline)        {'unchanged' if flat_rev == flat else 'changed'}")
+    lines.append(compare("pm4py discover_dfg", pm4py_xes_dfg(xes_rev), flat_rev, partial, within_rev)
+                 + ("   changed" if pm4py_xes_dfg(xes_rev) != pm4py_xes_dfg(xes) else "   unchanged"))
+    lines.append(compare("pm4py discover_ocdfg", pm4py_ocdfg(ocel_rev), flat_rev, partial, within_rev)
+                 + ("   changed" if pm4py_ocdfg(ocel_rev) != pm4py_ocdfg(ocel) else "   unchanged"))
+    lines.append("  (\"the flat DFG\" is now the flat graph of the reversed listing)")
+
+    lines.append("\nReading: both files hold the steps as identical times, and the XES file also as an")
+    lines.append("attribute. Neither pm4py algorithm uses them: both sort by time, keep the file order")
+    lines.append("for ties and count consecutive pairs, so reversing the listing inside a step changes")
+    lines.append("their graphs and leaves the graph over the steps as it is. Respecting the partial order")
+    lines.append("needs the discovery to read steps, which the pipeline's own DFG does. The verdicts that")
+    lines.append("flip under reshuffling (experiments/run_three_corpora.py) are the conformance-side cost")
+    lines.append("of the same serialisation.")
 
     text = "\n".join(lines)
     print(text)

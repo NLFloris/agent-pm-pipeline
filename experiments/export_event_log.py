@@ -13,10 +13,12 @@ Writes, for the tau2 airline corpus:
                                 the harness called failed, with the reason the
                                 harness gives
 
-Timestamps are synthetic and encode position only. The source records real
-wall-clock times, but parallel tool calls in one turn share an identical
-timestamp and cannot order each other, so ordering uses the sequence index and
-no duration claim is made anywhere. The real value is kept in `epoch_us`.
+Timestamps are synthetic and encode the step: tool calls the model issued in
+one turn share an identical time, as in the OCEL log (`agentpm.logbuild.ocel.
+event_datetime`), and `step` labels them ("4a", "4b"). The rows of a run are
+written in the listing order and `position` numbers them, so a tool that breaks
+ties by file order reads the listing. No duration claim is made anywhere. The
+source's wall-clock value is kept in `epoch_us`.
 """
 from __future__ import annotations
 
@@ -24,18 +26,15 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 import pm4py
 
 from agentpm.analysis.conformance import check
 from agentpm.ingest import tau2
+from agentpm.logbuild.ocel import event_datetime
 from agentpm.reference import Reference
 from data_dir import DATA   # noqa: E402
-
-BASE = datetime(2026, 1, 1, tzinfo=timezone.utc)
-
 
 def gold_reference(trace):
     names = [a["name"] for a in trace.outcome.get("gold_actions", [])
@@ -81,13 +80,15 @@ def harness_reason(trace):
 def event_rows(traces):
     rows = []
     for t in traces:
-        for step, e in enumerate(t.ordered()):
+        labels = t.step_labels()
+        for pos, e in enumerate(t.ordered()):
             rows.append({
                 "case:concept:name": t.case_id,
                 "concept:name": e.activity,
-                "time:timestamp": BASE + timedelta(seconds=step),
+                "time:timestamp": event_datetime(e.timestamp),
                 "org:resource": e.resource,
-                "step": step,
+                "step": labels[pos],
+                "position": pos,
                 "arguments": json.dumps(e.attributes.get("arguments"))
                              if e.attributes.get("arguments") is not None else "",
                 "tool_error": e.attributes.get("error"),

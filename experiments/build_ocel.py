@@ -13,8 +13,8 @@ available from the command line:
 Two facts about these logs that the thesis relies on:
 
   * events a model issued in one turn share a timestamp in the log, which is
-    the partial order a flat log cannot hold (see experiments/partial_order.py
-    for what discovery does with it);
+    the partial order; the XES export keeps it as well (see
+    experiments/partial_order.py for what discovery does with it);
   * business objects (user, reservation, flight, payment, route) come from
     declared rules over recorded arguments and results, scoped per run.
 """

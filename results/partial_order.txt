@@ -8,11 +8,25 @@ tau2-bench airline, 200 runs, tool events only
 four directly-follows graphs from the same runs
   flat (pipeline)         81 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs
   partial (pipeline)      84 distinct edges,  3133 relations   respects the partial order (equals the pipeline's)
-  pm4py discover_dfg      81 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs
-  pm4py discover_ocdfg    81 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs
+  pm4py discover_dfg      81 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs   (XES file)
+  pm4py discover_ocdfg    81 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs   (OCEL file)
 
-Reading: OCEL 2.0 can hold events with an identical time, and the log written here does.
-Neither pm4py algorithm uses that: both sort by time and count consecutive pairs, so a
-shared timestamp changes nothing. Respecting the partial order needs the discovery to read
-steps, which the pipeline's own DFG does. The verdicts that flip under reshuffling
-(experiments/run_three_corpora.py) are the conformance-side cost of the same serialisation.
+what the files hold, as pm4py reads them back
+  XES   830 of 1576 events share their time with an earlier event of the same run; attributes: step, position
+  OCEL  830 of 1576 events share their time with an earlier event of the same run
+  canonical traces: 746 steps over 1576 events, so 830 events share a step with an earlier one
+
+the same runs with the listing reversed inside every step
+  partial (pipeline)     unchanged
+  flat (pipeline)        changed
+  pm4py discover_dfg      88 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs   changed
+  pm4py discover_ocdfg    88 distinct edges,  1377 relations   serialises (equals the flat DFG); 830 relations are within-turn pairs   changed
+  ("the flat DFG" is now the flat graph of the reversed listing)
+
+Reading: both files hold the steps as identical times, and the XES file also as an
+attribute. Neither pm4py algorithm uses them: both sort by time, keep the file order
+for ties and count consecutive pairs, so reversing the listing inside a step changes
+their graphs and leaves the graph over the steps as it is. Respecting the partial order
+needs the discovery to read steps, which the pipeline's own DFG does. The verdicts that
+flip under reshuffling (experiments/run_three_corpora.py) are the conformance-side cost
+of the same serialisation.

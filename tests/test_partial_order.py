@@ -11,6 +11,7 @@ from agentpm.analysis.discovery import (concurrency_summary, concurrent_pairs,
 from agentpm.ingest import tau2
 from agentpm.logbuild.objects import BUILTIN, ObjectRule, extract, rules_from_json
 from agentpm.logbuild.ocel import build_ocel_from_traces, object_sharing
+from agentpm.logbuild.xes import to_rows
 from agentpm.model import Event, Trace
 
 
@@ -120,6 +121,17 @@ def test_ocel_keeps_ties_and_relates_business_objects(tmp_path):
     assert share["events_with_more_than_one_object_type"] == 3
     assert ocel == build_ocel_from_traces(_tau2_traces(tmp_path), object_rules=BUILTIN["tau2"],
                                           exclude={"assistant_message", "user_message"})
+
+
+def test_xes_rows_keep_ties_with_step_and_position():
+    rows = to_rows([_trace()])
+    assert [r["concept:name"] for r in rows] == ["a", "b", "c", "d"]       # listing order
+    t = [r["time:timestamp"] for r in rows]
+    assert t[0] < t[1] == t[2] < t[3]                                   # b and c share a time
+    assert [r["step"] for r in rows] == ["0", "1a", "1b", "2"]
+    assert [r["position"] for r in rows] == [0, 1, 2, 3]
+    ocel = build_ocel_from_traces([_trace()], tool_objects=False)
+    assert [r["time:timestamp"].isoformat() for r in rows] == [e["time"] for e in ocel["events"]]
 
 
 def test_precedence_is_by_step_not_by_listing_order():
