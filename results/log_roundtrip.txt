@@ -1,0 +1,127 @@
+canonical trace -> XES / OCEL 2.0 -> canonical trace (agentpm.ingest.eventlog)
+29281 runs, 1019188 events, 87 corpora
+
+  XES runs       all 29281
+  XES shape      all 29281
+  XES outcome    all 29281
+  XES left out   all 29281
+  XES attrs      all 29281
+  XES again      all 87
+  OCEL runs      all 29281
+  OCEL shape     all 29281
+  OCEL outcome   all 29281
+  OCEL left out  all 29281
+  OCEL attrs     all 29281
+  OCEL again     all 87
+
+verdicts identical to the direct route (runs); for the solution list and the task types,
+the solution list is taken from the source again, since neither log holds it
+  normative OCEL           all 3050
+  normative XES            all 3050
+  solution list OCEL       all 28492
+  solution list XES        all 28492
+  task type OCEL           all 9455
+  task type XES            all 9455
+
+XES files valid against the IEEE 1849-2016 schema: all 87
+
+pm4py reads the files back
+  claude-opus-4-5_sierra_2026-02-26/claude-opus-4-5_high_airline_gpt-5.2_4trials.json pm4py.read_xes 3990 of 3990 events, DFG equals the listing graph; pm4py.read_ocel2_json 3990 events
+  claude-opus-4-5_sierra_2026-02-26/claude-opus-4-5_high_retail_gpt-5.2_4trials.json pm4py.read_xes 9357 of 9357 events, DFG equals the listing graph; pm4py.read_ocel2_json 9357 events
+  traceelephant magentic             pm4py.read_xes 2288 of 2288 events, DFG equals the listing graph; pm4py.read_ocel2_json 2288 events
+  traceelephant swe-agent            pm4py.read_xes 1599 of 1599 events, DFG equals the listing graph; pm4py.read_ocel2_json 1599 events
+  agenthallu magentic-one            pm4py.read_xes 975 of 975 events, DFG equals the listing graph; pm4py.read_ocel2_json 975 events
+  local magentic-one                 pm4py.read_xes 109 of 109 events, DFG equals the listing graph; pm4py.read_ocel2_json 109 events
+  local sub-agents                   pm4py.read_xes 239 of 239 events, DFG equals the listing graph; pm4py.read_ocel2_json 239 events
+  otel live (AutoGen spans)          pm4py.read_xes 92 of 92 events, DFG equals the listing graph; pm4py.read_ocel2_json 92 events
+  claude code transcript             pm4py.read_xes 4 of 4 events, DFG equals the listing graph; pm4py.read_ocel2_json 4 events
+  openai agents sdk                  pm4py.read_xes 6 of 6 events, DFG equals the listing graph; pm4py.read_ocel2_json 6 events
+
+per corpus
+  claude-3-7-sonnet_anthropic_2024-06-20/claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json   200 runs  ok
+  claude-3-7-sonnet_anthropic_2024-06-20/claude-3-7-sonnet-20250219_retail_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  claude-3-7-sonnet_anthropic_2024-06-20/claude-3-7-sonnet-20250219_telecom_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  claude-fable-5_sierra_2026-08-04/banking_knowledge_results.json   388 runs  ok
+  claude-opus-4-5_sierra_2026-02-26/claude-opus-4-5_high_airline_gpt-5.2_4trials.json   200 runs  ok
+  claude-opus-4-5_sierra_2026-02-26/claude-opus-4-5_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  claude-opus-4-5_sierra_2026-02-26/claude-opus-4-5_high_retail_gpt-5.2_4trials.json   456 runs  ok
+  claude-opus-4-5_sierra_2026-02-26/claude-opus-4-5_high_telecom_gpt-5.2_4trials.json   456 runs  ok
+  claude-opus-4-6_sierra_2026-05-05/claude-opus-4-6_max_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  claude-opus-4-7_sierra_2026-05-05/banking_knowledge_results.json   388 runs  ok
+  claude-opus-4-7_sierra_2026-05-05/claude-opus-4-7_max_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  claude-opus-4-8_sierra_2026-08-04/banking_knowledge_results.json   388 runs  ok
+  claude-opus-5_sierra_2026-08-04/banking_knowledge_results.json   388 runs  ok
+  claude-sonnet-4-5_sierra_2026-02-26/claude-sonnet-4-5_enabled_airline_gpt-5.2_4trials.json   200 runs  ok
+  claude-sonnet-4-5_sierra_2026-02-26/claude-sonnet-4-5_enabled_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  claude-sonnet-4-5_sierra_2026-02-26/claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json   456 runs  ok
+  claude-sonnet-4-5_sierra_2026-02-26/claude-sonnet-4-5_enabled_telecom_gpt-5.2_4trials.json   456 runs  ok
+  gemini-2-5-pro_sierra_2026-05-05/gemini-2.5-pro_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  gemini-3-1-pro-preview_sierra_2026-05-05/gemini-3.1-pro-preview_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  gemini-3-flash_sierra_2026-03-02/geminiflash-airline.json        200 runs  ok
+  gemini-3-flash_sierra_2026-03-02/geminiflash-retail.json         456 runs  ok
+  gemini-3-flash_sierra_2026-03-02/geminiflash-telecom.json        456 runs  ok
+  gemini-3-flash_sierra_2026-03-02/geminiflash-terminal.json       388 runs  ok
+  gemini-3-pro_sierra_2026-03-02/geminipro-airline.json            200 runs  ok
+  gemini-3-pro_sierra_2026-03-02/geminipro-retail.json             456 runs  ok
+  gemini-3-pro_sierra_2026-03-02/geminipro-telecom.json            456 runs  ok
+  gemini-3-pro_sierra_2026-03-02/geminipro-terminal.json           388 runs  ok
+  glm-5-2_sierra_2026-08-04/banking_knowledge_results.json         388 runs  ok
+  glm-5-think_sierra_2026-03-02/glm-5_enabled_airline_gpt-5.2_4trials.json   200 runs  ok
+  glm-5-think_sierra_2026-03-02/glm-5_enabled_banking_knowledge_gpt-5.2_4trials.json   307 runs  ok
+  glm-5-think_sierra_2026-03-02/glm-5_enabled_retail_gpt-5.2_4trials.json   456 runs  ok
+  glm-5-think_sierra_2026-03-02/glm-5_enabled_telecom_gpt-5.2_4trials.json   456 runs  ok
+  gpt-4-1-mini_openai_2024-06-20/gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json   200 runs  ok
+  gpt-4-1-mini_openai_2024-06-20/gpt-4.1-mini-2025-04-14_retail_base_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  gpt-4-1-mini_openai_2024-06-20/gpt-4.1-mini-2025-04-14_telecom_base_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  gpt-4-1_openai_2024-06-20/gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json   200 runs  ok
+  gpt-4-1_openai_2024-06-20/gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  gpt-4-1_openai_2024-06-20/gpt-4.1-2025-04-14_telecom_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  gpt-4-1_openai_2024-06-20/gpt-4.1-2025-04-14_telecom_no-user-op_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  gpt-5-2-none_sierra_2026-02-26/gpt-5.2_none_airline_gpt-5.2_4trials.json   200 runs  ok
+  gpt-5-2-none_sierra_2026-02-26/gpt-5.2_none_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  gpt-5-2-none_sierra_2026-02-26/gpt-5.2_none_retail_gpt-5.2_4trials.json   456 runs  ok
+  gpt-5-2-none_sierra_2026-02-26/gpt-5.2_none_telecom_gpt-5.2_4trials.json   456 runs  ok
+  gpt-5-2_sierra_2026-02-26/gpt-5.2_high_airline_gpt-5.2_4trials.json   200 runs  ok
+  gpt-5-2_sierra_2026-02-26/gpt-5.2_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  gpt-5-2_sierra_2026-02-26/gpt-5.2_high_retail_gpt-5.2_4trials.json   456 runs  ok
+  gpt-5-2_sierra_2026-02-26/gpt-5.2_high_telecom_gpt-5.2_4trials.json   456 runs  ok
+  gpt-5-4_sierra_2026-03-25/gpt-5.4_xhigh_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  gpt-5-5_sierra_2026-05-05/banking_knowledge_results.json         388 runs  ok
+  gpt-5-5_sierra_2026-05-05/gpt-5.5_xhigh_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  gpt-5-6-sol_sierra_2026-08-04/banking_knowledge_results.json     388 runs  ok
+  gpt-5_sierra_2025-08-09/gpt-5_airline_default_gpt-4.1-2025-04-14_4trials.json   200 runs  ok
+  gpt-5_sierra_2025-08-09/gpt-5_retail_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  gpt-5_sierra_2025-08-09/gpt-5_telecom_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  grok-4-1-fast_sierra_2026-05-05/grok-4-1-fast_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  grok-4-2_sierra_2026-05-05/grok-4-2_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  grok-4-5_sierra_2026-08-04/banking_knowledge_results.json        388 runs  ok
+  grok-4-fast_sierra_2026-05-05/grok-4-fast_high_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  inkling_sierra_2026-08-04/banking_knowledge_results.json         388 runs  ok
+  kimi-k3_sierra_2026-08-04/banking_knowledge_results.json         388 runs  ok
+  muse-spark-1-1_sierra_2026-08-04/banking_knowledge_results.json   388 runs  ok
+  o4-mini_openai_2024-06-20/o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json   200 runs  ok
+  o4-mini_openai_2024-06-20/o4-mini-2025-04-16_retail_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  o4-mini_openai_2024-06-20/o4-mini-2025-04-16_telecom-workflow_no-user-op_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  o4-mini_openai_2024-06-20/o4-mini-2025-04-16_telecom_default_gpt-4.1-2025-04-14_4trials.json   456 runs  ok
+  qwen3-8-max_sierra_2026-08-04/banking_knowledge_results.json     388 runs  ok
+  qwen3-max_qwen_2025-10-30/airline_llm_agent_qwen3-max-2025-10-30_user_simulator_gpt-4.1-2025-04-14.json   200 runs  ok
+  qwen3-max_qwen_2025-10-30/retail_llm_agent_qwen3-max-2025-10-30_user_simulator_gpt-4.1-2025-04-14.json   456 runs  ok
+  qwen3-max_qwen_2025-10-30/telecom_llm_agent_qwen3-max-2025-10-30_user_simulator_gpt-4.1-2025-04-14.json   456 runs  ok
+  qwen3-max_qwen_2026-01-23/airline_llm_agent_qwen3-max-2026-01-23_user_simulator_gpt-4.1-2025-04-14.json   200 runs  ok
+  qwen3-max_qwen_2026-01-23/retail_llm_agent_qwen3-max-2026-01-23_user_simulator_gpt-4.1-2025-04-14.json   456 runs  ok
+  qwen3-max_qwen_2026-01-23/telecom_llm_agent_qwen3-max-2026-01-23_user_simulator_gpt-4.1-2025-04-14.json   456 runs  ok
+  qwen3.5-397b-a17b-think_sierra_2026-03-02/qwen3.5-397b-a17b_enabled_airline_gpt-5.2_4trials.json   200 runs  ok
+  qwen3.5-397b-a17b-think_sierra_2026-03-02/qwen3.5-397b-a17b_enabled_banking_knowledge_gpt-5.2_4trials.json   388 runs  ok
+  qwen3.5-397b-a17b-think_sierra_2026-03-02/qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json   456 runs  ok
+  qwen3.5-397b-a17b-think_sierra_2026-03-02/qwen3.5-397b-a17b_enabled_telecom_gpt-5.2_4trials.json   456 runs  ok
+  toolorchestra_nvidia_2025-12-02/toolorchestra_airline_gpt-5_1trial.json    50 runs  ok
+  toolorchestra_nvidia_2025-12-02/toolorchestra_retail_gpt-5_1trial.json   114 runs  ok
+  toolorchestra_nvidia_2025-12-02/toolorchestra_telecom_gpt-5_1trial.json   114 runs  ok
+  traceelephant magentic                                            74 runs  ok
+  traceelephant swe-agent                                           44 runs  ok
+  agenthallu magentic-one                                           94 runs  ok
+  local magentic-one                                                 8 runs  ok
+  local sub-agents                                                  10 runs  ok
+  otel live (AutoGen spans)                                          8 runs  ok
+  claude code transcript                                             1 runs  ok
+  openai agents sdk                                                  1 runs  ok

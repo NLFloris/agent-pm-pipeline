@@ -9,11 +9,15 @@
     python -m agentpm.cli run        <path> --format tau2 --gold
     python -m agentpm.cli run        <path> --format tau2 --task-types models.json
     python -m agentpm.cli evaluate   <path> --format tau2 --task-types models.json --judge name=verdicts.json
+    python -m agentpm.cli run        report/event_log.xes --format xes --task-types models.json
+    python -m agentpm.cli run        report/runs.ocel.json --format ocel --task-types models.json
 
 <path> is a file for file-based formats and a directory for formats that store
 one run per file or per folder (traceelephant, agenthallu, local_magentic).
 The core needs nothing beyond the standard library; `ocel` writes OCEL 2.0 JSON
-that pm4py reads back with pm4py.read_ocel2_json.
+that pm4py reads back with pm4py.read_ocel2_json. The formats `xes` and `ocel`
+read such logs, the pipeline's own or another tool's, back into canonical traces,
+so every command runs on a log as on any other source.
 """
 from __future__ import annotations
 
@@ -26,15 +30,19 @@ from typing import Callable
 
 from .analysis.conformance import check
 from .evaluation import evaluation_text, labels_from_source, load_labels
-from .ingest import agenthallu, local_magentic, otel, tau2, traceelephant
+from .ingest import agenthallu, eventlog, local_magentic, otel, tau2, traceelephant
 from .ingest.claude_code import ClaudeCodeIngester
 from .ingest.generic_json import GenericJsonIngester
 from .ingest.openai_agents import OpenAIAgentsIngester
-from .logbuild.objects import BUILTIN as BUILTIN_OBJECT_RULES, load_rules
+from .logbuild.objects import builtin_rules, load_rules
 from .logbuild.ocel import build_ocel_from_traces, object_sharing
 from .model import Trace
 from .report import report as build_report
 from .reference import Reference, load_reference, load_task_types
+
+# What the last load noticed about its input (the event-log formats only); the
+# report puts these lines into CHECKS.txt.
+LOAD_NOTES: list[str] = []
 
 # name -> (loader, accepts directory, one-line description)
 FORMATS: dict[str, tuple[Callable[[str], list[Trace]], bool, str]] = {
@@ -54,6 +62,10 @@ FORMATS: dict[str, tuple[Callable[[str], list[Trace]], bool, str]] = {
                    "AgentHallu: a directory of run files"),
     "local_magentic": (local_magentic.ingest_dir, True,
                        "runs recorded by experiments/local_agents/run_magentic.py"),
+    "xes": (lambda p: eventlog.ingest_xes(p, notes=LOAD_NOTES), False,
+            "XES event log (IEEE 1849), one trace per run, such as a report's event_log.xes"),
+    "ocel": (lambda p: eventlog.ingest_ocel(p, notes=LOAD_NOTES), False,
+             "OCEL 2.0 JSON, one case per run object, such as a report's runs.ocel.json"),
 }
 
 
@@ -63,7 +75,11 @@ def load(path: str, fmt: str) -> list[Trace]:
         sys.exit(f"--format {fmt} expects a directory, got a file: {path}")
     if not wants_dir and os.path.isdir(path):
         sys.exit(f"--format {fmt} expects a file, got a directory: {path}")
-    return loader(path)
+    LOAD_NOTES.clear()
+    traces = loader(path)
+    for note in LOAD_NOTES:
+        print("note: " + note, file=sys.stderr)
+    return traces
 
 
 def gold_reference(trace: Trace) -> Reference:
@@ -100,7 +116,7 @@ def cmd_ocel(a: argparse.Namespace) -> int:
     elif a.no_objects:
         rules = []
     else:
-        rules = BUILTIN_OBJECT_RULES.get(a.format, [])
+        rules = builtin_rules(a.format, traces)
     ocel = build_ocel_from_traces(traces, object_rules=rules, tool_objects=not a.no_tool_objects,
                                   exclude=set(a.exclude or ()))
     with open(a.output, "w", encoding="utf-8") as f:
@@ -116,17 +132,24 @@ def cmd_ocel(a: argparse.Namespace) -> int:
     return 0
 
 
+def no_solution(a: argparse.Namespace, message: str) -> None:
+    if a.format in ("xes", "ocel"):
+        message += ("; the pipeline's XES and OCEL logs leave the solution list out, "
+                    "so check the source the log came from")
+    sys.exit(message)
+
+
 def pairs_to_check(a: argparse.Namespace, traces: list[Trace]) -> list[tuple[Trace, Reference]]:
     """(trace, reference) for every run the chosen reference model can check."""
     if a.task_types:
         pairs = load_task_types(a.task_types).pairs(traces)
         if not pairs:
-            sys.exit("--task-types needs traces that state a task_type or carry gold_actions on their outcome")
+            no_solution(a, "--task-types needs traces that state a task_type or carry gold_actions on their outcome")
     elif a.gold:
         pairs = [(t, gold_reference(t)) for t in traces]
         pairs = [(t, r) for t, r in pairs if r.required or r.precedence]
         if not pairs:
-            sys.exit("--gold needs traces that carry gold_actions on their outcome (tau2)")
+            no_solution(a, "--gold needs traces that carry gold_actions on their outcome (tau2)")
     elif a.reference:
         ref = load_reference(a.reference)
         pairs = [(t, ref) for t in traces]
@@ -163,7 +186,8 @@ def cmd_evaluate(a: argparse.Namespace) -> int:
     traces = load(a.path, a.format)
     labels = load_labels(a.labels) if a.labels else labels_from_source(traces)
     if not labels:
-        sys.exit("this source carries no labels: give --labels <file.json>")
+        sys.exit("this source carries no labels: give --labels <file.json>"
+                 + ("; the XES and OCEL logs leave the benchmark's checks out" if a.format in ("xes", "ocel") else ""))
     judges = dict(j.split("=", 1) for j in a.judge or ())
     text = evaluation_text(traces, pairs_to_check(a, traces), judges, labels, rounds=a.rounds)
     print(text)
@@ -179,12 +203,13 @@ def cmd_report(a: argparse.Namespace) -> int:
     if a.objects:
         rules = load_rules(a.objects)
     else:
-        rules = BUILTIN_OBJECT_RULES.get(a.format, [])
+        rules = builtin_rules(a.format, traces)
     ref = load_reference(a.reference) if a.reference else None
     checks = build_report(traces, a.output, source=f"{os.path.basename(a.path.rstrip('/'))} ({a.format})",
                           reference=ref, gold=a.gold, object_rules=rules,
                           pictures=not a.no_pictures, noise=a.noise, by_agent=a.by_agent,
-                          task_types=load_task_types(a.task_types) if a.task_types else None)
+                          task_types=load_task_types(a.task_types) if a.task_types else None,
+                          notes=list(LOAD_NOTES))
     print(f"{len(traces)} runs from {a.path} -> {a.output}/\n")
     mark = {"ok": "  ok  ", "warn": "  !!  ", "info": "  --  "}
     for status, line in checks:

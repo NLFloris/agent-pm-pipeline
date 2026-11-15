@@ -127,3 +127,12 @@ BUILTIN: dict[str, list[ObjectRule]] = {
         {"type": "route", "compose": ["arguments.origin", "arguments.destination", "arguments.date"]},
     ]),
 }
+
+
+def builtin_rules(fmt: str, traces: Iterable = ()) -> list[ObjectRule]:
+    """The built-in rules for a format. A log read back from XES or OCEL gets the
+    rules of the source its runs name (``outcome["source"]``), when all name one."""
+    if fmt in BUILTIN:
+        return BUILTIN[fmt]
+    sources = {t.outcome.get("source") for t in traces} if fmt in ("xes", "ocel") else set()
+    return BUILTIN.get(next(iter(sources)), []) if len(sources) == 1 else []

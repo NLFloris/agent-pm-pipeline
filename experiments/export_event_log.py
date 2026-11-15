@@ -5,7 +5,10 @@
 Writes, for the tau2 airline corpus:
 
   tau2_airline.csv              every event, one row: the flat event log
-  tau2_airline.xes              the same log in XES, for ProM / Disco / pm4py
+  tau2_airline.xes              the log in XES as the pipeline writes it
+                                (agentpm.logbuild.xes), with the outcome on
+                                each trace but not the solution list, for
+                                ProM / Disco / pm4py
   conformance_per_run.csv       one row per run: verdict, fitness, violations,
                                 harness reward, and which of the four
                                 agreement cells it falls in
@@ -33,6 +36,7 @@ import pm4py
 from agentpm.analysis.conformance import check
 from agentpm.ingest import tau2
 from agentpm.logbuild.ocel import event_datetime
+from agentpm.logbuild.xes import write_xes
 from agentpm.reference import Reference
 from data_dir import DATA   # noqa: E402
 
@@ -118,11 +122,8 @@ def main():
     events.to_csv(csv_path, index=False)
     print(f"  {len(events)} events -> {csv_path}")
 
-    log = pm4py.format_dataframe(events, case_id="case:concept:name",
-                                 activity_key="concept:name",
-                                 timestamp_key="time:timestamp")
     xes_path = os.path.join(a.out, "tau2_airline.xes")
-    pm4py.write_xes(log, xes_path)
+    write_xes(traces, xes_path)
     back = pm4py.read_xes(xes_path)
     print(f"  XES -> {xes_path}  (reloads with {len(back)} rows)")
 

@@ -87,6 +87,18 @@ def _val(v: Any) -> Any:
     return json.dumps(v, sort_keys=True)
 
 
+#: What a benchmark prescribes for a task rather than what the run did: the
+#: solution list and the benchmark's check of each action on it (tau2). Neither
+#: log holds it, so a check against the solution list reads the source, whose
+#: canonical traces keep it on their outcome.
+PRESCRIBED = frozenset({"gold_actions", "action_checks"})
+
+
+def run_attributes(outcome: dict[str, Any] | None) -> dict[str, Any]:
+    """The outcome of a run as both logs hold it, without what the benchmark prescribes."""
+    return {k: v for k, v in (outcome or {}).items() if k not in PRESCRIBED}
+
+
 def _ocel_type(v: Any) -> str:
     """OCEL 2.0 attribute type matching an observed value."""
     if isinstance(v, bool):
@@ -209,7 +221,8 @@ def build_ocel_from_traces(
     handoff semantics, this builder works from the canonical model (L2) and is fed
     by any ingester. Object types:
 
-      run        one per trace (the case)
+      run        one per trace (the case), with the outcome as attributes,
+                 apart from what the benchmark prescribes (``PRESCRIBED``)
       agent      one per distinct event resource
       tool       one per distinct activity, when ``tool_objects`` is set
       <declared> whatever ``object_rules`` extract from the event attributes,
@@ -256,7 +269,7 @@ def build_ocel_from_traces(
     for trace in traces:
         ordered = [e for e in trace.ordered() if e.activity not in skip]
         run_time = _event_time(ordered[0].timestamp) if ordered else _EPOCH
-        ensure_object(trace.case_id, "run", dict(trace.outcome or {}), run_time)
+        ensure_object(trace.case_id, "run", run_attributes(trace.outcome), run_time)
 
         for idx, ev in enumerate(ordered):
             time = _event_time(ev.timestamp)

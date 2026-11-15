@@ -38,7 +38,7 @@ from agentpm.analysis.discovery import (concurrency_summary, concurrent_pairs,
 from agentpm.ingest import tau2
 from agentpm.logbuild.objects import BUILTIN
 from agentpm.logbuild.ocel import build_ocel_from_traces
-from agentpm.logbuild.xes import to_pm4py_eventlog
+from agentpm.logbuild.xes import write_xes
 from agentpm.model import Trace
 from data_dir import DATA   # noqa: E402
 
@@ -56,10 +56,6 @@ def reverse_within_steps(traces):
         events = [e for step in t.steps() for e in reversed(step)]
         out.append(Trace(t.case_id, [dataclasses.replace(e, sequence=i) for i, e in enumerate(events)], t.outcome))
     return out
-
-
-def write_xes(traces, path):
-    pm4py.write_xes(to_pm4py_eventlog(traces), path)
 
 
 def write_ocel(traces, path):

@@ -1,13 +1,13 @@
 pm4py 2.7.23.8
 
-[tau2_airline]  -> results/ocel/tau2_airline.ocel.json  (5.5 MB)
+[tau2_airline]  -> results/ocel/tau2_airline.ocel.json  (5.1 MB)
   events   1576   objects   1777   E2O relations   6627
   object types: agent(1), flight(295), payment(139), reservation(615), route(325), run(200), tool(13), user(189)
   events touching a business object (beyond run, agent, tool): 1454/1576  (92%)
   steps with more than one event (shared timestamp): 305
   reload in pm4py.read_ocel2_json: ok (1576 events, 6627 relations)
 
-[tau2_airline_with_messages]  -> results/ocel/tau2_airline_with_messages.ocel.json  (9.3 MB)
+[tau2_airline_with_messages]  -> results/ocel/tau2_airline_with_messages.ocel.json  (8.9 MB)
   events   3990   objects   1780   E2O relations  13869
   object types: agent(2), flight(295), payment(139), reservation(615), route(325), run(200), tool(15), user(189)
   events touching a business object (beyond run, agent, tool): 1454/3990  (36%)

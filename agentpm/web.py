@@ -39,11 +39,11 @@ import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any, Callable, Optional
 
-from .logbuild.objects import BUILTIN as BUILTIN_RULES, rules_from_json
+from .logbuild.objects import builtin_rules, rules_from_json
 from .reference import TaskTypes, reference_from_dict
 from .report import report
 
-FILE_ORDER = ["otel", "tau2", "openai", "claude", "generic"]
+FILE_ORDER = ["xes", "otel", "tau2", "ocel", "openai", "claude", "generic"]
 DIR_ORDER = ["traceelephant", "agenthallu", "local_magentic"]
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DEMOS = os.path.join(REPO, "examples", "demos")
@@ -227,7 +227,7 @@ def _run_job(job: dict[str, Any], form: dict[str, Any], out_root: str, add) -> N
                 add(f"{len(traces)} runs, {sum(len(x.events) for x in traces)} events "
                     f"({time.time() - t:.1f}s)")
                 if rules is None:
-                    rules = BUILTIN_RULES.get(fmt, [])
+                    rules = builtin_rules(fmt, traces)
                     if rules:
                         add(f"using the {len(rules)} built-in object rules for {fmt}")
                 if ref is not None:

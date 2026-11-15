@@ -144,6 +144,8 @@ traces, and documents in its docstring the schema it was verified against.
 | `openai` | OpenAI Agents SDK trace export |
 | `claude` | Claude Code session transcripts |
 | `generic` | a trace already in the canonical shape |
+| `xes` | an XES event log (IEEE 1849), such as a report's `event_log.xes`, with steps from the `step` attribute or identical timestamps |
+| `ocel` | an OCEL 2.0 log, such as a report's `runs.ocel.json`, one case per `run` object |
 
 **L2, `agentpm/model.py`.** A `Trace` is a list of `Event`s. An activity is an
 executed action; reasoning text is kept as an attribute and never becomes an
@@ -243,7 +245,12 @@ The results are plain files that other tools read directly.
 - **Event logs.** `results/ocel/*.ocel.json` holds one OCEL 2.0 log per corpus,
   which `pm4py.read_ocel2_json` reads; `results/logs/` holds the τ²-bench airline
   log flat, as CSV and XES for ProM, Disco or pm4py. Every report folder in
-  `results/` has the same three files for its own runs.
+  `results/` has the same three files for its own runs. Both logs can also be
+  the input: `--format xes` and `--format ocel` read them back into the same
+  runs and give the same verdicts (`experiments/log_roundtrip.py`). Neither log
+  holds the solution list of a benchmark task, since it describes how the task
+  should be solved and not how the run went, so `--gold`, and `--task-types`
+  when the type is read from the solution list, run on the source itself.
 - **Recorded runs.** The harness corpora in `results/local/`,
   `results/local_otel_live/` and `results/local_subagents/runs/` keep one JSON
   file per run, with every message, tool call, argument, result and reasoning

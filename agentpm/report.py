@@ -9,7 +9,7 @@ This is the whole pipeline in one call. It writes into the folder:
                       business objects, variability, determinism. Read this first.
   inventory.txt       runs, events, activities, agents, and every run on one line
   event_log.csv       the flat event log, one row per event
-  event_log.xes       the same in XES (needs pm4py)
+  event_log.xes       the same in XES (IEEE 1849)
   runs.ocel.json      the object-centric log, OCEL 2.0
   lenses.txt          discovery over the listing and over the steps, handovers,
                       repeated tool use
@@ -45,6 +45,7 @@ from .analysis.discovery import concurrency_summary, directly_follows, directly_
 from .analysis.performance import NON_ACTION, handovers, repeated_tool_use
 from .logbuild.objects import ObjectRule
 from .logbuild.ocel import build_ocel_from_traces, object_sharing
+from .logbuild.xes import write_xes
 from .model import Event, Trace
 from .reference import Reference, TaskTypes
 
@@ -251,16 +252,12 @@ def pm4py_outputs(traces: list[Trace], out: str, noise: float, say=print) -> Opt
         import pandas as pd
         import pm4py
     except ImportError:
-        say("pm4py is not installed: no XES file and no mined models")
+        say("pm4py is not installed: no mined models")
         return None
     from .logbuild.xes import to_rows
     rows = to_rows(traces)          # steps kept as identical times, plus step and position
     if not rows:
         return "pm4py: nothing to mine"
-    log = pm4py.format_dataframe(pd.DataFrame(rows), case_id="case:concept:name",
-                                 activity_key="concept:name", timestamp_key="time:timestamp")
-    pm4py.write_xes(log, os.path.join(out, "event_log.xes"))
-    say(f"event_log.xes written ({len(log)} events)")
     vis = _visible(traces)
     vrows = [r for r in rows if r["concept:name"] not in PICTURE_DROP]
     vlog = pm4py.format_dataframe(pd.DataFrame(vrows), case_id="case:concept:name",
@@ -384,7 +381,7 @@ def write_transcripts(traces: list[Trace], out: str) -> int:
 def report(traces: list[Trace], out: str, source: str = "", reference: Optional[Reference] = None,
            gold: bool = False, object_rules: Optional[list[ObjectRule]] = None,
            pictures: bool = True, noise: float = 0.0, by_agent: bool = False, say=None,
-           task_types: Optional[TaskTypes] = None) -> list[tuple[str, str]]:
+           task_types: Optional[TaskTypes] = None, notes: Optional[list[str]] = None) -> list[tuple[str, str]]:
     say = say or (lambda *_: None)
     os.makedirs(out, exist_ok=True)
     rules = list(object_rules or [])
@@ -396,6 +393,12 @@ def report(traces: list[Trace], out: str, source: str = "", reference: Optional[
     with open(os.path.join(out, "runs.ocel.json"), "w", encoding="utf-8") as f:
         json.dump(ocel, f, indent=1, sort_keys=True)
     checks = source_checks(traces, ocel, build_ocel_from_traces(traces, object_rules=rules))
+    checks += [("info", note) for note in notes or []]      # what reading an event log assumed
+    asked = "--task-types" if task_types is not None else "--gold" if gold else None
+    if reference is None and asked and not (task_types.pairs(traces) if task_types is not None
+                                            else any(t.outcome.get("gold_actions") for t in traces)):
+        checks.append(("warn", f"{asked} checked nothing: no run states a task type or carries a solution list. "
+                               "The pipeline's XES and OCEL logs leave the solution list out, so check the source they came from."))
     mark = {"ok": "  ok  ", "warn": "  !!  ", "info": "  --  "}
     _w(os.path.join(out, "CHECKS.txt"),
        f"What {source or 'this source'} exposes ({len(traces)} runs). !! = read before trusting a result.\n\n" +
@@ -408,6 +411,7 @@ def report(traces: list[Trace], out: str, source: str = "", reference: Optional[
     _w(os.path.join(out, "lenses.txt"), lenses_text(traces))
     n_rows = write_event_log(traces, os.path.join(out, "event_log.csv"))
     say(f"event_log.csv: {n_rows} rows")
+    say(f"event_log.xes: {write_xes(traces, os.path.join(out, 'event_log.xes'))} events")
     write_transcripts(traces, out)
     say(f"transcripts/: one file per run, {len(traces)} runs")
 
@@ -443,10 +447,9 @@ def report(traces: list[Trace], out: str, source: str = "", reference: Optional[
     files = [("CHECKS.txt", "what the source exposes, checked automatically; read this first"),
              ("inventory.txt", "counts, and every run on one line as agent:activity"),
              ("event_log.csv", "the flat event log, one row per event, with arguments, results and reasoning"),
+             ("event_log.xes", "the flat log in XES, for ProM, Disco and pm4py, with the outcome on each trace (without the solution list)"),
              ("runs.ocel.json", "the object-centric log, OCEL 2.0"),
              ("lenses.txt", "discovery over the listing and over the steps, handovers and repeated tool use")]
-    if pm:
-        files.append(("event_log.xes", "the flat log in XES, for ProM, Disco and pm4py"))
     if conf is not None:
         files += [("conformance.txt", "each run against the reference, with the event responsible"
                    + (", activities named Agent.activity" if by_agent and reference is not None else "")),
@@ -468,7 +471,7 @@ def report(traces: list[Trace], out: str, source: str = "", reference: Optional[
                    "That list is an answer key, so these verdicts show what the engine reaches when it is handed "
                    "the solution. `--task-types` checks every run against the model of its task type instead.", ""]
     if pictures and pm is None:
-        readme.append("pm4py is not installed, so there is no XES file and no pm4py model.")
+        readme.append("pm4py is not installed, so there is no pm4py model.")
     if pictures and pics is None:
         readme.append("graphviz is not installed, so there are no pipeline pictures.")
     _w(os.path.join(out, "README.md"), "\n".join(readme))
