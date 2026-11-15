@@ -73,3 +73,49 @@ def test_directly_before_looks_through_transparent_activities():
     broken = Trace("broken", [Event("user_message", 0), Event("get_reservation_details", 1),
                               Event("cancel_reservation", 2)])
     assert not check(broken, ref).compliant
+
+
+def test_directly_before_by_step_ignores_the_listing_of_calls_issued_together():
+    from agentpm.model import Event, Trace
+    from agentpm.reference import Reference
+    from agentpm.analysis.conformance import check
+    listing = Reference(directly_before=[["user_message", "update_reservation_flights"]],
+                        transparent=["update_reservation_flights", "assistant_message"],
+                        directly_before_steps=False)
+    by_step = Reference(directly_before=listing.directly_before, transparent=listing.transparent)
+    # the customer says yes, then the agent issues the change and a lookup in one turn
+    change_first = Trace("a", [Event("user_message", 1, sequence=0),
+                               Event("update_reservation_flights", 2, sequence=1),
+                               Event("get_flight_status", 2, sequence=2)])
+    lookup_first = Trace("b", [Event("user_message", 1, sequence=0),
+                               Event("get_flight_status", 2, sequence=1),
+                               Event("update_reservation_flights", 2, sequence=2)])
+    # read over the listing, the listing decides the verdict
+    assert check(change_first, listing).compliant
+    assert not check(lookup_first, listing).compliant
+    # by step, the default, both listings of the same turn give the same verdict
+    assert check(change_first, by_step).compliant
+    assert check(lookup_first, by_step).compliant
+
+
+def test_directly_before_by_step_still_fires_on_a_lookup_in_an_earlier_step():
+    from agentpm.model import Event, Trace
+    from agentpm.reference import Reference
+    from agentpm.analysis.conformance import check
+    ref = Reference(directly_before=[["user_message", "cancel_reservation"]],
+                    transparent=["cancel_reservation", "assistant_message"])
+    # a lookup decided after the yes and before the change still breaks the rule
+    t = Trace("t", [Event("user_message", 1), Event("get_reservation_details", 2),
+                    Event("cancel_reservation", 3)])
+    r = check(t, ref)
+    assert not r.compliant
+    assert r.violations[0].at == 2
+
+
+def test_directly_before_steps_is_on_by_default_and_can_be_switched_off():
+    from agentpm.reference import reference_from_dict, TaskTypes
+    assert reference_from_dict({}).directly_before_steps is True
+    assert reference_from_dict({"directly_before_steps": False}).directly_before_steps is False
+    assert TaskTypes(changes=["cancel_reservation"]).model("cancel_reservation").directly_before_steps is True
+    types = TaskTypes(changes=["cancel_reservation"], directly_before_steps=False)
+    assert types.model("cancel_reservation").directly_before_steps is False

@@ -43,9 +43,14 @@ def check(trace: Trace, ref: Reference) -> ConformanceResult:
     source issued together share a step, and the engine never orders them with
     respect to each other. "a before b" holds when some a is in the same step as
     b or an earlier one; "b not after a" is violated only by a b in a later step
-    than the first a. The verdict is therefore invariant to the order in which
-    calls issued together happen to be listed. Positions in ``at`` still index
-    the serialised trace, so a violation can be shown.
+    than the first a, so for these two constraints the verdict is invariant to the
+    order in which calls issued together happen to be listed. "Every b directly
+    after an a" looks back past the events of b's own step, since they were issued
+    together with b and none of them came before it, so it is invariant to that
+    listing as well (``ref.directly_before_steps``, on by default; set it to False
+    for the earlier reading over the listing). Only "ends with" reads the last
+    listed event. Positions in ``at`` still index the serialised trace, so a
+    violation can be shown.
     """
     ordered = trace.ordered()
     acts = [e.activity for e in ordered]
@@ -106,7 +111,11 @@ def check(trace: Trace, ref: Reference) -> ConformanceResult:
     # batch of writes that the agent announces together, and the agent may say
     # something while performing them. Without this the rule fires on every
     # second write of a batch, which is not what a policy means by "confirm".
+    # With ref.directly_before_steps (the default) the look-back also skips the
+    # events of b's own step: they were issued together with b, so none of them
+    # came before it, and the verdict does not depend on how the source listed them.
     transparent = set(ref.transparent)
+    by_step = ref.directly_before_steps
     for pair in ref.directly_before:
         a, b = pair
         n_constraints += 1
@@ -115,7 +124,7 @@ def check(trace: Trace, ref: Reference) -> ConformanceResult:
             if act != b:
                 continue
             k = j - 1
-            while k >= 0 and acts[k] in transparent:
+            while k >= 0 and (acts[k] in transparent or (by_step and step_of[k] == step_of[j])):
                 k -= 1
             if k < 0 or acts[k] != a:
                 violations.append(

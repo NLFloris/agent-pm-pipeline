@@ -1,0 +1,79 @@
+The confirmation rule read by step instead of by listing.
+
+    PYTHONHASHSEED=0 python experiments/directly_before_steps.py > results/directly_before_steps.txt
+
+The task-type models require a customer message directly before every change
+(directly_before). Until 2026-11-14 the engine read that rule over the listing,
+so a lookup that the agent issued in the same turn as the change, but that the
+source lists first, broke the rule (Appendix B of the thesis). Since then
+Reference.directly_before_steps is on by default: the engine looks past the
+events of the change's own step as well, so the listing of calls issued together
+cannot change the verdict. This script compares the two readings.
+
+The frozen model files are not changed: each model is built exactly as before and
+copied with directly_before_steps=False for the earlier reading, so the files
+whose hashes were recorded before scoring stay as they are. For claude-opus-4-5
+and for the
+fifteen agents of cross_agent.py, per domain, the script reports:
+
+  1. the runs whose verdict changes when the rule reads steps, with the
+     per-action label of each run;
+  2. agreement with the three labels for both readings;
+  3. listing dependence: in how many runs some of 20 seeded shuffles of the
+     events within each step changes the verdict, for both readings.
+
+=== airline, claude-opus-4-5: 172 scorable runs ===
+  1. verdicts that change when the confirmation rule reads steps: 0
+  2. agreement with the labels
+     listing  action        flags    16  prec 0.938  rec 0.405  kappa 0.501
+     listing  action-or-db  flags    16  prec 1.000  rec 0.410  kappa 0.518
+     listing  reward        flags    16  prec 0.938  rec 0.500  kappa 0.604
+     steps    action        flags    16  prec 0.938  rec 0.405  kappa 0.501
+     steps    action-or-db  flags    16  prec 1.000  rec 0.410  kappa 0.518
+     steps    reward        flags    16  prec 0.938  rec 0.500  kappa 0.604
+  3. listing dependence over 20 seeded shuffles per run
+     listing  verdict changes in 5 of 172 runs
+     steps    verdict changes in 0 of 172 runs
+
+=== airline, fifteen agents: 2576 scorable runs ===
+  1. verdicts that change when the confirmation rule reads steps: 2
+     glm-5-think_sierra_2026-03-02  task   37 trial 0: flagged -> compliant; per-action label compliant
+     gpt-4-1-mini_openai_2024-06-20  task    9 trial 3: flagged -> compliant; per-action label compliant
+  2. agreement with the labels
+     listing  action        flags   541  prec 0.736  rec 0.438  kappa 0.388
+     listing  action-or-db  flags   541  prec 0.939  rec 0.472  kappa 0.484
+     listing  reward        flags   541  prec 0.893  rec 0.564  kappa 0.585
+     steps    action        flags   539  prec 0.738  rec 0.438  kappa 0.389
+     steps    action-or-db  flags   539  prec 0.941  rec 0.471  kappa 0.484
+     steps    reward        flags   539  prec 0.894  rec 0.563  kappa 0.584
+  3. listing dependence over 20 seeded shuffles per run
+     listing  verdict changes in 17 of 2576 runs
+     steps    verdict changes in 0 of 2576 runs
+
+=== retail, claude-opus-4-5: 448 scorable runs ===
+  1. verdicts that change when the confirmation rule reads steps: 0
+  2. agreement with the labels
+     listing  action        flags    66  prec 0.924  rec 0.386  kappa 0.425
+     listing  action-or-db  flags    66  prec 0.985  rec 0.389  kappa 0.440
+     listing  reward        flags    66  prec 0.818  rec 0.581  kappa 0.612
+     steps    action        flags    66  prec 0.924  rec 0.386  kappa 0.425
+     steps    action-or-db  flags    66  prec 0.985  rec 0.389  kappa 0.440
+     steps    reward        flags    66  prec 0.818  rec 0.581  kappa 0.612
+  3. listing dependence over 20 seeded shuffles per run
+     listing  verdict changes in 3 of 448 runs
+     steps    verdict changes in 0 of 448 runs
+
+=== retail, fifteen agents: 6645 scorable runs ===
+  1. verdicts that change when the confirmation rule reads steps: 2
+     gpt-4-1-mini_openai_2024-06-20  task   43 trial 2: flagged -> compliant; per-action label violation
+     gpt-4-1_openai_2024-06-20  task   43 trial 2: flagged -> compliant; per-action label violation
+  2. agreement with the labels
+     listing  action        flags   979  prec 0.894  rec 0.314  kappa 0.316
+     listing  action-or-db  flags   979  prec 0.916  rec 0.312  kappa 0.314
+     listing  reward        flags   979  prec 0.765  rec 0.479  kappa 0.498
+     steps    action        flags   977  prec 0.894  rec 0.313  kappa 0.315
+     steps    action-or-db  flags   977  prec 0.916  rec 0.311  kappa 0.314
+     steps    reward        flags   977  prec 0.765  rec 0.477  kappa 0.497
+  3. listing dependence over 20 seeded shuffles per run
+     listing  verdict changes in 26 of 6645 runs
+     steps    verdict changes in 0 of 6645 runs

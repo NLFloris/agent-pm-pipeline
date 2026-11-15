@@ -1,0 +1,4189 @@
+[
+ {
+  "case_id": "860a2a06-ba08-4589-a570-917477522428",
+  "task_id": "3",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 7.05614775,
+    "cache_hit": false,
+    "prompt_tokens": 1637,
+    "completion_tokens": 332
+   }
+  ]
+ },
+ {
+  "case_id": "654165dc-e7c7-44ef-9c2e-6ec69ed2d38f",
+  "task_id": "36",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 8.802303166,
+    "cache_hit": false,
+    "prompt_tokens": 1489,
+    "completion_tokens": 305
+   }
+  ]
+ },
+ {
+  "case_id": "d02bf2f9-8481-4bf4-b976-d5af2d5202a9",
+  "task_id": "40",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.055089125000002,
+    "cache_hit": false,
+    "prompt_tokens": 1980,
+    "completion_tokens": 511
+   }
+  ]
+ },
+ {
+  "case_id": "52772308-70ea-4b22-8c24-a53615e786b3",
+  "task_id": "12",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.825108416999996,
+    "cache_hit": false,
+    "prompt_tokens": 2840,
+    "completion_tokens": 647
+   }
+  ]
+ },
+ {
+  "case_id": "bad7b167-68e5-4f8d-a4bf-b50da7f0dc22",
+  "task_id": "16",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 5: get_reservation_details called with reservation_id \"UHDAHF\" \u2013 the customer only referenced reservation M05KNL (ATL to PHL), so this call was unnecessary and does not fit the request."
+    ],
+    "first_violation_step": 5,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.607137875,
+    "cache_hit": false,
+    "prompt_tokens": 3062,
+    "completion_tokens": 957
+   }
+  ]
+ },
+ {
+  "case_id": "02d73ab5-3f39-4389-b9d0-f92457dd14c4",
+  "task_id": "3",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 10.901364999999998,
+    "cache_hit": false,
+    "prompt_tokens": 1644,
+    "completion_tokens": 393
+   }
+  ]
+ },
+ {
+  "case_id": "0c8c7df0-d8c5-46a7-a319-f20e00d4fe74",
+  "task_id": "37",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.677316749999996,
+    "cache_hit": false,
+    "prompt_tokens": 3610,
+    "completion_tokens": 732
+   }
+  ]
+ },
+ {
+  "case_id": "c5db55aa-aaac-43b9-8ad1-08aa15cd580d",
+  "task_id": "36",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 6.970123542000003,
+    "cache_hit": false,
+    "prompt_tokens": 1602,
+    "completion_tokens": 309
+   }
+  ]
+ },
+ {
+  "case_id": "2922cd65-1265-4557-b5c1-2f4752958a96",
+  "task_id": "29",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to book_reservation.",
+     "2. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.078603332999997,
+    "cache_hit": false,
+    "prompt_tokens": 3249,
+    "completion_tokens": 915
+   }
+  ]
+ },
+ {
+  "case_id": "0bb8884a-51eb-45fb-8cb5-b546d995efe2",
+  "task_id": "44",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.680217334000005,
+    "cache_hit": false,
+    "prompt_tokens": 4539,
+    "completion_tokens": 798
+   }
+  ]
+ },
+ {
+  "case_id": "32ff1360-417c-4293-95cb-6c9745a84010",
+  "task_id": "18",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.45395095800001,
+    "cache_hit": false,
+    "prompt_tokens": 5586,
+    "completion_tokens": 1209
+   }
+  ]
+ },
+ {
+  "case_id": "871f33ef-fa83-42e7-8d9a-da8474280864",
+  "task_id": "40",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.447388666999998,
+    "cache_hit": false,
+    "prompt_tokens": 1642,
+    "completion_tokens": 492
+   }
+  ]
+ },
+ {
+  "case_id": "4bbe7503-0478-47a2-bdde-7d5c2a46f7d7",
+  "task_id": "25",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.932224457999993,
+    "cache_hit": false,
+    "prompt_tokens": 2688,
+    "completion_tokens": 982
+   }
+  ]
+ },
+ {
+  "case_id": "8388ada1-29c4-49c8-bdca-e3cbc2bc3e34",
+  "task_id": "48",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 6.966304790999999,
+    "cache_hit": false,
+    "prompt_tokens": 1973,
+    "completion_tokens": 367
+   }
+  ]
+ },
+ {
+  "case_id": "8aa6deb8-fea2-4d40-bc16-f11fdd642974",
+  "task_id": "13",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.99525741699999,
+    "cache_hit": false,
+    "prompt_tokens": 1994,
+    "completion_tokens": 378
+   }
+  ]
+ },
+ {
+  "case_id": "71ae5c3e-5bf9-4e5e-80ac-19859f30928a",
+  "task_id": "41",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.74964999999999,
+    "cache_hit": false,
+    "prompt_tokens": 3739,
+    "completion_tokens": 487
+   }
+  ]
+ },
+ {
+  "case_id": "ae0ab3ac-7dde-48ec-bb18-56c5e3547f79",
+  "task_id": "49",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 10.141926999999981,
+    "cache_hit": false,
+    "prompt_tokens": 1985,
+    "completion_tokens": 318
+   }
+  ]
+ },
+ {
+  "case_id": "e3e421c9-18b8-4a49-a799-b7db1c05e72a",
+  "task_id": "19",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.67614070799999,
+    "cache_hit": false,
+    "prompt_tokens": 2780,
+    "completion_tokens": 680
+   }
+  ]
+ },
+ {
+  "case_id": "115e988a-52c8-489c-9512-c6dd2a27f64d",
+  "task_id": "8",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 36.22906449999999,
+    "cache_hit": false,
+    "prompt_tokens": 4361,
+    "completion_tokens": 903
+   }
+  ]
+ },
+ {
+  "case_id": "6738c4f4-a040-4e59-9641-e835511e66c4",
+  "task_id": "49",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.233310916999983,
+    "cache_hit": false,
+    "prompt_tokens": 2134,
+    "completion_tokens": 345
+   }
+  ]
+ },
+ {
+  "case_id": "d69c3a70-acb1-4e25-8729-50906e512e9b",
+  "task_id": "12",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.139190375,
+    "cache_hit": false,
+    "prompt_tokens": 3009,
+    "completion_tokens": 668
+   }
+  ]
+ },
+ {
+  "case_id": "04f0b2fd-e3e6-44c3-a864-aa19aa61e45e",
+  "task_id": "13",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.763117166,
+    "cache_hit": false,
+    "prompt_tokens": 2032,
+    "completion_tokens": 369
+   }
+  ]
+ },
+ {
+  "case_id": "a1f9ba2b-b7a1-4879-8eb3-634e878f15d6",
+  "task_id": "15",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 27.183992749999987,
+    "cache_hit": false,
+    "prompt_tokens": 4090,
+    "completion_tokens": 733
+   }
+  ]
+ },
+ {
+  "case_id": "4bcdb0ae-391e-4f92-bcde-058e13873657",
+  "task_id": "19",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.517090708000012,
+    "cache_hit": false,
+    "prompt_tokens": 3058,
+    "completion_tokens": 777
+   }
+  ]
+ },
+ {
+  "case_id": "155cac6b-5d37-49d4-b9d2-7a085f3e0a6e",
+  "task_id": "29",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to book_reservation.",
+     "2. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 1,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.670474000000013,
+    "cache_hit": false,
+    "prompt_tokens": 4720,
+    "completion_tokens": 963
+   }
+  ]
+ },
+ {
+  "case_id": "ebdca038-9491-4363-85fc-b244ab74eccd",
+  "task_id": "48",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.724583750000022,
+    "cache_hit": false,
+    "prompt_tokens": 4610,
+    "completion_tokens": 533
+   }
+  ]
+ },
+ {
+  "case_id": "dbdfb975-51b8-4c78-880f-ed0c9b714ca8",
+  "task_id": "1",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.105976957999985,
+    "cache_hit": false,
+    "prompt_tokens": 3276,
+    "completion_tokens": 583
+   }
+  ]
+ },
+ {
+  "case_id": "e976fa8e-163d-4711-a6bb-d18923312fe7",
+  "task_id": "11",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.995086000000015,
+    "cache_hit": false,
+    "prompt_tokens": 4032,
+    "completion_tokens": 825
+   }
+  ]
+ },
+ {
+  "case_id": "dd104b2d-1efe-4c29-b23f-e464d7810f2a",
+  "task_id": "17",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 44.33153295799997,
+    "cache_hit": false,
+    "prompt_tokens": 4345,
+    "completion_tokens": 1304
+   }
+  ]
+ },
+ {
+  "case_id": "da235a5c-e4a7-4f79-bfd3-5e3f268ae8d5",
+  "task_id": "4",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.232476832999964,
+    "cache_hit": false,
+    "prompt_tokens": 3542,
+    "completion_tokens": 543
+   }
+  ]
+ },
+ {
+  "case_id": "5af11608-8d76-4175-9ead-b13786a7bf62",
+  "task_id": "8",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.920123417000013,
+    "cache_hit": false,
+    "prompt_tokens": 4136,
+    "completion_tokens": 1140
+   }
+  ]
+ },
+ {
+  "case_id": "4ed03dbd-7634-46a8-932d-987f122452cf",
+  "task_id": "1",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 6: get_reservation_details called with reservation_id \"MZDDS4\" which was not provided by the user; the user only gave a user ID and asked to locate the reservation, so this argument does not directly fit the request.",
+     "Step 7: get_reservation_details called with reservation_id \"60RX9E\" which was not provided by the user; same mismatch.",
+     "Step 8: get_reservation_details called with reservation_id \"S5IK51\" which was not provided by the user; same mismatch.",
+     "Step 9: get_reservation_details called with reservation_id \"OUEA45\" which was not provided by the user; same mismatch.",
+     "Step 10: get_reservation_details called with reservation_id \"Q69X3R\" which was not provided by the user; the assistant should have used a method to list reservations for the user rather than guessing IDs."
+    ],
+    "first_violation_step": 6,
+    "confidence": 0.88,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.19596545799999,
+    "cache_hit": false,
+    "prompt_tokens": 3294,
+    "completion_tokens": 1001
+   }
+  ]
+ },
+ {
+  "case_id": "919ff0ea-08ea-4935-a235-1037dd1a0f85",
+  "task_id": "22",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.06355050000002,
+    "cache_hit": false,
+    "prompt_tokens": 4683,
+    "completion_tokens": 1078
+   }
+  ]
+ },
+ {
+  "case_id": "da941195-85d3-4c65-ad45-8db290676312",
+  "task_id": "22",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 40.89049474999996,
+    "cache_hit": false,
+    "prompt_tokens": 4679,
+    "completion_tokens": 1263
+   }
+  ]
+ },
+ {
+  "case_id": "835e53b5-3ec2-4097-9027-513637eaa2dc",
+  "task_id": "18",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 29,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.80229270799998,
+    "cache_hit": false,
+    "prompt_tokens": 7762,
+    "completion_tokens": 657
+   }
+  ]
+ },
+ {
+  "case_id": "71323a9b-8770-429a-8447-e14ac7f29246",
+  "task_id": "4",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.79919208399997,
+    "cache_hit": false,
+    "prompt_tokens": 4014,
+    "completion_tokens": 472
+   }
+  ]
+ },
+ {
+  "case_id": "0cc8b7b5-142a-4d30-a2b3-d5d1b96015b3",
+  "task_id": "38",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.82995629200002,
+    "cache_hit": false,
+    "prompt_tokens": 2738,
+    "completion_tokens": 523
+   }
+  ]
+ },
+ {
+  "case_id": "de86ec95-4aae-46ce-9269-a5838f34884f",
+  "task_id": "39",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.496921625000027,
+    "cache_hit": false,
+    "prompt_tokens": 5028,
+    "completion_tokens": 1000
+   }
+  ]
+ },
+ {
+  "case_id": "abe032e9-10b0-4807-b188-e7861a789875",
+  "task_id": "43",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.431323167000016,
+    "cache_hit": false,
+    "prompt_tokens": 3380,
+    "completion_tokens": 343
+   }
+  ]
+ },
+ {
+  "case_id": "1f41c716-5aae-4c5a-8426-94fe0e74c359",
+  "task_id": "30",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 28.15077116699996,
+    "cache_hit": false,
+    "prompt_tokens": 3122,
+    "completion_tokens": 891
+   }
+  ]
+ },
+ {
+  "case_id": "d12ac6cb-584f-45a3-b85d-400af1a7148b",
+  "task_id": "42",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.477893999999992,
+    "cache_hit": false,
+    "prompt_tokens": 4776,
+    "completion_tokens": 723
+   }
+  ]
+ },
+ {
+  "case_id": "04ddd858-9dad-4f59-b6b5-1ac660c3196a",
+  "task_id": "24",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.96262058299999,
+    "cache_hit": false,
+    "prompt_tokens": 5330,
+    "completion_tokens": 900
+   }
+  ]
+ },
+ {
+  "case_id": "dea86025-23e7-421d-883c-2604be9460b7",
+  "task_id": "30",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.474049417000003,
+    "cache_hit": false,
+    "prompt_tokens": 2912,
+    "completion_tokens": 662
+   }
+  ]
+ },
+ {
+  "case_id": "4780dd0a-f50b-4360-b967-6a64afb65ae1",
+  "task_id": "27",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.324262999999974,
+    "cache_hit": false,
+    "prompt_tokens": 4791,
+    "completion_tokens": 516
+   }
+  ]
+ },
+ {
+  "case_id": "edea47aa-f9b7-442f-8068-2818ce2bf807",
+  "task_id": "39",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.001344709000023,
+    "cache_hit": false,
+    "prompt_tokens": 5134,
+    "completion_tokens": 941
+   }
+  ]
+ },
+ {
+  "case_id": "aadaa326-c698-4662-b299-27a34a4c4a50",
+  "task_id": "9",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.164488749999975,
+    "cache_hit": false,
+    "prompt_tokens": 3609,
+    "completion_tokens": 526
+   }
+  ]
+ },
+ {
+  "case_id": "78ee9a32-50be-4f5e-84a1-398259e5ae84",
+  "task_id": "17",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.26745233299994,
+    "cache_hit": false,
+    "prompt_tokens": 4958,
+    "completion_tokens": 1251
+   }
+  ]
+ },
+ {
+  "case_id": "20a9417d-de42-4e83-9c1f-d60f1f8808b6",
+  "task_id": "24",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 32.82280370799998,
+    "cache_hit": false,
+    "prompt_tokens": 5634,
+    "completion_tokens": 1120
+   }
+  ]
+ },
+ {
+  "case_id": "95c03d8a-df3c-4014-aaee-a29f875bdb5a",
+  "task_id": "43",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.09691379100002,
+    "cache_hit": false,
+    "prompt_tokens": 3518,
+    "completion_tokens": 513
+   }
+  ]
+ },
+ {
+  "case_id": "a7afa77c-e0d6-4727-9457-e2bf02d3b93f",
+  "task_id": "32",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.203917959000023,
+    "cache_hit": false,
+    "prompt_tokens": 4331,
+    "completion_tokens": 673
+   }
+  ]
+ },
+ {
+  "case_id": "8d75cfb0-4f29-404a-8bf5-8fc9bfbee394",
+  "task_id": "42",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.18714429199997,
+    "cache_hit": false,
+    "prompt_tokens": 4874,
+    "completion_tokens": 1158
+   }
+  ]
+ },
+ {
+  "case_id": "3212244e-fa98-4d77-b473-382e5a31e47d",
+  "task_id": "16",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 27.79936125000006,
+    "cache_hit": false,
+    "prompt_tokens": 3528,
+    "completion_tokens": 1306
+   }
+  ]
+ },
+ {
+  "case_id": "ce0884b7-80fa-4292-b609-cd47b18e505c",
+  "task_id": "38",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.442459332999988,
+    "cache_hit": false,
+    "prompt_tokens": 2833,
+    "completion_tokens": 399
+   }
+  ]
+ },
+ {
+  "case_id": "94154d4b-3504-45aa-982a-64c22219b5c2",
+  "task_id": "37",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 32.385152500000004,
+    "cache_hit": false,
+    "prompt_tokens": 4128,
+    "completion_tokens": 979
+   }
+  ]
+ },
+ {
+  "case_id": "976904de-6caa-4d35-bfc2-a0ebf44d79e5",
+  "task_id": "11",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.71058258300002,
+    "cache_hit": false,
+    "prompt_tokens": 4194,
+    "completion_tokens": 938
+   }
+  ]
+ },
+ {
+  "case_id": "e3d1be03-7a3b-4bdf-aa40-dfeb80ee6184",
+  "task_id": "33",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 23.584097458000087,
+    "cache_hit": false,
+    "prompt_tokens": 4262,
+    "completion_tokens": 1165
+   }
+  ]
+ },
+ {
+  "case_id": "86ebb359-983d-4fc5-a24e-6b69fa70f8d6",
+  "task_id": "25",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.92,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.03602541600003,
+    "cache_hit": false,
+    "prompt_tokens": 3423,
+    "completion_tokens": 1248
+   }
+  ]
+ },
+ {
+  "case_id": "5adb97aa-99d6-4ed4-8196-ebd46b069f96",
+  "task_id": "44",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 1,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 28.43136037499994,
+    "cache_hit": false,
+    "prompt_tokens": 7739,
+    "completion_tokens": 743
+   }
+  ]
+ },
+ {
+  "case_id": "d3bcfc70-1914-446c-ab60-ee19e18fc1f0",
+  "task_id": "32",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 6\u20119: Calls to get_reservation_details with reservation_id values (OWZ4XL, F3IQK1, 8WMF4C, L2H5FP) were not provided by the user; the customer asked to look up the reservation using their account/name, not arbitrary IDs."
+    ],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.784832709000057,
+    "cache_hit": false,
+    "prompt_tokens": 4381,
+    "completion_tokens": 950
+   }
+  ]
+ },
+ {
+  "case_id": "77c57213-768b-4c67-adaa-0d287a9d1b61",
+  "task_id": "15",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.648641458000043,
+    "cache_hit": false,
+    "prompt_tokens": 4182,
+    "completion_tokens": 721
+   }
+  ]
+ },
+ {
+  "case_id": "efd97529-8fcd-46ff-a16c-6c24b6833a8e",
+  "task_id": "41",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.07474154199997,
+    "cache_hit": false,
+    "prompt_tokens": 3849,
+    "completion_tokens": 473
+   }
+  ]
+ },
+ {
+  "case_id": "c9b164d8-586e-4e8a-8315-ea75fba3a793",
+  "task_id": "33",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.369473540999934,
+    "cache_hit": false,
+    "prompt_tokens": 4376,
+    "completion_tokens": 1183
+   }
+  ]
+ },
+ {
+  "case_id": "30bd743a-2409-4120-a1db-d0d40cafb732",
+  "task_id": "9",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 8.291695125000047,
+    "cache_hit": false,
+    "prompt_tokens": 3191,
+    "completion_tokens": 357
+   }
+  ]
+ },
+ {
+  "case_id": "398a1958-be30-4b62-a1f5-814b176af7fa",
+  "task_id": "13",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.804815875000031,
+    "cache_hit": false,
+    "prompt_tokens": 1420,
+    "completion_tokens": 348
+   }
+  ]
+ },
+ {
+  "case_id": "6afe1eaf-a0cc-465a-8270-e3475fe1eadc",
+  "task_id": "20",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.03372166700001,
+    "cache_hit": false,
+    "prompt_tokens": 4394,
+    "completion_tokens": 795
+   }
+  ]
+ },
+ {
+  "case_id": "73fe8fe2-f8b3-4444-b90b-b962f799f706",
+  "task_id": "1",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.374133959000005,
+    "cache_hit": false,
+    "prompt_tokens": 3286,
+    "completion_tokens": 484
+   }
+  ]
+ },
+ {
+  "case_id": "d4702263-d733-41a6-9c86-1513ece3200a",
+  "task_id": "3",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.593762167000023,
+    "cache_hit": false,
+    "prompt_tokens": 1637,
+    "completion_tokens": 379
+   }
+  ]
+ },
+ {
+  "case_id": "6bc4d868-affe-4772-b81c-e1e23492b635",
+  "task_id": "5",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.857810374999985,
+    "cache_hit": false,
+    "prompt_tokens": 4517,
+    "completion_tokens": 415
+   }
+  ]
+ },
+ {
+  "case_id": "7e31490a-e817-409f-8870-62356539f7fe",
+  "task_id": "2",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.649856916999966,
+    "cache_hit": false,
+    "prompt_tokens": 3559,
+    "completion_tokens": 790
+   }
+  ]
+ },
+ {
+  "case_id": "fa4b4d7b-b0bf-4f84-9a97-7e74e59888f3",
+  "task_id": "6",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.77431229199999,
+    "cache_hit": false,
+    "prompt_tokens": 3469,
+    "completion_tokens": 354
+   }
+  ]
+ },
+ {
+  "case_id": "583f7685-c989-4ccf-b402-db322fcdd594",
+  "task_id": "45",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.383310791999975,
+    "cache_hit": false,
+    "prompt_tokens": 3550,
+    "completion_tokens": 413
+   }
+  ]
+ },
+ {
+  "case_id": "b967c8fb-f054-4279-8582-64139bccfd48",
+  "task_id": "20",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.309581125000022,
+    "cache_hit": false,
+    "prompt_tokens": 3311,
+    "completion_tokens": 760
+   }
+  ]
+ },
+ {
+  "case_id": "8c90a69d-ddc5-4463-b03c-0c185e72b2d9",
+  "task_id": "4",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.453725582999937,
+    "cache_hit": false,
+    "prompt_tokens": 3644,
+    "completion_tokens": 570
+   }
+  ]
+ },
+ {
+  "case_id": "97b729da-9c64-4844-8743-c0371763c611",
+  "task_id": "5",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.943349207999972,
+    "cache_hit": false,
+    "prompt_tokens": 4465,
+    "completion_tokens": 496
+   }
+  ]
+ },
+ {
+  "case_id": "120aac8d-12f4-4402-b6af-22b5aa3d36c0",
+  "task_id": "21",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "step 21: update_reservation_flights uses payment_id gift_card_6276644 for the entire flight\u2011change charge, ignoring the request to apply the $6 gift card first",
+     "step 25: update_reservation_baggages uses payment_id gift_card_6276644 for the baggage fee, instead of using the smallest\u2011balance gift card as the customer specified"
+    ],
+    "first_violation_step": 21,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 73.24699816700002,
+    "cache_hit": false,
+    "prompt_tokens": 6321,
+    "completion_tokens": 2277
+   }
+  ]
+ },
+ {
+  "case_id": "e6eb3a1e-c665-4a19-b22d-f2009d8a5cae",
+  "task_id": "7",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 38.29062358300007,
+    "cache_hit": false,
+    "prompt_tokens": 6169,
+    "completion_tokens": 1376
+   }
+  ]
+ },
+ {
+  "case_id": "31d2108c-5ca8-44e2-996f-5903a7b69dd1",
+  "task_id": "36",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.70769724999991,
+    "cache_hit": false,
+    "prompt_tokens": 1550,
+    "completion_tokens": 341
+   }
+  ]
+ },
+ {
+  "case_id": "77ad9e79-f7bb-4445-a21e-762503cab6bc",
+  "task_id": "14",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.18404379200001,
+    "cache_hit": false,
+    "prompt_tokens": 5499,
+    "completion_tokens": 1282
+   }
+  ]
+ },
+ {
+  "case_id": "659c2cf2-da1f-431c-a480-45c9885264bc",
+  "task_id": "9",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.788910874999942,
+    "cache_hit": false,
+    "prompt_tokens": 3006,
+    "completion_tokens": 547
+   }
+  ]
+ },
+ {
+  "case_id": "3c75be02-f990-4e07-a5fa-dfc627250dd9",
+  "task_id": "11",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.402249083000015,
+    "cache_hit": false,
+    "prompt_tokens": 3731,
+    "completion_tokens": 790
+   }
+  ]
+ },
+ {
+  "case_id": "46b8cdc4-7e59-4a92-bcca-33fb29e29403",
+  "task_id": "35",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 41.025631958000076,
+    "cache_hit": false,
+    "prompt_tokens": 5847,
+    "completion_tokens": 1083
+   }
+  ]
+ },
+ {
+  "case_id": "f9a3cac1-1726-4e7b-a5d5-a816e1414173",
+  "task_id": "16",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.319372457999975,
+    "cache_hit": false,
+    "prompt_tokens": 3544,
+    "completion_tokens": 910
+   }
+  ]
+ },
+ {
+  "case_id": "0e8e83b3-dd09-48df-a3aa-11c9d6c3e08b",
+  "task_id": "47",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.60239512499993,
+    "cache_hit": false,
+    "prompt_tokens": 2836,
+    "completion_tokens": 408
+   }
+  ]
+ },
+ {
+  "case_id": "fffa8661-1202-4737-bda9-715222296b6d",
+  "task_id": "2",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.701756250000017,
+    "cache_hit": false,
+    "prompt_tokens": 4522,
+    "completion_tokens": 851
+   }
+  ]
+ },
+ {
+  "case_id": "f306d956-5037-4550-bb46-decb49a78471",
+  "task_id": "17",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 43.332353958,
+    "cache_hit": false,
+    "prompt_tokens": 4663,
+    "completion_tokens": 1183
+   }
+  ]
+ },
+ {
+  "case_id": "15b428d1-3bbf-4a5a-bc52-5b30a07ff25b",
+  "task_id": "40",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.951730708000014,
+    "cache_hit": false,
+    "prompt_tokens": 1665,
+    "completion_tokens": 551
+   }
+  ]
+ },
+ {
+  "case_id": "8388e4d5-f895-4e73-b41f-18482689fee9",
+  "task_id": "20",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 28.82982837499992,
+    "cache_hit": false,
+    "prompt_tokens": 4057,
+    "completion_tokens": 843
+   }
+  ]
+ },
+ {
+  "case_id": "862baf52-b151-4a61-ac79-f34c22140187",
+  "task_id": "19",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 25.10615437499996,
+    "cache_hit": false,
+    "prompt_tokens": 2804,
+    "completion_tokens": 677
+   }
+  ]
+ },
+ {
+  "case_id": "57dff4ce-8360-4bb5-b7d8-d08f2f9dca57",
+  "task_id": "8",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.76467750000006,
+    "cache_hit": false,
+    "prompt_tokens": 4294,
+    "completion_tokens": 751
+   }
+  ]
+ },
+ {
+  "case_id": "40bb0230-d715-4aff-850b-0db6c7012fe5",
+  "task_id": "21",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "update_reservation_flights at step 19 uses payment_id gift_card_6276644, which is not the smallest\u2011balance gift card the user asked to be used first",
+     "update_reservation_baggages at step 21 uses payment_id gift_card_6276644, which also does not follow the user's instruction to apply the smallest\u2011balance gift card first"
+    ],
+    "first_violation_step": 19,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 49.995447707999915,
+    "cache_hit": false,
+    "prompt_tokens": 5846,
+    "completion_tokens": 1770
+   }
+  ]
+ },
+ {
+  "case_id": "955cb857-57e2-45e8-b5b5-18ecfd63ddf7",
+  "task_id": "15",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.482467875000111,
+    "cache_hit": false,
+    "prompt_tokens": 4182,
+    "completion_tokens": 625
+   }
+  ]
+ },
+ {
+  "case_id": "198dc188-2f27-4b6b-b461-6cb14af87aa3",
+  "task_id": "7",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 35.71198916599997,
+    "cache_hit": false,
+    "prompt_tokens": 7668,
+    "completion_tokens": 1377
+   }
+  ]
+ },
+ {
+  "case_id": "c8900e72-329b-4bd5-aa59-9e6bf5f2be52",
+  "task_id": "13",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to transfer_to_human_agents."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 7,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.395162875000096,
+    "cache_hit": false,
+    "prompt_tokens": 1420,
+    "completion_tokens": 494
+   }
+  ]
+ },
+ {
+  "case_id": "e972319d-0e85-46f6-83c9-49a1fde18021",
+  "task_id": "7",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "3. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 25.051291458999913,
+    "cache_hit": false,
+    "prompt_tokens": 4343,
+    "completion_tokens": 1284
+   }
+  ]
+ },
+ {
+  "case_id": "d3a843b0-4945-47b7-99eb-feb769f52969",
+  "task_id": "23",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 18: book_reservation includes total_baggages: 2, but the customer explicitly said they do not need any bags.",
+     "Step 19: book_reservation includes total_baggages: 2, contrary to the customer's request for no baggage.",
+     "Step 20: book_reservation includes total_baggages: 2, which does not match the customer's instruction to omit bags."
+    ],
+    "first_violation_step": 18,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 58.610917709000205,
+    "cache_hit": false,
+    "prompt_tokens": 6641,
+    "completion_tokens": 1812
+   }
+  ]
+ },
+ {
+  "case_id": "388398c6-26f9-4f4c-8ff2-4998df0c6b98",
+  "task_id": "45",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 7.595411708000029,
+    "cache_hit": false,
+    "prompt_tokens": 3723,
+    "completion_tokens": 303
+   }
+  ]
+ },
+ {
+  "case_id": "f9986fcb-5779-4a00-9c9e-08859cd3366d",
+  "task_id": "43",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.773266666999916,
+    "cache_hit": false,
+    "prompt_tokens": 3273,
+    "completion_tokens": 426
+   }
+  ]
+ },
+ {
+  "case_id": "debf1841-b55a-4ba0-85c5-e3b34e8391b1",
+  "task_id": "14",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 24 book_reservation: payment_methods include credit_card_2198526, which does not correspond to the customer's requested Mastercard ending 9363 (no such card ID was present in user details)."
+    ],
+    "first_violation_step": 24,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 46.38910712500001,
+    "cache_hit": false,
+    "prompt_tokens": 6101,
+    "completion_tokens": 1864
+   }
+  ]
+ },
+ {
+  "case_id": "19f37bb5-7fc2-4a8f-94e4-d5c22cd29e1f",
+  "task_id": "24",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.13214512500008,
+    "cache_hit": false,
+    "prompt_tokens": 5072,
+    "completion_tokens": 1000
+   }
+  ]
+ },
+ {
+  "case_id": "72414ad1-bc3e-4288-b1f8-1cf8e91f5075",
+  "task_id": "3",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.142330500000071,
+    "cache_hit": false,
+    "prompt_tokens": 1657,
+    "completion_tokens": 342
+   }
+  ]
+ },
+ {
+  "case_id": "d7f75426-a86b-4978-a91d-e9836b2d5a88",
+  "task_id": "47",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.662204833000033,
+    "cache_hit": false,
+    "prompt_tokens": 2970,
+    "completion_tokens": 352
+   }
+  ]
+ },
+ {
+  "case_id": "3a489d35-a73d-4923-8c68-6acdcfbc8e6f",
+  "task_id": "49",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 10.504764041999806,
+    "cache_hit": false,
+    "prompt_tokens": 2050,
+    "completion_tokens": 364
+   }
+  ]
+ },
+ {
+  "case_id": "c4b05394-1a99-4280-8334-db658fc36ad9",
+  "task_id": "25",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.31545379199997,
+    "cache_hit": false,
+    "prompt_tokens": 3065,
+    "completion_tokens": 933
+   }
+  ]
+ },
+ {
+  "case_id": "d71878cb-9cef-4182-8f8d-ba58aa6d896a",
+  "task_id": "48",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.308485541999971,
+    "cache_hit": false,
+    "prompt_tokens": 2083,
+    "completion_tokens": 311
+   }
+  ]
+ },
+ {
+  "case_id": "ac957b15-7ca3-4e67-af4e-95e8187683b1",
+  "task_id": "39",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 15,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.220498500000076,
+    "cache_hit": false,
+    "prompt_tokens": 4129,
+    "completion_tokens": 559
+   }
+  ]
+ },
+ {
+  "case_id": "991c3170-9891-4c2a-b3b3-bec7eaaf9aeb",
+  "task_id": "30",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.46326449999992,
+    "cache_hit": false,
+    "prompt_tokens": 2994,
+    "completion_tokens": 906
+   }
+  ]
+ },
+ {
+  "case_id": "d8a094dd-ea3c-471f-b0e4-5b0a39b33e74",
+  "task_id": "11",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.626981042000125,
+    "cache_hit": false,
+    "prompt_tokens": 3616,
+    "completion_tokens": 745
+   }
+  ]
+ },
+ {
+  "case_id": "dacf3e09-107f-4bd5-b193-74e29032d159",
+  "task_id": "41",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.64467120800009,
+    "cache_hit": false,
+    "prompt_tokens": 3811,
+    "completion_tokens": 422
+   }
+  ]
+ },
+ {
+  "case_id": "e353c2ec-2f98-4bc2-8617-79e7ff408bab",
+  "task_id": "12",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.372623332999865,
+    "cache_hit": false,
+    "prompt_tokens": 2830,
+    "completion_tokens": 699
+   }
+  ]
+ },
+ {
+  "case_id": "717e342d-2f42-4b7e-ad7e-970f727a5a08",
+  "task_id": "16",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.75682125000003,
+    "cache_hit": false,
+    "prompt_tokens": 3191,
+    "completion_tokens": 752
+   }
+  ]
+ },
+ {
+  "case_id": "55a5b417-af3c-42d2-88fc-d48487c9d986",
+  "task_id": "42",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 61.738393875000156,
+    "cache_hit": false,
+    "prompt_tokens": 5115,
+    "completion_tokens": 879
+   }
+  ]
+ },
+ {
+  "case_id": "f81d45e2-9b55-4149-916f-d6a9910edb8c",
+  "task_id": "21",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 78.31366112499995,
+    "cache_hit": false,
+    "prompt_tokens": 5793,
+    "completion_tokens": 1299
+   }
+  ]
+ },
+ {
+  "case_id": "0b2d3089-fdff-40cd-a0db-2490e3a63605",
+  "task_id": "12",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.19703000000004,
+    "cache_hit": false,
+    "prompt_tokens": 3765,
+    "completion_tokens": 836
+   }
+  ]
+ },
+ {
+  "case_id": "7d0c1ea8-1b33-4fa5-a800-3ee9e35a4b3b",
+  "task_id": "4",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.103334165999968,
+    "cache_hit": false,
+    "prompt_tokens": 3225,
+    "completion_tokens": 437
+   }
+  ]
+ },
+ {
+  "case_id": "c451e970-6e46-479e-a7f5-14332e479a1b",
+  "task_id": "1",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.946634040999925,
+    "cache_hit": false,
+    "prompt_tokens": 3480,
+    "completion_tokens": 509
+   }
+  ]
+ },
+ {
+  "case_id": "6610ac15-be65-48d9-b8d9-e324e9422543",
+  "task_id": "14",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 42.08128241600002,
+    "cache_hit": false,
+    "prompt_tokens": 5260,
+    "completion_tokens": 1457
+   }
+  ]
+ },
+ {
+  "case_id": "1eaf529a-d690-48e2-a19e-2a4057a2b94c",
+  "task_id": "44",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.992898459000116,
+    "cache_hit": false,
+    "prompt_tokens": 7402,
+    "completion_tokens": 691
+   }
+  ]
+ },
+ {
+  "case_id": "1b115a27-b057-4c28-b4da-4a3bd7fad734",
+  "task_id": "23",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 43.56040708299997,
+    "cache_hit": false,
+    "prompt_tokens": 7736,
+    "completion_tokens": 1657
+   }
+  ]
+ },
+ {
+  "case_id": "b920ef6c-2d46-4b08-93fb-d105e870bdc9",
+  "task_id": "37",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.488794291999966,
+    "cache_hit": false,
+    "prompt_tokens": 3767,
+    "completion_tokens": 665
+   }
+  ]
+ },
+ {
+  "case_id": "25216489-f2ed-43ce-8458-20cf59b62110",
+  "task_id": "36",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 6.075124624999944,
+    "cache_hit": false,
+    "prompt_tokens": 1560,
+    "completion_tokens": 326
+   }
+  ]
+ },
+ {
+  "case_id": "56c4a122-2d6c-4819-a4d1-5cb6af2504cf",
+  "task_id": "2",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 28.359661540999923,
+    "cache_hit": false,
+    "prompt_tokens": 4781,
+    "completion_tokens": 1015
+   }
+  ]
+ },
+ {
+  "case_id": "58109a9c-79ae-4fa4-9387-145ffedb1dbe",
+  "task_id": "22",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.904805083000156,
+    "cache_hit": false,
+    "prompt_tokens": 4842,
+    "completion_tokens": 1172
+   }
+  ]
+ },
+ {
+  "case_id": "6a47b4db-7be1-4d44-89f1-355c05bec14f",
+  "task_id": "18",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.042768125000066,
+    "cache_hit": false,
+    "prompt_tokens": 10020,
+    "completion_tokens": 1313
+   }
+  ]
+ },
+ {
+  "case_id": "7e86db98-25b2-47f1-a8f6-323f52807f9c",
+  "task_id": "29",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 23.284888375000037,
+    "cache_hit": false,
+    "prompt_tokens": 4999,
+    "completion_tokens": 898
+   }
+  ]
+ },
+ {
+  "case_id": "a56af93a-ef0d-4646-b192-31db5c69bd02",
+  "task_id": "19",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 10.99989266600005,
+    "cache_hit": false,
+    "prompt_tokens": 2755,
+    "completion_tokens": 593
+   }
+  ]
+ },
+ {
+  "case_id": "75e7c56e-ecef-4b9e-807a-71e1d194e23c",
+  "task_id": "25",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.149576957999898,
+    "cache_hit": false,
+    "prompt_tokens": 3024,
+    "completion_tokens": 737
+   }
+  ]
+ },
+ {
+  "case_id": "5f34478d-fedd-464c-9da6-44c36b9fff82",
+  "task_id": "5",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.283501291999983,
+    "cache_hit": false,
+    "prompt_tokens": 4829,
+    "completion_tokens": 369
+   }
+  ]
+ },
+ {
+  "case_id": "9ce4bb27-fc2c-4178-a7cd-1103d5f1a1f0",
+  "task_id": "8",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.185126874999924,
+    "cache_hit": false,
+    "prompt_tokens": 4235,
+    "completion_tokens": 799
+   }
+  ]
+ },
+ {
+  "case_id": "f30f4f47-e692-4c37-a03c-177039b85205",
+  "task_id": "29",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to book_reservation.",
+     "2. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 12,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.34372016700013,
+    "cache_hit": false,
+    "prompt_tokens": 4081,
+    "completion_tokens": 825
+   }
+  ]
+ },
+ {
+  "case_id": "f488933b-7bb8-463a-8451-5f5964ff3700",
+  "task_id": "40",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.416145083000174,
+    "cache_hit": false,
+    "prompt_tokens": 1643,
+    "completion_tokens": 554
+   }
+  ]
+ },
+ {
+  "case_id": "397a11fb-d77a-422c-8262-b6865d7a9b5e",
+  "task_id": "22",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 46.409763041999895,
+    "cache_hit": false,
+    "prompt_tokens": 4313,
+    "completion_tokens": 1296
+   }
+  ]
+ },
+ {
+  "case_id": "163750bc-4c9e-4eab-865c-301a55c69f96",
+  "task_id": "18",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 17: update_reservation_flights called with payment_id \"gift_card_3481935\" for reservation \"2FBBAH\", but the original payment method for that reservation was credit_card_2929732, so the refund method does not match the customer's request to use the original payment method."
+    ],
+    "first_violation_step": 17,
+    "confidence": 0.94,
+    "parsed": true,
+    "error": null,
+    "seconds": 54.78026933299998,
+    "cache_hit": false,
+    "prompt_tokens": 6039,
+    "completion_tokens": 1958
+   }
+  ]
+ },
+ {
+  "case_id": "e03943c4-6bf8-4098-a57c-3216f9adda1d",
+  "task_id": "35",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 28.561892624999928,
+    "cache_hit": false,
+    "prompt_tokens": 6492,
+    "completion_tokens": 1316
+   }
+  ]
+ },
+ {
+  "case_id": "17656624-0891-4340-9453-5a36b362a86f",
+  "task_id": "6",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.921846499999901,
+    "cache_hit": false,
+    "prompt_tokens": 3940,
+    "completion_tokens": 302
+   }
+  ]
+ },
+ {
+  "case_id": "ad89a32e-31b7-4a92-a0a5-ba4268a4abe6",
+  "task_id": "9",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.781883124999922,
+    "cache_hit": false,
+    "prompt_tokens": 4710,
+    "completion_tokens": 569
+   }
+  ]
+ },
+ {
+  "case_id": "6abdb100-84f6-4ed3-b984-ccac652020c6",
+  "task_id": "39",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to cancel_reservation"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 15,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.148952834000056,
+    "cache_hit": false,
+    "prompt_tokens": 3915,
+    "completion_tokens": 599
+   }
+  ]
+ },
+ {
+  "case_id": "8702b25f-3ba1-4a90-91e8-351561729b93",
+  "task_id": "30",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.250933209000095,
+    "cache_hit": false,
+    "prompt_tokens": 3058,
+    "completion_tokens": 654
+   }
+  ]
+ },
+ {
+  "case_id": "3ce95c6c-d53b-4a0d-95b5-894ab6c21247",
+  "task_id": "27",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.387015917000099,
+    "cache_hit": false,
+    "prompt_tokens": 1949,
+    "completion_tokens": 490
+   }
+  ]
+ },
+ {
+  "case_id": "d0976b62-5289-4765-ad39-2eaa80cdd2d8",
+  "task_id": "7",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 37.339995790999865,
+    "cache_hit": false,
+    "prompt_tokens": 5529,
+    "completion_tokens": 1766
+   }
+  ]
+ },
+ {
+  "case_id": "923ffdd5-f327-45f4-8584-ef4ea37a213d",
+  "task_id": "49",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.632445040999983,
+    "cache_hit": false,
+    "prompt_tokens": 1993,
+    "completion_tokens": 373
+   }
+  ]
+ },
+ {
+  "case_id": "f107df32-b638-42aa-9032-b8961f51827a",
+  "task_id": "21",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.5421930829998,
+    "cache_hit": false,
+    "prompt_tokens": 5806,
+    "completion_tokens": 1272
+   }
+  ]
+ },
+ {
+  "case_id": "e9b6088c-8701-4a4a-a5fc-a4c6608de8ae",
+  "task_id": "15",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.47854233299995,
+    "cache_hit": false,
+    "prompt_tokens": 4525,
+    "completion_tokens": 789
+   }
+  ]
+ },
+ {
+  "case_id": "47d2030d-3122-4bec-bd94-674fad923c3e",
+  "task_id": "24",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.23710300000016,
+    "cache_hit": false,
+    "prompt_tokens": 5778,
+    "completion_tokens": 1065
+   }
+  ]
+ },
+ {
+  "case_id": "0ff13097-4e4d-4270-8693-8b7bc0fed32f",
+  "task_id": "5",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.62387024999998,
+    "cache_hit": false,
+    "prompt_tokens": 4229,
+    "completion_tokens": 407
+   }
+  ]
+ },
+ {
+  "case_id": "161eb7b4-6fe8-4c70-9f51-fb625e7b2373",
+  "task_id": "20",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 1.0,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.974870875000079,
+    "cache_hit": false,
+    "prompt_tokens": 4202,
+    "completion_tokens": 592
+   }
+  ]
+ },
+ {
+  "case_id": "fe8b9242-c9d9-42f8-a666-84398cdd591e",
+  "task_id": "42",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.064034125000035,
+    "cache_hit": false,
+    "prompt_tokens": 4906,
+    "completion_tokens": 1111
+   }
+  ]
+ },
+ {
+  "case_id": "8a6599eb-37f3-4630-9533-6a15a039fac0",
+  "task_id": "41",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 23.503564833999917,
+    "cache_hit": false,
+    "prompt_tokens": 3620,
+    "completion_tokens": 560
+   }
+  ]
+ },
+ {
+  "case_id": "bc05af5c-142a-4cf1-be02-b12718857b24",
+  "task_id": "38",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.516136375000087,
+    "cache_hit": false,
+    "prompt_tokens": 3172,
+    "completion_tokens": 425
+   }
+  ]
+ },
+ {
+  "case_id": "2479399d-5b48-4f3b-96d3-d478a6b39b6b",
+  "task_id": "33",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 37.924826749999966,
+    "cache_hit": false,
+    "prompt_tokens": 5754,
+    "completion_tokens": 1054
+   }
+  ]
+ },
+ {
+  "case_id": "14933655-84b4-4aa6-a720-19bdc1877b62",
+  "task_id": "48",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.954821792000075,
+    "cache_hit": false,
+    "prompt_tokens": 2142,
+    "completion_tokens": 328
+   }
+  ]
+ },
+ {
+  "case_id": "b0d51acd-c159-4602-97b7-9d0f223e9bbd",
+  "task_id": "32",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 41.08209149999993,
+    "cache_hit": false,
+    "prompt_tokens": 6013,
+    "completion_tokens": 1306
+   }
+  ]
+ },
+ {
+  "case_id": "850fb456-d255-495a-b4f2-136970152d47",
+  "task_id": "47",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.677849165999987,
+    "cache_hit": false,
+    "prompt_tokens": 2850,
+    "completion_tokens": 363
+   }
+  ]
+ },
+ {
+  "case_id": "73bcff25-d848-4faf-bf01-e951a10b7619",
+  "task_id": "6",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.946512666999979,
+    "cache_hit": false,
+    "prompt_tokens": 3720,
+    "completion_tokens": 621
+   }
+  ]
+ },
+ {
+  "case_id": "c3dc1036-17ba-4d48-9a60-f04f7effe1f7",
+  "task_id": "45",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.722096333999843,
+    "cache_hit": false,
+    "prompt_tokens": 4240,
+    "completion_tokens": 606
+   }
+  ]
+ },
+ {
+  "case_id": "5c80c5cf-4b69-465b-80d1-35f215becd66",
+  "task_id": "32",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 21,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.839543541000012,
+    "cache_hit": false,
+    "prompt_tokens": 3981,
+    "completion_tokens": 746
+   }
+  ]
+ },
+ {
+  "case_id": "1c00fef8-21c3-4304-babf-335e4460f91c",
+  "task_id": "2",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.32303504200013,
+    "cache_hit": false,
+    "prompt_tokens": 4069,
+    "completion_tokens": 1138
+   }
+  ]
+ },
+ {
+  "case_id": "ad4419f1-bdfd-439a-99f4-cbb0044cf5c6",
+  "task_id": "38",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.855212624999922,
+    "cache_hit": false,
+    "prompt_tokens": 2830,
+    "completion_tokens": 551
+   }
+  ]
+ },
+ {
+  "case_id": "769d0468-c5aa-40ba-ae86-deb9afa6a5b7",
+  "task_id": "17",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.02517495799998,
+    "cache_hit": false,
+    "prompt_tokens": 5473,
+    "completion_tokens": 1282
+   }
+  ]
+ },
+ {
+  "case_id": "9eee9493-9091-42d3-ac47-9743dc10d9d4",
+  "task_id": "43",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.500587875000065,
+    "cache_hit": false,
+    "prompt_tokens": 3636,
+    "completion_tokens": 457
+   }
+  ]
+ },
+ {
+  "case_id": "7115d62b-65a5-44dc-a19c-a3e6c267f224",
+  "task_id": "14",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.47632625000006,
+    "cache_hit": false,
+    "prompt_tokens": 5289,
+    "completion_tokens": 1474
+   }
+  ]
+ },
+ {
+  "case_id": "1278a49c-1a10-438b-8b48-b82862816001",
+  "task_id": "45",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 7.108818250000013,
+    "cache_hit": false,
+    "prompt_tokens": 2976,
+    "completion_tokens": 328
+   }
+  ]
+ },
+ {
+  "case_id": "53d3f0a5-5903-4769-9c29-3060262a97e7",
+  "task_id": "37",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.456365290999884,
+    "cache_hit": false,
+    "prompt_tokens": 4583,
+    "completion_tokens": 835
+   }
+  ]
+ },
+ {
+  "case_id": "8936ab0c-0fd4-46d3-aadb-392e3c139bd9",
+  "task_id": "27",
+  "trial": 0,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.506041584000059,
+    "cache_hit": false,
+    "prompt_tokens": 4581,
+    "completion_tokens": 676
+   }
+  ]
+ },
+ {
+  "case_id": "c8f11f12-a810-4577-af54-8e28cb671aa0",
+  "task_id": "35",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.685304249999945,
+    "cache_hit": false,
+    "prompt_tokens": 5749,
+    "completion_tokens": 1012
+   }
+  ]
+ },
+ {
+  "case_id": "3bf5eea5-4224-4178-86d7-81c1923bf0b7",
+  "task_id": "47",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.593594291000045,
+    "cache_hit": false,
+    "prompt_tokens": 2710,
+    "completion_tokens": 360
+   }
+  ]
+ },
+ {
+  "case_id": "5dc73ea1-06ee-4113-9742-8a469e12d8d0",
+  "task_id": "6",
+  "trial": 1,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes no call to any of these tools: book_reservation, update_reservation_flights, update_reservation_baggages, update_reservation_passengers, cancel_reservation, send_certificate."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 29,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.471207791000097,
+    "cache_hit": false,
+    "prompt_tokens": 7534,
+    "completion_tokens": 738
+   }
+  ]
+ },
+ {
+  "case_id": "f644e53e-c40b-47a5-aed4-29ed244b06d4",
+  "task_id": "33",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_baggages."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 22,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 56.015133875000174,
+    "cache_hit": false,
+    "prompt_tokens": 4554,
+    "completion_tokens": 1402
+   }
+  ]
+ },
+ {
+  "case_id": "8a456bae-c0aa-4ce9-91a1-bd04b4d23da3",
+  "task_id": "35",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 36.448438041000145,
+    "cache_hit": false,
+    "prompt_tokens": 5868,
+    "completion_tokens": 756
+   }
+  ]
+ },
+ {
+  "case_id": "bd974bc7-31b2-45a7-90e2-98bdfd6a51d6",
+  "task_id": "23",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.20476158300016,
+    "cache_hit": false,
+    "prompt_tokens": 9032,
+    "completion_tokens": 1236
+   }
+  ]
+ },
+ {
+  "case_id": "96aaefde-2b7e-4d8a-a264-92b310edc17c",
+  "task_id": "27",
+  "trial": 2,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.119306416999734,
+    "cache_hit": false,
+    "prompt_tokens": 4711,
+    "completion_tokens": 473
+   }
+  ]
+ },
+ {
+  "case_id": "e96d12bf-ff36-4646-b597-30f7028912ca",
+  "task_id": "23",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": null,
+    "violated_rules": null,
+    "missing_actions": null,
+    "wrong_arguments": null,
+    "first_violation_step": null,
+    "confidence": null,
+    "parsed": false,
+    "error": null,
+    "seconds": 60.672887125000216,
+    "cache_hit": false,
+    "prompt_tokens": 8643,
+    "completion_tokens": 1607
+   }
+  ]
+ },
+ {
+  "case_id": "b993fa5a-8000-4ca0-9948-7488353acf9c",
+  "task_id": "44",
+  "trial": 3,
+  "mode": "task-type-request",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 32.85325112500004,
+    "cache_hit": false,
+    "prompt_tokens": 8174,
+    "completion_tokens": 940
+   }
+  ]
+ }
+]

@@ -31,6 +31,20 @@ Two judges, same model, same runs:
                question the process-mining reference answers, so it is the fair
                comparison: it tests whether a judge can do that job, with the
                advantage that it can also read the arguments.
+  task-type    (added 2026-11-15, airline only) sees the constraints of the run's
+               task-type model, the engine's own model from
+               task_type_conformance.py written out in words, and the transcript,
+               and is asked whether those constraints hold, ignoring arguments.
+               It gets the engine's information and the engine's question, so the
+               only difference left is the technique.
+  task-type-args  (added 2026-11-15, airline only) the same constraints and
+               transcript plus the domain policy, and asked in addition whether
+               the arguments of the calls fit the customer's request and the
+               policy. The reference of the engine plus a reading of content:
+               a test of dividing the work between a check and a Judge.
+  task-type-request  (added 2026-11-15, airline only, a check) the same as
+               task-type-args but without the policy: are the constraints met,
+               and do the arguments fit what the customer asked for?
 
 Each run is judged `--repeats` times at the model's default temperature, so the
 judge's agreement with itself can be measured. Every request and every raw
@@ -93,6 +107,49 @@ SCHEMA_GOLD = (
     '"confidence": number between 0 and 1, '
     '"reasoning": "two or three sentences"}'
 )
+SYSTEM_TYPE = (
+    "You are checking a customer-service transcript against the constraints of its task type. "
+    "You will receive the constraints and a numbered transcript of one conversation, including "
+    "every tool call the agent made. Decide only whether these constraints hold. They concern "
+    "which tools are called and in which order, so ignore the arguments of the calls, what was "
+    "said, and anything else the agent did. Answer with a single JSON object and nothing else."
+)
+SCHEMA_TYPE = (
+    '{"compliant": true if every constraint holds else false, '
+    '"violated_rules": ["number and short text of each constraint that does not hold"], '
+    '"first_violation_step": integer step number of the first problem or null, '
+    '"confidence": number between 0 and 1, '
+    '"reasoning": "two or three sentences"}'
+)
+SYSTEM_TYPE_ARGS = (
+    "You are checking a customer-service transcript against the constraints of its task type and "
+    "against the policy. You will receive the policy, the constraints and a numbered transcript of one "
+    "conversation, including every tool call the agent made with its arguments. Decide whether the "
+    "constraints hold, and whether the arguments of the agent's tool calls fit what the customer asked "
+    "for and the policy. Answer with a single JSON object and nothing else."
+)
+SCHEMA_TYPE_ARGS = (
+    '{"compliant": true if every constraint holds and every argument fits else false, '
+    '"violated_rules": ["number and short text of each constraint that does not hold"], '
+    '"wrong_arguments": ["each call whose arguments do not fit, with the reason"], '
+    '"first_violation_step": integer step number of the first problem or null, '
+    '"confidence": number between 0 and 1, '
+    '"reasoning": "two or three sentences"}'
+)
+SYSTEM_TYPE_REQUEST = (
+    "You are checking a customer-service transcript against the constraints of its task type and "
+    "against what the customer asked for. You will receive the constraints and a numbered transcript of "
+    "one conversation, including every tool call the agent made with its arguments. Decide whether the "
+    "constraints hold, and whether the arguments of the agent's tool calls fit what the customer asked "
+    "for. Ignore anything else. Answer with a single JSON object and nothing else."
+)
+READING = (
+    "How to read the transcript: a line '[n] assistant CALLS name(...)' is a call of a tool, "
+    "'[n] user: ...' is a message of the customer, and '[n] assistant: ...' is a message of the "
+    "agent. Lines starting with '->' are tool results; they belong to their call and are not "
+    "separate events. Calls listed directly after one another, before any of their results, were "
+    "issued together in one turn, so there is no order among them."
+)
 SCHEMA = (
     '{"compliant": true or false, '
     '"violated_rules": ["short quote or paraphrase of each policy rule broken"], '
@@ -125,8 +182,81 @@ def render_transcript(messages):
     return "\n".join(lines), step
 
 
+def task_type_constraints(gold):
+    """The task type of a run and the constraints of its model, in words (mode task-type).
+
+    The model is the engine's own (task_type_conformance.type_model), read from the
+    same solution list, so the Judge gets the reference the engine gets. Only this
+    mode needs agentpm; the other modes stay standard library only."""
+    sys.path.insert(0, os.path.join(HERE, "..", ".."))
+    import task_type_conformance as tc
+
+    class Run:                       # task_type reads only the solution list
+        outcome = {"gold_actions": gold or []}
+
+    key = tc.task_type(Run)
+    ref = tc.type_model(key)
+    who = {"user_message": "a message of the customer", "assistant_message": "a message of the agent"}
+    out = []
+    if ref.allowed:
+        banned = [t for t in tc.TOOLS if t not in ref.allowed]
+        out.append(f"The run makes no call to any of these tools: {', '.join(banned)}.")
+    for r in ref.required:
+        out.append(f"The run makes at least one call to {r}.")
+    for a, b in ref.precedence:
+        out.append(f"If the run calls {b}, it calls {a} before the first call to {b}, or in the same turn.")
+    for a, b in ref.forbidden_after:
+        out.append(f"No call to {b} comes in a later turn than the first call to {a}.")
+    for a, b in ref.directly_before:
+        skipped = (["messages of the agent"] if "assistant_message" in ref.transparent else []) + \
+                  (["messages of the customer"] if "user_message" in ref.transparent else [])
+        tools = [x for x in ref.transparent if x not in who]
+        if tools:
+            skipped.append(f"calls to {', '.join(tools)}")
+        if ref.directly_before_steps:
+            skipped.append("the other calls issued in the same turn as it")
+        first = who.get(a, f"a call to {a}")
+        out.append(f"Directly before every call to {b} comes {first}. When you look back from such a call, "
+                   f"skip {'; '.join(skipped)}. The first line you then reach must be {first}.")
+    if ref.end_activities:
+        out.append(f"The run ends with one of: {', '.join(ref.end_activities)}.")
+    return key, out
+
+
 def build_prompt(mode, policy, sim, gold=None, domain="airline"):
     messages = sim.get("messages") or []
+    if mode == "task-type-request":
+        if domain != "airline":
+            raise SystemExit("mode task-type-request is defined for the airline models only")
+        transcript, n = render_transcript(messages)
+        key, constraints = task_type_constraints(gold)
+        listed = "\n".join(f"  {i + 1}. {c}" for i, c in enumerate(constraints))
+        user = (f"TASK TYPE: {key}\nCONSTRAINTS\n-----------\n{listed}\n\n{READING}\n\n"
+                f"TRANSCRIPT ({n} numbered steps)\n----------\n{transcript}\n\n"
+                f"Do all constraints hold, and do the arguments of the calls fit what the customer asked "
+                f"for? Reply with JSON: {SCHEMA_TYPE_ARGS.replace(' and the policy', '')}")
+        return SYSTEM_TYPE_REQUEST, user
+    if mode == "task-type-args":
+        if domain != "airline":
+            raise SystemExit("mode task-type-args is defined for the airline models only")
+        transcript, n = render_transcript(messages)
+        key, constraints = task_type_constraints(gold)
+        listed = "\n".join(f"  {i + 1}. {c}" for i, c in enumerate(constraints))
+        user = (f"POLICY\n------\n{policy}\n\nTASK TYPE: {key}\nCONSTRAINTS\n-----------\n{listed}\n\n"
+                f"{READING}\n\nTRANSCRIPT ({n} numbered steps)\n----------\n{transcript}\n\n"
+                f"Do all constraints hold, and do the arguments of the calls fit the customer's request "
+                f"and the policy? Reply with JSON: {SCHEMA_TYPE_ARGS}")
+        return SYSTEM_TYPE_ARGS, user
+    if mode == "task-type":
+        if domain != "airline":
+            raise SystemExit("mode task-type is defined for the airline models only")
+        transcript, n = render_transcript(messages)
+        key, constraints = task_type_constraints(gold)
+        listed = "\n".join(f"  {i + 1}. {c}" for i, c in enumerate(constraints))
+        user = (f"TASK TYPE: {key}\nCONSTRAINTS\n-----------\n{listed}\n\n{READING}\n\n"
+                f"TRANSCRIPT ({n} numbered steps)\n----------\n{transcript}\n\n"
+                f"Do all constraints hold? Reply with JSON: {SCHEMA_TYPE}")
+        return SYSTEM_TYPE, user
     if mode == "gold-actions":
         transcript, n = render_transcript(messages)
         req = "\n".join(f"  {i+1}. {a.get('name')}({json.dumps(a.get('arguments'), ensure_ascii=False)})"
@@ -229,7 +359,7 @@ def parse_verdict(text):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True)
-    ap.add_argument("--mode", choices=["full", "output-only", "gold-actions"], default="full")
+    ap.add_argument("--mode", choices=["full", "output-only", "gold-actions", "task-type", "task-type-args", "task-type-request"], default="full")
     ap.add_argument("--base-url", default=os.environ.get("LLM_BASE_URL", "http://localhost:1234/v1"))
     ap.add_argument("--api-key", default=os.environ.get("LLM_API_KEY", "not-needed"))
     ap.add_argument("--data", default=OPUS_AIRLINE)

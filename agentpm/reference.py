@@ -22,6 +22,10 @@ class Reference:
     directly_before: list[list[str]] = field(default_factory=list)  # [a, b]: every b must be immediately preceded by a
     transparent: list[str] = field(default_factory=list)         # activities directly_before looks through
     end_activities: list[str] = field(default_factory=list)      # if set, the run must end with one of these
+    # directly_before also looks past the events of b's own step, so the listing of
+    # calls issued together cannot change its verdict (on by default since
+    # 2026-11-14; False gives the earlier reading over the listing).
+    directly_before_steps: bool = True
 
 
 def reference_from_dict(d: dict[str, Any]) -> Reference:
@@ -34,6 +38,7 @@ def reference_from_dict(d: dict[str, Any]) -> Reference:
         directly_before=[list(p) for p in d.get("directly_before", [])],
         transparent=list(d.get("transparent", [])),
         end_activities=list(d.get("end_activities", [])),
+        directly_before_steps=bool(d.get("directly_before_steps", True)),
     )
 
 
@@ -61,6 +66,7 @@ class TaskTypes:
     confirmation: str = "user_message"
     transfer: str = "transfer_to_human_agents"
     relabel: dict[str, str] = field(default_factory=dict)        # event abstraction, applied before checking
+    directly_before_steps: bool = True                          # the confirmation rule compares steps (Reference)
 
     def solution(self, trace) -> list[str]:
         return [a["name"] for a in trace.outcome.get("gold_actions", []) if a.get("requestor") == "assistant"]
@@ -96,7 +102,8 @@ class TaskTypes:
                 precedence += [[lookup, c] for c in hits]
         return Reference(name=key, required=sorted(set(required)), precedence=precedence,
                          directly_before=[[self.confirmation, c] for c in changes],
-                         transparent=list(self.look_through))
+                         transparent=list(self.look_through),
+                         directly_before_steps=self.directly_before_steps)
 
     def prepare(self, trace):
         """The trace as the models read it, with the event abstraction applied."""

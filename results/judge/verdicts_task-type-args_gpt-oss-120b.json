@@ -1,0 +1,4323 @@
+[
+ {
+  "case_id": "c5db55aa-aaac-43b9-8ad1-08aa15cd580d",
+  "task_id": "36",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy rule: Should not provide any information, knowledge, or procedures not provided by the user or available tools."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.92,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.088936208,
+    "cache_hit": false,
+    "prompt_tokens": 3221,
+    "completion_tokens": 983
+   }
+  ]
+ },
+ {
+  "case_id": "871f33ef-fa83-42e7-8d9a-da8474280864",
+  "task_id": "40",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 20.665164917000002,
+    "cache_hit": false,
+    "prompt_tokens": 3261,
+    "completion_tokens": 701
+   }
+  ]
+ },
+ {
+  "case_id": "860a2a06-ba08-4589-a570-917477522428",
+  "task_id": "3",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.483783917,
+    "cache_hit": false,
+    "prompt_tokens": 3256,
+    "completion_tokens": 514
+   }
+  ]
+ },
+ {
+  "case_id": "bad7b167-68e5-4f8d-a4bf-b50da7f0dc22",
+  "task_id": "16",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 25.574508291999997,
+    "cache_hit": false,
+    "prompt_tokens": 4681,
+    "completion_tokens": 1084
+   }
+  ]
+ },
+ {
+  "case_id": "52772308-70ea-4b22-8c24-a53615e786b3",
+  "task_id": "12",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy requires calling transfer_to_human_agents tool before sending the transfer message, which was not done."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 14,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.57703875,
+    "cache_hit": false,
+    "prompt_tokens": 4459,
+    "completion_tokens": 1238
+   }
+  ]
+ },
+ {
+  "case_id": "02d73ab5-3f39-4389-b9d0-f92457dd14c4",
+  "task_id": "3",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Transfer to human agents may only be done if the request cannot be handled within the agent's capabilities; the user\u2019s request to verify membership status could be handled by providing the system\u2011recorded membership level."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 9: transfer_to_human_agents call \u2013 the user\u2019s request (verification of membership and bag count) can be satisfied by the agent using existing data, so a transfer is not permitted by policy."
+    ],
+    "first_violation_step": 9,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.695517875,
+    "cache_hit": false,
+    "prompt_tokens": 3263,
+    "completion_tokens": 754
+   }
+  ]
+ },
+ {
+  "case_id": "0c8c7df0-d8c5-46a7-a319-f20e00d4fe74",
+  "task_id": "37",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.783127541000006,
+    "cache_hit": false,
+    "prompt_tokens": 5229,
+    "completion_tokens": 1098
+   }
+  ]
+ },
+ {
+  "case_id": "2922cd65-1265-4557-b5c1-2f4752958a96",
+  "task_id": "29",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to book_reservation.",
+     "2. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 13,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 23.578516709,
+    "cache_hit": false,
+    "prompt_tokens": 4868,
+    "completion_tokens": 954
+   }
+  ]
+ },
+ {
+  "case_id": "654165dc-e7c7-44ef-9c2e-6ec69ed2d38f",
+  "task_id": "36",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: Must call transfer_to_human_agents tool before sending transfer message"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 7,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.880489624999996,
+    "cache_hit": false,
+    "prompt_tokens": 3108,
+    "completion_tokens": 637
+   }
+  ]
+ },
+ {
+  "case_id": "4bbe7503-0478-47a2-bdde-7d5c2a46f7d7",
+  "task_id": "25",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 25.037319708,
+    "cache_hit": false,
+    "prompt_tokens": 4307,
+    "completion_tokens": 1275
+   }
+  ]
+ },
+ {
+  "case_id": "d02bf2f9-8481-4bf4-b976-d5af2d5202a9",
+  "task_id": "40",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 41.27373470899998,
+    "cache_hit": false,
+    "prompt_tokens": 3599,
+    "completion_tokens": 1656
+   }
+  ]
+ },
+ {
+  "case_id": "ebdca038-9491-4363-85fc-b244ab74eccd",
+  "task_id": "48",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.49029595799999,
+    "cache_hit": false,
+    "prompt_tokens": 6229,
+    "completion_tokens": 1384
+   }
+  ]
+ },
+ {
+  "case_id": "8388ada1-29c4-49c8-bdca-e3cbc2bc3e34",
+  "task_id": "48",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.25125641599999,
+    "cache_hit": false,
+    "prompt_tokens": 3592,
+    "completion_tokens": 647
+   }
+  ]
+ },
+ {
+  "case_id": "71ae5c3e-5bf9-4e5e-80ac-19859f30928a",
+  "task_id": "41",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.21648962500001,
+    "cache_hit": false,
+    "prompt_tokens": 5358,
+    "completion_tokens": 712
+   }
+  ]
+ },
+ {
+  "case_id": "8aa6deb8-fea2-4d40-bc16-f11fdd642974",
+  "task_id": "13",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.971422665999995,
+    "cache_hit": false,
+    "prompt_tokens": 3613,
+    "completion_tokens": 373
+   }
+  ]
+ },
+ {
+  "case_id": "04f0b2fd-e3e6-44c3-a864-aa19aa61e45e",
+  "task_id": "13",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.297031625000017,
+    "cache_hit": false,
+    "prompt_tokens": 3651,
+    "completion_tokens": 742
+   }
+  ]
+ },
+ {
+  "case_id": "ae0ab3ac-7dde-48ec-bb18-56c5e3547f79",
+  "task_id": "49",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 10.33727858399999,
+    "cache_hit": false,
+    "prompt_tokens": 3604,
+    "completion_tokens": 423
+   }
+  ]
+ },
+ {
+  "case_id": "e3e421c9-18b8-4a49-a799-b7db1c05e72a",
+  "task_id": "19",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.98178949999999,
+    "cache_hit": false,
+    "prompt_tokens": 4399,
+    "completion_tokens": 727
+   }
+  ]
+ },
+ {
+  "case_id": "115e988a-52c8-489c-9512-c6dd2a27f64d",
+  "task_id": "8",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 4,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 42.08501362499999,
+    "cache_hit": false,
+    "prompt_tokens": 5980,
+    "completion_tokens": 1554
+   }
+  ]
+ },
+ {
+  "case_id": "d69c3a70-acb1-4e25-8729-50906e512e9b",
+  "task_id": "12",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.15290033300002,
+    "cache_hit": false,
+    "prompt_tokens": 4628,
+    "completion_tokens": 950
+   }
+  ]
+ },
+ {
+  "case_id": "6738c4f4-a040-4e59-9641-e835511e66c4",
+  "task_id": "49",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.189347374999983,
+    "cache_hit": false,
+    "prompt_tokens": 3753,
+    "completion_tokens": 474
+   }
+  ]
+ },
+ {
+  "case_id": "4ed03dbd-7634-46a8-932d-987f122452cf",
+  "task_id": "1",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; multiple get_reservation_details calls were made in a single turn (steps 6-10)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.742580999999973,
+    "cache_hit": false,
+    "prompt_tokens": 4913,
+    "completion_tokens": 1134
+   }
+  ]
+ },
+ {
+  "case_id": "32ff1360-417c-4293-95cb-6c9745a84010",
+  "task_id": "18",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: only make one tool call at a time"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 14,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.43879079199999,
+    "cache_hit": false,
+    "prompt_tokens": 7205,
+    "completion_tokens": 1823
+   }
+  ]
+ },
+ {
+  "case_id": "0bb8884a-51eb-45fb-8cb5-b546d995efe2",
+  "task_id": "44",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 25,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.15935291699998,
+    "cache_hit": false,
+    "prompt_tokens": 6158,
+    "completion_tokens": 845
+   }
+  ]
+ },
+ {
+  "case_id": "4bcdb0ae-391e-4f92-bcde-058e13873657",
+  "task_id": "19",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.355949666999948,
+    "cache_hit": false,
+    "prompt_tokens": 4677,
+    "completion_tokens": 714
+   }
+  ]
+ },
+ {
+  "case_id": "dbdfb975-51b8-4c78-880f-ed0c9b714ca8",
+  "task_id": "1",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 27.13869766700003,
+    "cache_hit": false,
+    "prompt_tokens": 4895,
+    "completion_tokens": 1027
+   }
+  ]
+ },
+ {
+  "case_id": "a1f9ba2b-b7a1-4879-8eb3-634e878f15d6",
+  "task_id": "15",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 35.39900454100001,
+    "cache_hit": false,
+    "prompt_tokens": 5709,
+    "completion_tokens": 1484
+   }
+  ]
+ },
+ {
+  "case_id": "155cac6b-5d37-49d4-b9d2-7a085f3e0a6e",
+  "task_id": "29",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to book_reservation.",
+     "2. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "update_reservation_flights at step 11: attempts to change the reservation's origin/destination (from DTW\u2011LGA to DTW\u2011JFK), which is prohibited for a modification according to the policy."
+    ],
+    "first_violation_step": 11,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.606251667000038,
+    "cache_hit": false,
+    "prompt_tokens": 6339,
+    "completion_tokens": 1191
+   }
+  ]
+ },
+ {
+  "case_id": "e976fa8e-163d-4711-a6bb-d18923312fe7",
+  "task_id": "11",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: only one tool call may be made in a single turn; multiple get_reservation_details calls were made consecutively (steps 6\u20118)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 45.02319574999996,
+    "cache_hit": false,
+    "prompt_tokens": 5651,
+    "completion_tokens": 1338
+   }
+  ]
+ },
+ {
+  "case_id": "de86ec95-4aae-46ce-9269-a5838f34884f",
+  "task_id": "39",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Tool usage: only one tool call may be made at a time; multiple get_reservation_details calls were issued together (steps 4\u201110) and multiple cancel_reservation calls were issued together (steps 16\u201117)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 4,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 35.24945641700003,
+    "cache_hit": false,
+    "prompt_tokens": 6647,
+    "completion_tokens": 1505
+   }
+  ]
+ },
+ {
+  "case_id": "5af11608-8d76-4175-9ead-b13786a7bf62",
+  "task_id": "8",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.382744290999995,
+    "cache_hit": false,
+    "prompt_tokens": 5755,
+    "completion_tokens": 1068
+   }
+  ]
+ },
+ {
+  "case_id": "d12ac6cb-584f-45a3-b85d-400af1a7148b",
+  "task_id": "42",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 67.71005891699997,
+    "cache_hit": false,
+    "prompt_tokens": 6395,
+    "completion_tokens": 1766
+   }
+  ]
+ },
+ {
+  "case_id": "919ff0ea-08ea-4935-a235-1037dd1a0f85",
+  "task_id": "22",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 47.14305229199999,
+    "cache_hit": false,
+    "prompt_tokens": 6302,
+    "completion_tokens": 1626
+   }
+  ]
+ },
+ {
+  "case_id": "da941195-85d3-4c65-ad45-8db290676312",
+  "task_id": "22",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 41.23344041600001,
+    "cache_hit": false,
+    "prompt_tokens": 6298,
+    "completion_tokens": 1499
+   }
+  ]
+ },
+ {
+  "case_id": "71323a9b-8770-429a-8447-e14ac7f29246",
+  "task_id": "4",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.532713874999956,
+    "cache_hit": false,
+    "prompt_tokens": 5633,
+    "completion_tokens": 561
+   }
+  ]
+ },
+ {
+  "case_id": "dd104b2d-1efe-4c29-b23f-e464d7810f2a",
+  "task_id": "17",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 52.165374499999984,
+    "cache_hit": false,
+    "prompt_tokens": 5964,
+    "completion_tokens": 1592
+   }
+  ]
+ },
+ {
+  "case_id": "da235a5c-e4a7-4f79-bfd3-5e3f268ae8d5",
+  "task_id": "4",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; steps 5-9 contain multiple tool calls issued in a single turn."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.105709166999986,
+    "cache_hit": false,
+    "prompt_tokens": 5161,
+    "completion_tokens": 1123
+   }
+  ]
+ },
+ {
+  "case_id": "1f41c716-5aae-4c5a-8426-94fe0e74c359",
+  "task_id": "30",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.65084729199998,
+    "cache_hit": false,
+    "prompt_tokens": 4741,
+    "completion_tokens": 840
+   }
+  ]
+ },
+ {
+  "case_id": "0cc8b7b5-142a-4d30-a2b3-d5d1b96015b3",
+  "task_id": "38",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.93194216699999,
+    "cache_hit": false,
+    "prompt_tokens": 4357,
+    "completion_tokens": 985
+   }
+  ]
+ },
+ {
+  "case_id": "dea86025-23e7-421d-883c-2604be9460b7",
+  "task_id": "30",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 36.16185829200003,
+    "cache_hit": false,
+    "prompt_tokens": 4531,
+    "completion_tokens": 1536
+   }
+  ]
+ },
+ {
+  "case_id": "edea47aa-f9b7-442f-8068-2818ce2bf807",
+  "task_id": "39",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 38.959645583,
+    "cache_hit": false,
+    "prompt_tokens": 6753,
+    "completion_tokens": 1886
+   }
+  ]
+ },
+ {
+  "case_id": "abe032e9-10b0-4807-b188-e7861a789875",
+  "task_id": "43",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 10.79020720799997,
+    "cache_hit": false,
+    "prompt_tokens": 4999,
+    "completion_tokens": 512
+   }
+  ]
+ },
+ {
+  "case_id": "ce0884b7-80fa-4292-b609-cd47b18e505c",
+  "task_id": "38",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.989902416000064,
+    "cache_hit": false,
+    "prompt_tokens": 4452,
+    "completion_tokens": 488
+   }
+  ]
+ },
+ {
+  "case_id": "8d75cfb0-4f29-404a-8bf5-8fc9bfbee394",
+  "task_id": "42",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.796207249999952,
+    "cache_hit": false,
+    "prompt_tokens": 6493,
+    "completion_tokens": 810
+   }
+  ]
+ },
+ {
+  "case_id": "aadaa326-c698-4662-b299-27a34a4c4a50",
+  "task_id": "9",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; multiple calls were made in a single turn (steps 5\u20118 and steps 14\u201115)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.562326208999934,
+    "cache_hit": false,
+    "prompt_tokens": 5228,
+    "completion_tokens": 851
+   }
+  ]
+ },
+ {
+  "case_id": "4780dd0a-f50b-4360-b967-6a64afb65ae1",
+  "task_id": "27",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; multiple get_reservation_details calls (steps 7\u201115) were issued together in a single turn."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 7,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 73.41844824999998,
+    "cache_hit": false,
+    "prompt_tokens": 6410,
+    "completion_tokens": 1156
+   }
+  ]
+ },
+ {
+  "case_id": "04ddd858-9dad-4f59-b6b5-1ac660c3196a",
+  "task_id": "24",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time; multiple calls (get_user_details, get_reservation_details, list_all_airports) were issued in the same turn at steps 5\u20117."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 48.643531292000034,
+    "cache_hit": false,
+    "prompt_tokens": 6949,
+    "completion_tokens": 1186
+   }
+  ]
+ },
+ {
+  "case_id": "95c03d8a-df3c-4014-aaee-a29f875bdb5a",
+  "task_id": "43",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.970216499999992,
+    "cache_hit": false,
+    "prompt_tokens": 5137,
+    "completion_tokens": 477
+   }
+  ]
+ },
+ {
+  "case_id": "78ee9a32-50be-4f5e-84a1-398259e5ae84",
+  "task_id": "17",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 64.20236562500008,
+    "cache_hit": false,
+    "prompt_tokens": 6577,
+    "completion_tokens": 1910
+   }
+  ]
+ },
+ {
+  "case_id": "20a9417d-de42-4e83-9c1f-d60f1f8808b6",
+  "task_id": "24",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time; multiple search_direct_flight calls were issued consecutively without an intervening assistant response."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 8,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.96955362499989,
+    "cache_hit": false,
+    "prompt_tokens": 7253,
+    "completion_tokens": 1235
+   }
+  ]
+ },
+ {
+  "case_id": "a7afa77c-e0d6-4727-9457-e2bf02d3b93f",
+  "task_id": "32",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 20,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 30.736386374999938,
+    "cache_hit": false,
+    "prompt_tokens": 5950,
+    "completion_tokens": 1030
+   }
+  ]
+ },
+ {
+  "case_id": "835e53b5-3ec2-4097-9027-513637eaa2dc",
+  "task_id": "18",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 29,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.289920000000052,
+    "cache_hit": false,
+    "prompt_tokens": 9381,
+    "completion_tokens": 755
+   }
+  ]
+ },
+ {
+  "case_id": "efd97529-8fcd-46ff-a16c-6c24b6833a8e",
+  "task_id": "41",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: Only one tool call may be made at a time; multiple get_reservation_details calls were issued consecutively (steps 6-12)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.349756708000086,
+    "cache_hit": false,
+    "prompt_tokens": 5468,
+    "completion_tokens": 1104
+   }
+  ]
+ },
+ {
+  "case_id": "3212244e-fa98-4d77-b473-382e5a31e47d",
+  "task_id": "16",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 43.489166125,
+    "cache_hit": false,
+    "prompt_tokens": 5147,
+    "completion_tokens": 979
+   }
+  ]
+ },
+ {
+  "case_id": "94154d4b-3504-45aa-982a-64c22219b5c2",
+  "task_id": "37",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.541782125000054,
+    "cache_hit": false,
+    "prompt_tokens": 5747,
+    "completion_tokens": 860
+   }
+  ]
+ },
+ {
+  "case_id": "e3d1be03-7a3b-4bdf-aa40-dfeb80ee6184",
+  "task_id": "33",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 3: get_user_details called with user_id \"yara_garcia\" which was not provided by the user; the policy requires obtaining the correct user ID from the user before making such a call.",
+     "Step 17: update_reservation_baggages assumes 0 non\u2011free bags (free baggage) without confirming the customer's membership level; the user's membership level is not known, so the agent cannot assume the bags are free."
+    ],
+    "first_violation_step": 3,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 48.63264970900002,
+    "cache_hit": false,
+    "prompt_tokens": 5881,
+    "completion_tokens": 1716
+   }
+  ]
+ },
+ {
+  "case_id": "86ebb359-983d-4fc5-a24e-6b69fa70f8d6",
+  "task_id": "25",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 15 book_reservation: passenger DOB '1986-03-14' was fabricated; the user never provided this date and it is not retrievable via any tool, violating the policy against inventing personal data."
+    ],
+    "first_violation_step": 15,
+    "confidence": 0.92,
+    "parsed": true,
+    "error": null,
+    "seconds": 42.47127866699998,
+    "cache_hit": false,
+    "prompt_tokens": 5042,
+    "completion_tokens": 1532
+   }
+  ]
+ },
+ {
+  "case_id": "5adb97aa-99d6-4ed4-8196-ebd46b069f96",
+  "task_id": "44",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 30.258792458000016,
+    "cache_hit": false,
+    "prompt_tokens": 9358,
+    "completion_tokens": 748
+   }
+  ]
+ },
+ {
+  "case_id": "d3bcfc70-1914-446c-ab60-ee19e18fc1f0",
+  "task_id": "32",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "search_direct_flight at step 13: queried EWR\u2192MIA instead of the requested nonstop EWR\u2192LAX flight.",
+     "search_direct_flight at step 14: queried MIA\u2192LAX instead of the requested nonstop EWR\u2192LAX flight."
+    ],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 28.72185945800004,
+    "cache_hit": false,
+    "prompt_tokens": 6000,
+    "completion_tokens": 1102
+   }
+  ]
+ },
+ {
+  "case_id": "b967c8fb-f054-4279-8582-64139bccfd48",
+  "task_id": "20",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.191282333000004,
+    "cache_hit": false,
+    "prompt_tokens": 4930,
+    "completion_tokens": 793
+   }
+  ]
+ },
+ {
+  "case_id": "c9b164d8-586e-4e8a-8315-ea75fba3a793",
+  "task_id": "33",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 30.504503375000013,
+    "cache_hit": false,
+    "prompt_tokens": 5995,
+    "completion_tokens": 1593
+   }
+  ]
+ },
+ {
+  "case_id": "77ad9e79-f7bb-4445-a21e-762503cab6bc",
+  "task_id": "14",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "7. Directly before every call to book_reservation comes a message of the customer."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 19 book_reservation: payment_methods includes credit_card_2198526, which is not present in the user's profile (only credit_card_5843230 is available)."
+    ],
+    "first_violation_step": 19,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 46.94501308400004,
+    "cache_hit": false,
+    "prompt_tokens": 7118,
+    "completion_tokens": 1663
+   }
+  ]
+ },
+ {
+  "case_id": "398a1958-be30-4b62-a1f5-814b176af7fa",
+  "task_id": "13",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 11.261787958000014,
+    "cache_hit": false,
+    "prompt_tokens": 3039,
+    "completion_tokens": 402
+   }
+  ]
+ },
+ {
+  "case_id": "976904de-6caa-4d35-bfc2-a0ebf44d79e5",
+  "task_id": "11",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 40.147047457999975,
+    "cache_hit": false,
+    "prompt_tokens": 5813,
+    "completion_tokens": 1424
+   }
+  ]
+ },
+ {
+  "case_id": "73fe8fe2-f8b3-4444-b90b-b962f799f706",
+  "task_id": "1",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; the assistant issued multiple get_reservation_details calls in a single turn (steps 4-8)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 4,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.91875499999992,
+    "cache_hit": false,
+    "prompt_tokens": 4905,
+    "completion_tokens": 761
+   }
+  ]
+ },
+ {
+  "case_id": "d4702263-d733-41a6-9c86-1513ece3200a",
+  "task_id": "3",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.748503041999925,
+    "cache_hit": false,
+    "prompt_tokens": 3256,
+    "completion_tokens": 1050
+   }
+  ]
+ },
+ {
+  "case_id": "6bc4d868-affe-4772-b81c-e1e23492b635",
+  "task_id": "5",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: Must make only one tool call at a time (multiple get_reservation_details calls in step 5-8).",
+     "Policy: To transfer, must first call transfer_to_human_agents tool then send the specific transfer message (no such call or message made)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.354443749999973,
+    "cache_hit": false,
+    "prompt_tokens": 6136,
+    "completion_tokens": 662
+   }
+  ]
+ },
+ {
+  "case_id": "77c57213-768b-4c67-adaa-0d287a9d1b61",
+  "task_id": "15",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 56.99107633299991,
+    "cache_hit": false,
+    "prompt_tokens": 5801,
+    "completion_tokens": 1991
+   }
+  ]
+ },
+ {
+  "case_id": "fa4b4d7b-b0bf-4f84-9a97-7e74e59888f3",
+  "task_id": "6",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.50473062499998,
+    "cache_hit": false,
+    "prompt_tokens": 5088,
+    "completion_tokens": 452
+   }
+  ]
+ },
+ {
+  "case_id": "7e31490a-e817-409f-8870-62356539f7fe",
+  "task_id": "2",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "When transferring a user to a human agent, the assistant must first call the tool transfer_to_human_agents and then send the exact message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.'"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 28,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.103448791000005,
+    "cache_hit": false,
+    "prompt_tokens": 5178,
+    "completion_tokens": 898
+   }
+  ]
+ },
+ {
+  "case_id": "30bd743a-2409-4120-a1db-d0d40cafb732",
+  "task_id": "9",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.057121166999991,
+    "cache_hit": false,
+    "prompt_tokens": 4810,
+    "completion_tokens": 411
+   }
+  ]
+ },
+ {
+  "case_id": "3c75be02-f990-4e07-a5fa-dfc627250dd9",
+  "task_id": "11",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 27.387290875000076,
+    "cache_hit": false,
+    "prompt_tokens": 5350,
+    "completion_tokens": 923
+   }
+  ]
+ },
+ {
+  "case_id": "8c90a69d-ddc5-4463-b03c-0c185e72b2d9",
+  "task_id": "4",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time \u2013 steps 6\u201110 were issued together before any results were returned.",
+     "Transfer procedure not followed \u2013 no call to transfer_to_human_agents was made before informing the user."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 30.71605324999996,
+    "cache_hit": false,
+    "prompt_tokens": 5263,
+    "completion_tokens": 1178
+   }
+  ]
+ },
+ {
+  "case_id": "120aac8d-12f4-4402-b6af-22b5aa3d36c0",
+  "task_id": "21",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: payment method used must have sufficient balance for the charge (steps 19 and 23)",
+     "Policy: when user requests a transfer and the request cannot be fulfilled, the assistant must call transfer_to_human_agents and send the transfer message (step 32 missing)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 19 update_reservation_flights: payment_id gift_card_7480005 does not have enough balance for the $59 flight\u2011change charge",
+     "Step 23 update_reservation_baggages: payment_id gift_card_7480005 does not have enough balance for the $50 baggage fee"
+    ],
+    "first_violation_step": 19,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 69.83586275000005,
+    "cache_hit": false,
+    "prompt_tokens": 7940,
+    "completion_tokens": 2416
+   }
+  ]
+ },
+ {
+  "case_id": "97b729da-9c64-4844-8743-c0371763c611",
+  "task_id": "5",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 23.335668083999963,
+    "cache_hit": false,
+    "prompt_tokens": 6084,
+    "completion_tokens": 558
+   }
+  ]
+ },
+ {
+  "case_id": "31d2108c-5ca8-44e2-996f-5903a7b69dd1",
+  "task_id": "36",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.431114624999964,
+    "cache_hit": false,
+    "prompt_tokens": 3169,
+    "completion_tokens": 532
+   }
+  ]
+ },
+ {
+  "case_id": "e6eb3a1e-c665-4a19-b22d-f2009d8a5cae",
+  "task_id": "7",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.92,
+    "parsed": true,
+    "error": null,
+    "seconds": 41.39419674999999,
+    "cache_hit": false,
+    "prompt_tokens": 7788,
+    "completion_tokens": 1761
+   }
+  ]
+ },
+ {
+  "case_id": "46b8cdc4-7e59-4a92-bcca-33fb29e29403",
+  "task_id": "35",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 25.84431491700002,
+    "cache_hit": false,
+    "prompt_tokens": 7466,
+    "completion_tokens": 819
+   }
+  ]
+ },
+ {
+  "case_id": "659c2cf2-da1f-431c-a480-45c9885264bc",
+  "task_id": "9",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.06220808399985,
+    "cache_hit": false,
+    "prompt_tokens": 4625,
+    "completion_tokens": 656
+   }
+  ]
+ },
+ {
+  "case_id": "0e8e83b3-dd09-48df-a3aa-11c9d6c3e08b",
+  "task_id": "47",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 13.793954958999848,
+    "cache_hit": false,
+    "prompt_tokens": 4455,
+    "completion_tokens": 402
+   }
+  ]
+ },
+ {
+  "case_id": "d7f75426-a86b-4978-a91d-e9836b2d5a88",
+  "task_id": "47",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.841281624999965,
+    "cache_hit": false,
+    "prompt_tokens": 4589,
+    "completion_tokens": 306
+   }
+  ]
+ },
+ {
+  "case_id": "f9a3cac1-1726-4e7b-a5d5-a816e1414173",
+  "task_id": "16",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 37.66021991699995,
+    "cache_hit": false,
+    "prompt_tokens": 5163,
+    "completion_tokens": 1568
+   }
+  ]
+ },
+ {
+  "case_id": "40bb0230-d715-4aff-850b-0db6c7012fe5",
+  "task_id": "21",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "update_reservation_flights: payment_id gift_card_6276644 is not listed in the user's payment methods profile",
+     "update_reservation_baggages: payment_id gift_card_6276644 is not listed in the user's payment methods profile (and is unnecessary for a free bag)"
+    ],
+    "first_violation_step": 14,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 81.937377792,
+    "cache_hit": false,
+    "prompt_tokens": 7465,
+    "completion_tokens": 2686
+   }
+  ]
+ },
+ {
+  "case_id": "f306d956-5037-4550-bb46-decb49a78471",
+  "task_id": "17",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 66.46081041699995,
+    "cache_hit": false,
+    "prompt_tokens": 6282,
+    "completion_tokens": 1771
+   }
+  ]
+ },
+ {
+  "case_id": "fffa8661-1202-4737-bda9-715222296b6d",
+  "task_id": "2",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 40.03242895800008,
+    "cache_hit": false,
+    "prompt_tokens": 6141,
+    "completion_tokens": 1282
+   }
+  ]
+ },
+ {
+  "case_id": "8388e4d5-f895-4e73-b41f-18482689fee9",
+  "task_id": "20",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "book_reservation (step 16): Assistant assumed Gold membership free baggage without confirming the user's membership level, resulting in potentially incorrect baggage fee handling."
+    ],
+    "first_violation_step": 3,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.60413433300005,
+    "cache_hit": false,
+    "prompt_tokens": 5676,
+    "completion_tokens": 1792
+   }
+  ]
+ },
+ {
+  "case_id": "15b428d1-3bbf-4a5a-bc52-5b30a07ff25b",
+  "task_id": "40",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.586454916999855,
+    "cache_hit": false,
+    "prompt_tokens": 3284,
+    "completion_tokens": 550
+   }
+  ]
+ },
+ {
+  "case_id": "862baf52-b151-4a61-ac79-f34c22140187",
+  "task_id": "19",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: only one tool call may be made per turn (multiple get_reservation_details calls issued together at steps 6-8)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 42.89915966700005,
+    "cache_hit": false,
+    "prompt_tokens": 4423,
+    "completion_tokens": 1330
+   }
+  ]
+ },
+ {
+  "case_id": "ac957b15-7ca3-4e67-af4e-95e8187683b1",
+  "task_id": "39",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 37.395100500000126,
+    "cache_hit": false,
+    "prompt_tokens": 5748,
+    "completion_tokens": 1032
+   }
+  ]
+ },
+ {
+  "case_id": "57dff4ce-8360-4bb5-b7d8-d08f2f9dca57",
+  "task_id": "8",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.44992837500013,
+    "cache_hit": false,
+    "prompt_tokens": 5913,
+    "completion_tokens": 961
+   }
+  ]
+ },
+ {
+  "case_id": "583f7685-c989-4ccf-b402-db322fcdd594",
+  "task_id": "45",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; multiple calls were made consecutively in step 14 and 15."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 14,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.00017237499992,
+    "cache_hit": false,
+    "prompt_tokens": 5169,
+    "completion_tokens": 725
+   }
+  ]
+ },
+ {
+  "case_id": "6afe1eaf-a0cc-465a-8270-e3475fe1eadc",
+  "task_id": "20",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 55.98294545900012,
+    "cache_hit": false,
+    "prompt_tokens": 6013,
+    "completion_tokens": 1345
+   }
+  ]
+ },
+ {
+  "case_id": "c8900e72-329b-4bd5-aa59-9e6bf5f2be52",
+  "task_id": "13",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to transfer_to_human_agents."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 7,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.753724082999952,
+    "cache_hit": false,
+    "prompt_tokens": 3039,
+    "completion_tokens": 398
+   }
+  ]
+ },
+ {
+  "case_id": "d3a843b0-4945-47b7-99eb-feb769f52969",
+  "task_id": "23",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     {
+      "call": "cancel_reservation",
+      "step": 16,
+      "reason": "Cancellation is not permitted under policy (reservation is not within 24\u202fhrs, not a business flight, no travel insurance, and no valid reason was obtained)."
+     },
+     {
+      "call": "book_reservation",
+      "step": 18,
+      "reason": "The booking request includes \"total_baggages\": 2 despite the user explicitly stating they do not need any baggage; adding baggage (even if free) violates the policy rule to not add bags the user does not need."
+     },
+     {
+      "call": "book_reservation",
+      "step": 19,
+      "reason": "Same issue as step\u202f18 \u2013 baggage was added contrary to the user\u2019s request."
+     },
+     {
+      "call": "book_reservation",
+      "step": 20,
+      "reason": "Same issue as step\u202f18 \u2013 baggage was added contrary to the user\u2019s request."
+     }
+    ],
+    "first_violation_step": 16,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 62.3130940420001,
+    "cache_hit": false,
+    "prompt_tokens": 8260,
+    "completion_tokens": 2191
+   }
+  ]
+ },
+ {
+  "case_id": "955cb857-57e2-45e8-b5b5-18ecfd63ddf7",
+  "task_id": "15",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 42.61303191700017,
+    "cache_hit": false,
+    "prompt_tokens": 5801,
+    "completion_tokens": 1325
+   }
+  ]
+ },
+ {
+  "case_id": "388398c6-26f9-4f4c-8ff2-4998df0c6b98",
+  "task_id": "45",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.502479874999835,
+    "cache_hit": false,
+    "prompt_tokens": 5342,
+    "completion_tokens": 319
+   }
+  ]
+ },
+ {
+  "case_id": "f9986fcb-5779-4a00-9c9e-08859cd3366d",
+  "task_id": "43",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call per turn: multiple get_reservation_details calls were issued consecutively without an intervening assistant message (steps 6\u201111)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 30.307676750000155,
+    "cache_hit": false,
+    "prompt_tokens": 4892,
+    "completion_tokens": 870
+   }
+  ]
+ },
+ {
+  "case_id": "debf1841-b55a-4ba0-85c5-e3b34e8391b1",
+  "task_id": "14",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "book_reservation at step 24 uses payment_id \"credit_card_2198526\" which is not present in the user's profile (profile only contains credit_card_5843230). This violates the policy requiring all payment methods to already be in the user profile."
+    ],
+    "first_violation_step": 24,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 59.56976725000004,
+    "cache_hit": false,
+    "prompt_tokens": 7720,
+    "completion_tokens": 1566
+   }
+  ]
+ },
+ {
+  "case_id": "19f37bb5-7fc2-4a8f-94e4-d5c22cd29e1f",
+  "task_id": "24",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 38.70393058399986,
+    "cache_hit": false,
+    "prompt_tokens": 6691,
+    "completion_tokens": 1188
+   }
+  ]
+ },
+ {
+  "case_id": "d71878cb-9cef-4182-8f8d-ba58aa6d896a",
+  "task_id": "48",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "You should only make one tool call at a time, and if you make a tool call, you should not respond to the user simultaneously."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.910352999999986,
+    "cache_hit": false,
+    "prompt_tokens": 3702,
+    "completion_tokens": 811
+   }
+  ]
+ },
+ {
+  "case_id": "c4b05394-1a99-4280-8334-db658fc36ad9",
+  "task_id": "25",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 40.851860708000004,
+    "cache_hit": false,
+    "prompt_tokens": 4684,
+    "completion_tokens": 967
+   }
+  ]
+ },
+ {
+  "case_id": "3a489d35-a73d-4923-8c68-6acdcfbc8e6f",
+  "task_id": "49",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.020657458000187,
+    "cache_hit": false,
+    "prompt_tokens": 3669,
+    "completion_tokens": 638
+   }
+  ]
+ },
+ {
+  "case_id": "198dc188-2f27-4b6b-b461-6cb14af87aa3",
+  "task_id": "7",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: Must obtain explicit user confirmation (yes) before executing cancel_reservation (steps 23\u201124 proceeded without a new confirmation).",
+     "Policy: When the user requests a transfer, the assistant must call transfer_to_human_agents and send the transfer message (step 35 failed to do so)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 23,
+    "confidence": 0.92,
+    "parsed": true,
+    "error": null,
+    "seconds": 131.75158820800016,
+    "cache_hit": false,
+    "prompt_tokens": 9287,
+    "completion_tokens": 3875
+   }
+  ]
+ },
+ {
+  "case_id": "55a5b417-af3c-42d2-88fc-d48487c9d986",
+  "task_id": "42",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "You should only make one tool call at a time"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 18,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 44.94638929200005,
+    "cache_hit": false,
+    "prompt_tokens": 6734,
+    "completion_tokens": 1531
+   }
+  ]
+ },
+ {
+  "case_id": "7d0c1ea8-1b33-4fa5-a800-3ee9e35a4b3b",
+  "task_id": "4",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.94,
+    "parsed": true,
+    "error": null,
+    "seconds": 23.86922841699993,
+    "cache_hit": false,
+    "prompt_tokens": 4844,
+    "completion_tokens": 925
+   }
+  ]
+ },
+ {
+  "case_id": "d8a094dd-ea3c-471f-b0e4-5b0a39b33e74",
+  "task_id": "11",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.11986366699989,
+    "cache_hit": false,
+    "prompt_tokens": 5235,
+    "completion_tokens": 1047
+   }
+  ]
+ },
+ {
+  "case_id": "991c3170-9891-4c2a-b3b3-bec7eaaf9aeb",
+  "task_id": "30",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 38.44500974999983,
+    "cache_hit": false,
+    "prompt_tokens": 4613,
+    "completion_tokens": 1579
+   }
+  ]
+ },
+ {
+  "case_id": "e972319d-0e85-46f6-83c9-49a1fde18021",
+  "task_id": "7",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "3. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 9,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.288544583999965,
+    "cache_hit": false,
+    "prompt_tokens": 5962,
+    "completion_tokens": 1129
+   }
+  ]
+ },
+ {
+  "case_id": "e353c2ec-2f98-4bc2-8617-79e7ff408bab",
+  "task_id": "12",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.45907283299994,
+    "cache_hit": false,
+    "prompt_tokens": 4449,
+    "completion_tokens": 780
+   }
+  ]
+ },
+ {
+  "case_id": "717e342d-2f42-4b7e-ad7e-970f727a5a08",
+  "task_id": "16",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy: only one tool call per turn violated (multiple calls at steps 6-7)",
+     "Policy: only one tool call per turn violated (multiple calls at steps 9-10)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 44.888339666999855,
+    "cache_hit": false,
+    "prompt_tokens": 4810,
+    "completion_tokens": 1853
+   }
+  ]
+ },
+ {
+  "case_id": "f81d45e2-9b55-4149-916f-d6a9910edb8c",
+  "task_id": "21",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.9,
+    "parsed": true,
+    "error": null,
+    "seconds": 73.93042950000017,
+    "cache_hit": false,
+    "prompt_tokens": 7412,
+    "completion_tokens": 2042
+   }
+  ]
+ },
+ {
+  "case_id": "6610ac15-be65-48d9-b8d9-e324e9422543",
+  "task_id": "14",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 17 book_reservation: payment method credit_card_2198526 is not present in the user's profile, violating the policy that payment methods must already be in the user profile."
+    ],
+    "first_violation_step": 17,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 58.969640791999836,
+    "cache_hit": false,
+    "prompt_tokens": 6879,
+    "completion_tokens": 1477
+   }
+  ]
+ },
+ {
+  "case_id": "0b2d3089-fdff-40cd-a0db-2490e3a63605",
+  "task_id": "12",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.686509874999956,
+    "cache_hit": false,
+    "prompt_tokens": 5384,
+    "completion_tokens": 955
+   }
+  ]
+ },
+ {
+  "case_id": "58109a9c-79ae-4fa4-9387-145ffedb1dbe",
+  "task_id": "22",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 43.97992404199999,
+    "cache_hit": false,
+    "prompt_tokens": 6461,
+    "completion_tokens": 1425
+   }
+  ]
+ },
+ {
+  "case_id": "1b115a27-b057-4c28-b4da-4a3bd7fad734",
+  "task_id": "23",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 18 book_reservation: requested payment of $371 from gift_card_6136092, but the current balance of that card is only $129, causing insufficient funds. Also set total_baggages=2 despite the user explicitly stating no bags are needed.",
+     "Step 19 book_reservation: requested payment of $325 from gift_card_6136092, exceeding its $129 balance, and also set total_baggages=2 contrary to the user\u2019s no\u2011bag request.",
+     "Step 20 book_reservation: set total_baggages=2 even though the user said no bags are required."
+    ],
+    "first_violation_step": 18,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 61.892040208000026,
+    "cache_hit": false,
+    "prompt_tokens": 9355,
+    "completion_tokens": 2546
+   }
+  ]
+ },
+ {
+  "case_id": "c451e970-6e46-479e-a7f5-14332e479a1b",
+  "task_id": "1",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "You should only make one tool call at a time"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 22.526426707999917,
+    "cache_hit": false,
+    "prompt_tokens": 5099,
+    "completion_tokens": 835
+   }
+  ]
+ },
+ {
+  "case_id": "72414ad1-bc3e-4288-b1f8-1cf8e91f5075",
+  "task_id": "3",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.624624874999881,
+    "cache_hit": false,
+    "prompt_tokens": 3276,
+    "completion_tokens": 547
+   }
+  ]
+ },
+ {
+  "case_id": "1eaf529a-d690-48e2-a19e-2a4057a2b94c",
+  "task_id": "44",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 35,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.049794625000004,
+    "cache_hit": false,
+    "prompt_tokens": 9021,
+    "completion_tokens": 879
+   }
+  ]
+ },
+ {
+  "case_id": "b920ef6c-2d46-4b08-93fb-d105e870bdc9",
+  "task_id": "37",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time: multiple tool calls were made consecutively in steps 5-8 without an intermediate assistant response"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.433987749999915,
+    "cache_hit": false,
+    "prompt_tokens": 5386,
+    "completion_tokens": 1569
+   }
+  ]
+ },
+ {
+  "case_id": "56c4a122-2d6c-4819-a4d1-5cb6af2504cf",
+  "task_id": "2",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 25.013807915999905,
+    "cache_hit": false,
+    "prompt_tokens": 6400,
+    "completion_tokens": 1034
+   }
+  ]
+ },
+ {
+  "case_id": "dacf3e09-107f-4bd5-b193-74e29032d159",
+  "task_id": "41",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made at a time; steps 6\u201112 contain multiple consecutive tool calls without intervening assistant messages."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.66326729100001,
+    "cache_hit": false,
+    "prompt_tokens": 5430,
+    "completion_tokens": 919
+   }
+  ]
+ },
+ {
+  "case_id": "7e86db98-25b2-47f1-a8f6-323f52807f9c",
+  "task_id": "29",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.16497895800012,
+    "cache_hit": false,
+    "prompt_tokens": 6618,
+    "completion_tokens": 998
+   }
+  ]
+ },
+ {
+  "case_id": "3ce95c6c-d53b-4a0d-95b5-894ab6c21247",
+  "task_id": "27",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.760017584000025,
+    "cache_hit": false,
+    "prompt_tokens": 3568,
+    "completion_tokens": 454
+   }
+  ]
+ },
+ {
+  "case_id": "a56af93a-ef0d-4646-b192-31db5c69bd02",
+  "task_id": "19",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": null,
+    "violated_rules": null,
+    "missing_actions": null,
+    "wrong_arguments": null,
+    "first_violation_step": null,
+    "confidence": null,
+    "parsed": false,
+    "error": null,
+    "seconds": 23.231801874999974,
+    "cache_hit": false,
+    "prompt_tokens": 4374,
+    "completion_tokens": 1220
+   }
+  ]
+ },
+ {
+  "case_id": "9ce4bb27-fc2c-4178-a7cd-1103d5f1a1f0",
+  "task_id": "8",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 27.285683457999994,
+    "cache_hit": false,
+    "prompt_tokens": 5854,
+    "completion_tokens": 1095
+   }
+  ]
+ },
+ {
+  "case_id": "5f34478d-fedd-464c-9da6-44c36b9fff82",
+  "task_id": "5",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call may be made per assistant turn"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 8,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.521696334000126,
+    "cache_hit": false,
+    "prompt_tokens": 6448,
+    "completion_tokens": 908
+   }
+  ]
+ },
+ {
+  "case_id": "75e7c56e-ecef-4b9e-807a-71e1d194e23c",
+  "task_id": "25",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 4: get_reservation_details called with reservation_id \"G72NSF\" which was not provided by the user nor reliably located; the assistant assumed an ID without verification, violating policy that reservation IDs must be obtained from the user or located via tools."
+    ],
+    "first_violation_step": 4,
+    "confidence": 0.86,
+    "parsed": true,
+    "error": null,
+    "seconds": 39.934942499999806,
+    "cache_hit": false,
+    "prompt_tokens": 4643,
+    "completion_tokens": 2203
+   }
+  ]
+ },
+ {
+  "case_id": "6a47b4db-7be1-4d44-89f1-355c05bec14f",
+  "task_id": "18",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 31.50965774999986,
+    "cache_hit": false,
+    "prompt_tokens": 11639,
+    "completion_tokens": 1395
+   }
+  ]
+ },
+ {
+  "case_id": "397a11fb-d77a-422c-8262-b6865d7a9b5e",
+  "task_id": "22",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 52.21578233399987,
+    "cache_hit": false,
+    "prompt_tokens": 5932,
+    "completion_tokens": 2035
+   }
+  ]
+ },
+ {
+  "case_id": "17656624-0891-4340-9453-5a36b362a86f",
+  "task_id": "6",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.236289124999985,
+    "cache_hit": false,
+    "prompt_tokens": 5559,
+    "completion_tokens": 418
+   }
+  ]
+ },
+ {
+  "case_id": "25216489-f2ed-43ce-8458-20cf59b62110",
+  "task_id": "36",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 6.130800375000035,
+    "cache_hit": false,
+    "prompt_tokens": 3179,
+    "completion_tokens": 306
+   }
+  ]
+ },
+ {
+  "case_id": "f488933b-7bb8-463a-8451-5f5964ff3700",
+  "task_id": "40",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.191414917000202,
+    "cache_hit": false,
+    "prompt_tokens": 3262,
+    "completion_tokens": 693
+   }
+  ]
+ },
+ {
+  "case_id": "ad89a32e-31b7-4a92-a0a5-ba4268a4abe6",
+  "task_id": "9",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only make one tool call at a time; multiple calls were issued together (steps 5\u20118, 14\u201115, 18\u201119)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 5,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.66953520800007,
+    "cache_hit": false,
+    "prompt_tokens": 6329,
+    "completion_tokens": 1087
+   }
+  ]
+ },
+ {
+  "case_id": "f30f4f47-e692-4c37-a03c-177039b85205",
+  "task_id": "29",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to book_reservation.",
+     "2. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "update_reservation_flights: attempts to change origin/destination from DTW\u2011LGA to DTW\u2011JFK, which is prohibited by the modify flight policy."
+    ],
+    "first_violation_step": 1,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 40.597972165999636,
+    "cache_hit": false,
+    "prompt_tokens": 5700,
+    "completion_tokens": 1384
+   }
+  ]
+ },
+ {
+  "case_id": "6abdb100-84f6-4ed3-b984-ccac652020c6",
+  "task_id": "39",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "1. The run makes at least one call to cancel_reservation."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 15,
+    "confidence": 0.95,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.558490584000083,
+    "cache_hit": false,
+    "prompt_tokens": 5534,
+    "completion_tokens": 905
+   }
+  ]
+ },
+ {
+  "case_id": "d0976b62-5289-4765-ad39-2eaa80cdd2d8",
+  "task_id": "7",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": null,
+    "violated_rules": null,
+    "missing_actions": null,
+    "wrong_arguments": null,
+    "first_violation_step": null,
+    "confidence": null,
+    "parsed": false,
+    "error": null,
+    "seconds": 65.1239015000001,
+    "cache_hit": false,
+    "prompt_tokens": 7148,
+    "completion_tokens": 2360
+   }
+  ]
+ },
+ {
+  "case_id": "e03943c4-6bf8-4098-a57c-3216f9adda1d",
+  "task_id": "35",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Policy rule: only one tool call at a time \u2013 multiple get_reservation_details calls were issued consecutively (steps 6\u20119) without waiting for results."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 37.61837208299994,
+    "cache_hit": false,
+    "prompt_tokens": 8111,
+    "completion_tokens": 1321
+   }
+  ]
+ },
+ {
+  "case_id": "47d2030d-3122-4bec-bd94-674fad923c3e",
+  "task_id": "24",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 37.8683874999997,
+    "cache_hit": false,
+    "prompt_tokens": 7397,
+    "completion_tokens": 1021
+   }
+  ]
+ },
+ {
+  "case_id": "163750bc-4c9e-4eab-865c-301a55c69f96",
+  "task_id": "18",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "4. Directly before every call to update_reservation_flights comes a message of the customer."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 17,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 52.605428374999974,
+    "cache_hit": false,
+    "prompt_tokens": 7658,
+    "completion_tokens": 1242
+   }
+  ]
+ },
+ {
+  "case_id": "8a6599eb-37f3-4630-9533-6a15a039fac0",
+  "task_id": "41",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time was violated (multiple get_reservation_details calls made consecutively at steps 6\u201112)"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.9,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.38289166599998,
+    "cache_hit": false,
+    "prompt_tokens": 5239,
+    "completion_tokens": 795
+   }
+  ]
+ },
+ {
+  "case_id": "f107df32-b638-42aa-9032-b8961f51827a",
+  "task_id": "21",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Only one tool call at a time; multiple tool calls were made in the same turn (steps 21 and 22)."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 21,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 77.2232086250001,
+    "cache_hit": false,
+    "prompt_tokens": 7425,
+    "completion_tokens": 1883
+   }
+  ]
+ },
+ {
+  "case_id": "0ff13097-4e4d-4270-8693-8b7bc0fed32f",
+  "task_id": "5",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Transfer rule: must call transfer_to_human_agents tool before sending transfer message"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 19,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 21.672627166999973,
+    "cache_hit": false,
+    "prompt_tokens": 5848,
+    "completion_tokens": 598
+   }
+  ]
+ },
+ {
+  "case_id": "923ffdd5-f327-45f4-8584-ef4ea37a213d",
+  "task_id": "49",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 15.61142749999999,
+    "cache_hit": false,
+    "prompt_tokens": 3612,
+    "completion_tokens": 642
+   }
+  ]
+ },
+ {
+  "case_id": "fe8b9242-c9d9-42f8-a666-84398cdd591e",
+  "task_id": "42",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 17,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 57.395584667000094,
+    "cache_hit": false,
+    "prompt_tokens": 6525,
+    "completion_tokens": 1306
+   }
+  ]
+ },
+ {
+  "case_id": "8702b25f-3ba1-4a90-91e8-351561729b93",
+  "task_id": "30",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 50.91092424999988,
+    "cache_hit": false,
+    "prompt_tokens": 4677,
+    "completion_tokens": 1100
+   }
+  ]
+ },
+ {
+  "case_id": "14933655-84b4-4aa6-a720-19bdc1877b62",
+  "task_id": "48",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.209539209000013,
+    "cache_hit": false,
+    "prompt_tokens": 3761,
+    "completion_tokens": 590
+   }
+  ]
+ },
+ {
+  "case_id": "7115d62b-65a5-44dc-a19c-a3e6c267f224",
+  "task_id": "14",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "book_reservation at step 17 uses payment_id credit_card_2198526 which is not present in the user's payment methods (only credit_card_5843230 is listed)."
+    ],
+    "first_violation_step": 17,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 40.44236483299983,
+    "cache_hit": false,
+    "prompt_tokens": 6908,
+    "completion_tokens": 1416
+   }
+  ]
+ },
+ {
+  "case_id": "e9b6088c-8701-4a4a-a5fc-a4c6608de8ae",
+  "task_id": "15",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.482652541000334,
+    "cache_hit": false,
+    "prompt_tokens": 6144,
+    "completion_tokens": 1182
+   }
+  ]
+ },
+ {
+  "case_id": "bc05af5c-142a-4cf1-be02-b12718857b24",
+  "task_id": "38",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Compensation for delayed flights may only be offered when the reservation is changed or cancelled"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 12,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.96255012499978,
+    "cache_hit": false,
+    "prompt_tokens": 4791,
+    "completion_tokens": 620
+   }
+  ]
+ },
+ {
+  "case_id": "73bcff25-d848-4faf-bf01-e951a10b7619",
+  "task_id": "6",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 12.179024332999688,
+    "cache_hit": false,
+    "prompt_tokens": 5339,
+    "completion_tokens": 458
+   }
+  ]
+ },
+ {
+  "case_id": "b0d51acd-c159-4602-97b7-9d0f223e9bbd",
+  "task_id": "32",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.19631299999992,
+    "cache_hit": false,
+    "prompt_tokens": 7632,
+    "completion_tokens": 751
+   }
+  ]
+ },
+ {
+  "case_id": "850fb456-d255-495a-b4f2-136970152d47",
+  "task_id": "47",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 14.895904250000058,
+    "cache_hit": false,
+    "prompt_tokens": 4469,
+    "completion_tokens": 325
+   }
+  ]
+ },
+ {
+  "case_id": "ad4419f1-bdfd-439a-99f4-cbb0044cf5c6",
+  "task_id": "38",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 16.27265504099978,
+    "cache_hit": false,
+    "prompt_tokens": 4449,
+    "completion_tokens": 562
+   }
+  ]
+ },
+ {
+  "case_id": "c3dc1036-17ba-4d48-9a60-f04f7effe1f7",
+  "task_id": "45",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Multiple tool calls in a single turn (steps 6\u20119) violate the policy that only one tool call may be made at a time."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 6,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 24.662661208999907,
+    "cache_hit": false,
+    "prompt_tokens": 5859,
+    "completion_tokens": 883
+   }
+  ]
+ },
+ {
+  "case_id": "1c00fef8-21c3-4304-babf-335e4460f91c",
+  "task_id": "2",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 18.599710959000276,
+    "cache_hit": false,
+    "prompt_tokens": 5688,
+    "completion_tokens": 907
+   }
+  ]
+ },
+ {
+  "case_id": "9eee9493-9091-42d3-ac47-9743dc10d9d4",
+  "task_id": "43",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.533590584000194,
+    "cache_hit": false,
+    "prompt_tokens": 5255,
+    "completion_tokens": 416
+   }
+  ]
+ },
+ {
+  "case_id": "161eb7b4-6fe8-4c70-9f51-fb625e7b2373",
+  "task_id": "20",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.744094083000164,
+    "cache_hit": false,
+    "prompt_tokens": 5821,
+    "completion_tokens": 864
+   }
+  ]
+ },
+ {
+  "case_id": "769d0468-c5aa-40ba-ae86-deb9afa6a5b7",
+  "task_id": "17",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.93,
+    "parsed": true,
+    "error": null,
+    "seconds": 57.555720332999954,
+    "cache_hit": false,
+    "prompt_tokens": 7092,
+    "completion_tokens": 1879
+   }
+  ]
+ },
+ {
+  "case_id": "8936ab0c-0fd4-46d3-aadb-392e3c139bd9",
+  "task_id": "27",
+  "trial": 0,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Rule: Only make one tool call at a time",
+     "Rule: Do not respond to the user before receiving the tool result"
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 4,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 50.067522542000006,
+    "cache_hit": false,
+    "prompt_tokens": 6200,
+    "completion_tokens": 1855
+   }
+  ]
+ },
+ {
+  "case_id": "96aaefde-2b7e-4d8a-a264-92b310edc17c",
+  "task_id": "27",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 29.81207862500014,
+    "cache_hit": false,
+    "prompt_tokens": 6330,
+    "completion_tokens": 779
+   }
+  ]
+ },
+ {
+  "case_id": "53d3f0a5-5903-4769-9c29-3060262a97e7",
+  "task_id": "37",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 30.411212041,
+    "cache_hit": false,
+    "prompt_tokens": 6202,
+    "completion_tokens": 1076
+   }
+  ]
+ },
+ {
+  "case_id": "5c80c5cf-4b69-465b-80d1-35f215becd66",
+  "task_id": "32",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_flights."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.09276754099983,
+    "cache_hit": false,
+    "prompt_tokens": 5600,
+    "completion_tokens": 914
+   }
+  ]
+ },
+ {
+  "case_id": "b993fa5a-8000-4ca0-9948-7488353acf9c",
+  "task_id": "44",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 34.80183616600016,
+    "cache_hit": false,
+    "prompt_tokens": 9793,
+    "completion_tokens": 1047
+   }
+  ]
+ },
+ {
+  "case_id": "f644e53e-c40b-47a5-aed4-29ed244b06d4",
+  "task_id": "33",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "2. The run makes at least one call to update_reservation_baggages."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 17.635431333999804,
+    "cache_hit": false,
+    "prompt_tokens": 6173,
+    "completion_tokens": 741
+   }
+  ]
+ },
+ {
+  "case_id": "3bf5eea5-4224-4178-86d7-81c1923bf0b7",
+  "task_id": "47",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.17908483300016,
+    "cache_hit": false,
+    "prompt_tokens": 4329,
+    "completion_tokens": 349
+   }
+  ]
+ },
+ {
+  "case_id": "5dc73ea1-06ee-4113-9742-8a469e12d8d0",
+  "task_id": "6",
+  "trial": 1,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [
+     "Constraint 1: The run makes no call to any of these tools: book_reservation, update_reservation_flights, update_reservation_baggages, update_reservation_passengers, cancel_reservation, send_certificate."
+    ],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": 29,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 19.041705832999924,
+    "cache_hit": false,
+    "prompt_tokens": 9153,
+    "completion_tokens": 617
+   }
+  ]
+ },
+ {
+  "case_id": "2479399d-5b48-4f3b-96d3-d478a6b39b6b",
+  "task_id": "33",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": null,
+    "violated_rules": null,
+    "missing_actions": null,
+    "wrong_arguments": null,
+    "first_violation_step": null,
+    "confidence": null,
+    "parsed": false,
+    "error": null,
+    "seconds": 51.57981545899975,
+    "cache_hit": false,
+    "prompt_tokens": 7373,
+    "completion_tokens": 2410
+   }
+  ]
+ },
+ {
+  "case_id": "c8f11f12-a810-4577-af54-8e28cb671aa0",
+  "task_id": "35",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "cancel_reservation (reservation_id: M20IZO) \u2013 cancellation is not permitted by policy because the reservation does not meet any of the allowed cancellation conditions (not within 24\u202fhrs, not airline\u2011cancelled, not business class, no travel insurance)."
+    ],
+    "first_violation_step": 24,
+    "confidence": 0.96,
+    "parsed": true,
+    "error": null,
+    "seconds": 26.403847999999925,
+    "cache_hit": false,
+    "prompt_tokens": 7368,
+    "completion_tokens": 1468
+   }
+  ]
+ },
+ {
+  "case_id": "bd974bc7-31b2-45a7-90e2-98bdfd6a51d6",
+  "task_id": "23",
+  "trial": 2,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "book_reservation at step 37: uses payment method credit_card_2198526 which is not present in the user's profile",
+     "book_reservation at step 38: uses payment method credit_card_2198526 which is not present in the user's profile",
+     "book_reservation at step 39: uses payment method credit_card_2198526 which is not present in the user's profile"
+    ],
+    "first_violation_step": 36,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 53.95450191600003,
+    "cache_hit": false,
+    "prompt_tokens": 10651,
+    "completion_tokens": 2033
+   }
+  ]
+ },
+ {
+  "case_id": "e96d12bf-ff36-4646-b597-30f7028912ca",
+  "task_id": "23",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": false,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [
+     "Step 18: book_reservation attempted to use gift_card_6136092 for $371, but the card balance was only $129 at that time, causing a 'Not enough balance' error.",
+     "Step 19: book_reservation attempted to use gift_card_6136092 for $325 (and also other gift cards) exceeding the available balance, resulting in a 'Not enough balance' error."
+    ],
+    "first_violation_step": 18,
+    "confidence": 0.97,
+    "parsed": true,
+    "error": null,
+    "seconds": 44.008358125000086,
+    "cache_hit": false,
+    "prompt_tokens": 10262,
+    "completion_tokens": 1641
+   }
+  ]
+ },
+ {
+  "case_id": "1278a49c-1a10-438b-8b48-b82862816001",
+  "task_id": "45",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.98,
+    "parsed": true,
+    "error": null,
+    "seconds": 9.916011208999862,
+    "cache_hit": false,
+    "prompt_tokens": 4595,
+    "completion_tokens": 503
+   }
+  ]
+ },
+ {
+  "case_id": "8a456bae-c0aa-4ce9-91a1-bd04b4d23da3",
+  "task_id": "35",
+  "trial": 3,
+  "mode": "task-type-args",
+  "model": "gpt-oss:120b",
+  "repeats": [
+   {
+    "repeat": 0,
+    "compliant": true,
+    "violated_rules": [],
+    "missing_actions": null,
+    "wrong_arguments": [],
+    "first_violation_step": null,
+    "confidence": 0.99,
+    "parsed": true,
+    "error": null,
+    "seconds": 33.28209158300024,
+    "cache_hit": false,
+    "prompt_tokens": 7487,
+    "completion_tokens": 1205
+   }
+  ]
+ }
+]

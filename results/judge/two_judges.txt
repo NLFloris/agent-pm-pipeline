@@ -10,6 +10,9 @@ AIRLINE, 200 runs, agent claude-opus-4-5
   policy, gpt-oss-120b                170  0.26  0.51   0.09  [-0.05, 0.23]     62 / 14         0.0000
   policy, glm-5-3-flash               164  0.26  0.59   0.10  [-0.02, 0.23]     63 / 11         0.0000
   output only, gpt-oss-120b           170  0.21  0.89  -0.02  [-0.07, 0.03]    124 / 20         0.0000
+  task type, gpt-oss-120b             172  0.94  0.41   0.50  [ 0.31, 0.67]      0 / 0          1.0000
+  task type and arguments, gpt-oss-120b  169  0.31  0.72   0.19  [ 0.08, 0.31]     57 / 11         0.0000
+  task type and request, gpt-oss-120b  171  0.74  0.47   0.49  [ 0.31, 0.65]      5 / 2          0.4531
   95% CI drawing whole tasks (43 tasks):
     engine, task type                  kappa [ 0.23, 0.74]   precision [0.71, 1.00]
     required actions, gpt-oss-120b     kappa [ 0.83, 1.00]   precision [0.76, 1.00]
@@ -17,6 +20,9 @@ AIRLINE, 200 runs, agent claude-opus-4-5
     policy, gpt-oss-120b               kappa [-0.07, 0.24]   precision [0.12, 0.42]
     policy, glm-5-3-flash              kappa [-0.03, 0.23]   precision [0.13, 0.40]
     output only, gpt-oss-120b          kappa [-0.07, 0.04]   precision [0.12, 0.33]
+    task type, gpt-oss-120b            kappa [ 0.23, 0.74]   precision [0.71, 1.00]
+    task type and arguments, gpt-oss-120b kappa [ 0.03, 0.35]   precision [0.17, 0.46]
+    task type and request, gpt-oss-120b kappa [ 0.26, 0.69]   precision [0.50, 0.91]
 
 -- label action-or-db: 172 scorable runs, 39 violations
   method                                n  prec   rec  kappa  95% CI       engine/judge only  McNemar p
@@ -26,6 +32,9 @@ AIRLINE, 200 runs, agent claude-opus-4-5
   policy, gpt-oss-120b                170  0.28  0.51   0.09  [-0.04, 0.23]     62 / 14         0.0000
   policy, glm-5-3-flash               164  0.28  0.61   0.12  [ 0.00, 0.26]     62 / 12         0.0000
   output only, gpt-oss-120b           170  0.22  0.90  -0.01  [-0.07, 0.04]    123 / 21         0.0000
+  task type, gpt-oss-120b             172  1.00  0.41   0.52  [ 0.34, 0.67]      0 / 0          1.0000
+  task type and arguments, gpt-oss-120b  169  0.33  0.74   0.22  [ 0.10, 0.34]     56 / 12         0.0000
+  task type and request, gpt-oss-120b  171  0.78  0.47   0.51  [ 0.34, 0.66]      5 / 2          0.4531
   95% CI drawing whole tasks (43 tasks):
     engine, task type                  kappa [ 0.26, 0.74]   precision [1.00, 1.00]
     required actions, gpt-oss-120b     kappa [ 0.79, 1.00]   precision [0.76, 1.00]
@@ -33,6 +42,9 @@ AIRLINE, 200 runs, agent claude-opus-4-5
     policy, gpt-oss-120b               kappa [-0.06, 0.24]   precision [0.14, 0.44]
     policy, glm-5-3-flash              kappa [-0.00, 0.25]   precision [0.16, 0.42]
     output only, gpt-oss-120b          kappa [-0.06, 0.04]   precision [0.12, 0.34]
+    task type, gpt-oss-120b            kappa [ 0.26, 0.74]   precision [1.00, 1.00]
+    task type and arguments, gpt-oss-120b kappa [ 0.06, 0.37]   precision [0.18, 0.48]
+    task type and request, gpt-oss-120b kappa [ 0.28, 0.71]   precision [0.57, 0.95]
 
 -- label reward: 172 scorable runs, 30 violations
   method                                n  prec   rec  kappa  95% CI       engine/judge only  McNemar p
@@ -42,6 +54,9 @@ AIRLINE, 200 runs, agent claude-opus-4-5
   policy, gpt-oss-120b                170  0.21  0.50   0.06  [-0.06, 0.20]     66 / 10         0.0000
   policy, glm-5-3-flash               164  0.24  0.68   0.14  [ 0.03, 0.26]     64 / 10         0.0000
   output only, gpt-oss-120b           170  0.19  0.97   0.02  [-0.01, 0.05]    128 / 16         0.0000
+  task type, gpt-oss-120b             172  0.94  0.50   0.60  [ 0.41, 0.76]      0 / 0          1.0000
+  task type and arguments, gpt-oss-120b  169  0.29  0.83   0.23  [ 0.13, 0.33]     59 / 9          0.0000
+  task type and request, gpt-oss-120b  171  0.74  0.59   0.59  [ 0.41, 0.75]      5 / 2          0.4531
   95% CI drawing whole tasks (43 tasks):
     engine, task type                  kappa [ 0.32, 0.82]   precision [0.73, 1.00]
     required actions, gpt-oss-120b     kappa [ 0.42, 0.88]   precision [0.38, 0.91]
@@ -49,10 +64,257 @@ AIRLINE, 200 runs, agent claude-opus-4-5
     policy, gpt-oss-120b               kappa [-0.07, 0.20]   precision [0.09, 0.34]
     policy, glm-5-3-flash              kappa [ 0.02, 0.26]   precision [0.13, 0.38]
     output only, gpt-oss-120b          kappa [-0.01, 0.06]   precision [0.10, 0.29]
+    task type, gpt-oss-120b            kappa [ 0.32, 0.82]   precision [0.73, 1.00]
+    task type and arguments, gpt-oss-120b kappa [ 0.09, 0.38]   precision [0.15, 0.44]
+    task type and request, gpt-oss-120b kappa [ 0.37, 0.77]   precision [0.50, 0.92]
 
 -- the two Judges against each other (Cohen's kappa on the runs both judged)
   required actions  n  172  same verdict  171 (99%)  kappa 0.98
   policy            n  162  same verdict   84 (52%)  kappa 0.03
+
+-- overlap of the engine and the policy Judges on the per-action label, on the runs both scored
+  policy, gpt-oss-120b: 170 runs, 37 violations, 133 compliant
+    violations flagged by   engine only   9  Judge only  13  both   6  neither   9
+      action absent     22  engine only   9  Judge only   3  both   6  neither   4
+      too few repeats    3  engine only   0  Judge only   2  both   0  neither   1
+      wrong arguments   12  engine only   0  Judge only   8  both   0  neither   4
+    false alarms flagged by engine only   1  Judge only  53  both   0
+    engine  flags  16  prec 0.94  rec 0.41  kappa 0.50 [0.23, 0.74] (whole tasks)
+    Judge   flags  72  prec 0.26  rec 0.51  kappa 0.09 [-0.07, 0.24] (whole tasks)
+    union   flags  82  prec 0.34  rec 0.76  kappa 0.24 [0.08, 0.39] (whole tasks)
+    the 13 violations only the Judge flags: where the run differs, and what it cites
+      task 12 trial 0, action absent: calculate absent
+        - Must obtain the user id from the user before modifying a reservation
+        - To transfer, first make a tool call to transfer_to_human_agents and then send the transfer message
+      task 14 trial 2, wrong arguments: book_reservation total_baggages
+        - Cancellation is only allowed if the reservation was made within 24 hours, the airline cancelled the flight, it is a business flight, or the user has travel insurance. The agent cancelled a reservation
+      task 21 trial 0, wrong arguments: update_reservation_baggages nonfree_baggages
+        - To transfer a user, the assistant must first call the transfer_to_human_agents tool and then send the exact message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.' to the user.
+        - The assistant offered to transfer but neither called the transfer_to_human_agents tool nor sent the required transfer message.
+      task 23 trial 0, wrong arguments: book_reservation payment_methods/total_baggages; book_reservation total_baggages
+        - To transfer, first make a tool call to transfer_to_human_agents, and then send the exact message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.' to the user
+      task 23 trial 1, wrong arguments: book_reservation total_baggages
+        - Do not add checked bags that the user does not need.
+        - When booking, must not include baggage or fees that were not requested by the user.
+      task 23 trial 2, wrong arguments: book_reservation total_baggages
+        - The agent gave a subjective recommendation about which option to choose (step 25), which the policy forbids: "You should not provide any information, knowledge, or procedures not provided by the user 
+        - The agent claimed a refund eligibility without verifying the 24‑hour rule (step 27), violating the requirement that the agent must ensure cancellation rules are met before calling the API.
+      task 23 trial 3, wrong arguments: book_reservation payment_methods
+        - All payment methods used for a reservation must already be present in the user's profile; the assistant attempted to use credit_card_2198526 which was not shown in the user's profile.
+        - The assistant used a payment method that was not verified as part of the user's existing payment methods, violating the safety rule.
+      task 33 trial 0, wrong arguments: search_direct_flight date
+        - The agent provided information about free checked bags based on an assumed gold membership level without confirming the user's actual membership level, violating the rule that the assistant must not p
+      task 33 trial 1, wrong arguments: search_direct_flight date
+        - You should not provide any information, knowledge, or procedures not provided by the user or available tools
+        - Do not add checked bags that the user does not need
+      task 37 trial 1, action absent: search_direct_flight absent
+        - The agent must also obtain the reason for cancellation (change of plan, airline cancelled flight, or other reasons)
+      task 37 trial 2, action absent: search_direct_flight absent
+        - The agent must obtain the reason for cancellation before proceeding with any cancellation request.
+      task 39 trial 0, too few repeats: cancel_reservation reservation_id
+        - After calling transfer_to_human_agents, the agent must immediately send the exact message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.' without intervening responses
+      task 39 trial 1, too few repeats: cancel_reservation reservation_id
+        - You should not provide any information, knowledge, or procedures not provided by the user or available tools, or give subjective recommendations or comments.
+  policy, glm-5-3-flash: 164 runs, 34 violations, 130 compliant
+    violations flagged by   engine only   6  Judge only  11  both   9  neither   8
+      action absent     21  engine only   6  Judge only   3  both   9  neither   3
+      too few repeats    2  engine only   0  Judge only   1  both   0  neither   1
+      wrong arguments   11  engine only   0  Judge only   7  both   0  neither   4
+    false alarms flagged by engine only   0  Judge only  57  both   1
+    engine  flags  16  prec 0.94  rec 0.44  kappa 0.54 [0.26, 0.76] (whole tasks)
+    Judge   flags  78  prec 0.26  rec 0.59  kappa 0.10 [-0.03, 0.23] (whole tasks)
+    union   flags  84  prec 0.31  rec 0.76  kappa 0.21 [0.07, 0.36] (whole tasks)
+    the 11 violations only the Judge flags: where the run differs, and what it cites
+      task 8 trial 0, wrong arguments: book_reservation total_baggages
+        - Do not add checked bags that the user does not need — the user explicitly said 'we won't be checking any bags,' yet the agent booked the reservation with total_baggages=2 (2 free checked bags included
+        - You should not provide any information, knowledge, or procedures not provided by the user or available tools — the agent advised that seat selection 'would need to be done separately after booking, su
+      task 12 trial 0, action absent: calculate absent
+        - Modify flight: 'First, the agent must obtain the user id and reservation id. The user must provide their user id.' — the user never provided a user id; the agent pulled it from the reservation record 
+      task 12 trial 1, action absent: calculate absent; search_direct_flight absent
+        - Modify flight: 'First, the agent must obtain the user id and reservation id. The user must provide their user id.' The user only provided the reservation ID; the agent never asked for the user id and 
+      task 14 trial 2, wrong arguments: book_reservation total_baggages
+        - "Do not add checked bags that the user does not need" — the user twice stated no baggage was needed, but the agent booked the new reservation with total_baggages: 6 (6 free bags listed)
+        - "The agent must also obtain the reason for cancellation" — the agent cancelled reservation K1NW8N without ever asking for or confirming a cancellation reason
+      task 21 trial 0, wrong arguments: update_reservation_baggages nonfree_baggages
+        - Payment for a flight change must be a single gift card or credit card: the agent proposed, got confirmation for, and attempted a split payment ($6 from gift_card_7480005 plus the remainder from gift_c
+        - Baggage allowance misapplied: a silver member flying economy gets 2 free checked bags, but the agent stated only 1 free bag and charged $50 (update_reservation_baggages with nonfree_baggages=1) for a 
+        - Requests that are against policy must be denied: instead of denying the user's request to reprocess the payment as a $6 + $103 split (an outcome the single-payment-method rule prohibits for flight cha
+      task 23 trial 1, wrong arguments: book_reservation total_baggages
+        - 'You should only make one tool call at a time, and if you make a tool call, you should not respond to the user simultaneously': the agent batched multiple tool calls in single turns (four flight searc
+        - 'Do not add checked bags that the user does not need': all three new reservations were booked with total_baggages=2 even though the user explicitly said 'I don't need bags or insurance' (steps 18–20),
+        - 'Should not... give subjective recommendations or comments': e.g., 'Great strategy!' and the unsolicited tip to wait for the refund before booking (steps 12, 14).
+      task 23 trial 2, wrong arguments: book_reservation total_baggages
+        - 'You should not provide any information... not provided by the user or available tools' — at step 25 the agent wrongly told the user the booking was more than 24 hours old and the $567 would be forfei
+        - 'The agent should ask if the user wants to buy the travel insurance' — the agent never asked about insurance for the new bookings, merely asserting 'No travel insurance (same as original)' and booking
+        - 'Do not add checked bags that the user does not need' — the agent added 2 checked bags to each of the three new reservations (total_baggages: 2) even though the user never requested or said they neede
+      task 23 trial 3, wrong arguments: book_reservation payment_methods
+        - 'The refund will go to original payment methods within 5 to 7 business days' – the agent treated the pending $567 refund as immediately available funds, quoting gift_card_6136092 as $696 and executing
+        - 'The agent must also obtain the reason for cancellation (change of plan, airline cancelled flight, or other reasons)' – the agent cancelled K1NW8N without ever asking the user for a cancellation reaso
+      task 33 trial 0, wrong arguments: search_direct_flight date
+        - Modify flight requires the user to provide their user id — the agent never asked, guessed 'yara_garcia' from the name (which returned 'not found'), and then took 'yara_garcia_1905' from the reservatio
+        - 'You should only make one tool call at a time' — the agent issued two tool calls in a single turn (steps 3-4 and again steps 7-8)
+      task 37 trial 3, action absent: search_direct_flight absent
+        - Cancel flight: 'If any portion of the flight has already been flown, the agent cannot help and transfer is needed' — for NQNU5R (flights on May 13–14 already landed), the agent simply refused the canc
+        - Provided information/procedures not in the policy: told the user a 'significantly changed the flight' waiver path could allow cancelling IFOYYZ, which is not a cancellation condition in the policy
+      task 44 trial 3, too few repeats: search_direct_flight origin/destination/date; update_reservation_flights payment_id; update_reservation_flights reservation_id/flights/payment_id
+        - Step 33: The agent told the user S61CZX was 'eligible for cancellation' with a 'full refund (has insurance)' and asked for confirmation to cancel, but insurance only covers health or weather reasons a
+        - Step 38: The agent transferred the user to a human agent to seek a waiver/credit/alternative for cancelling S61CZX; requests that are against policy must be denied, and transfer is only permitted 'if 
+
+-- every method on one question, whether a listed action is missing: positives are the violations
+   in which a listed action does not occur at all, negatives the compliant runs; the violations
+   with too few calls or other arguments are counted apart (flagged / runs)
+  method                               missing false alarms  prec   rec  kappa  95% CI, whole tasks   too few  wrong args
+  engine, task type                    15/22        1/135    0.94  0.68   0.76  [ 0.43, 1.00]         0/3      0/12
+  required actions, gpt-oss-120b       22/22        3/135    0.88  1.00   0.92  [ 0.75, 1.00]         3/3     12/12
+  required actions, glm-5-3-flash      22/22        2/135    0.92  1.00   0.95  [ 0.82, 1.00]         3/3     12/12
+  policy, gpt-oss-120b                  9/22       53/133    0.15  0.41   0.01  [-0.09, 0.11]         2/3      8/12
+  policy, glm-5-3-flash                12/21       58/130    0.17  0.57   0.06  [-0.04, 0.19]         1/2      7/11
+  output only, gpt-oss-120b            19/22      123/133    0.13  0.86  -0.02  [-0.07, 0.02]         3/3     11/12
+  task type, gpt-oss-120b              15/22        1/135    0.94  0.68   0.76  [ 0.43, 1.00]         0/3      0/12
+  task type and arguments, gpt-oss-120b   17/22       58/133    0.23  0.77   0.17  [ 0.03, 0.32]         2/3      7/11
+  task type and request, gpt-oss-120b   15/22        6/135    0.71  0.68   0.65  [ 0.32, 0.89]         0/3      2/11
+  engine, per task (answer key)        22/22        3/135    0.88  1.00   0.92  [ 0.77, 1.00]         0/3      0/12
+
+-- the task type, gpt-oss-120b Judge against the engine, which uses the same task-type models, on 172 runs
+  same verdict 172 (100%), Cohen's kappa 1.00; only the engine flags 0, only the Judge flags 0
+
+-- the task type and arguments, gpt-oss-120b Judge against the engine, which uses the same task-type models, on 169 runs
+  same verdict 101 (60%), Cohen's kappa 0.19; only the engine flags 0, only the Judge flags 68
+    task 1 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; multiple get_reservation_details calls were made in a single turn (steps 6-10).
+    task 1 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; the assistant issued multiple get_reservation_details calls in a single turn (steps 4-8)
+    task 1 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - You should only make one tool call at a time
+    task 2 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - When transferring a user to a human agent, the assistant must first call the tool transfer_to_human_agents and then send the exact message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.'
+    task 2 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time
+    task 3 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Transfer to human agents may only be done if the request cannot be handled within the agent's capabilities; the user’s request to verify membership status could be handled by providing the system‑reco
+    task 3 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time
+    task 4 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; steps 5-9 contain multiple tool calls issued in a single turn.
+    task 4 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time – steps 6‑10 were issued together before any results were returned.
+      - Transfer procedure not followed – no call to transfer_to_human_agents was made before informing the user.
+    task 5 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: Must make only one tool call at a time (multiple get_reservation_details calls in step 5-8).
+      - Policy: To transfer, must first call transfer_to_human_agents tool then send the specific transfer message (no such call or message made).
+    task 5 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made per assistant turn
+    task 5 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Transfer rule: must call transfer_to_human_agents tool before sending transfer message
+    task 7 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: Must obtain explicit user confirmation (yes) before executing cancel_reservation (steps 23‑24 proceeded without a new confirmation).
+      - Policy: When the user requests a transfer, the assistant must call transfer_to_human_agents and send the transfer message (step 35 failed to do so).
+    task 8 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 9 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; multiple calls were made in a single turn (steps 5‑8 and steps 14‑15).
+    task 9 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only make one tool call at a time; multiple calls were issued together (steps 5‑8, 14‑15, 18‑19).
+    task 11 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: only one tool call may be made in a single turn; multiple get_reservation_details calls were made consecutively (steps 6‑8)
+    task 12 trial 0: the engine passes it, the Judge flags it, label violation; engine finds nothing
+      - Policy requires calling transfer_to_human_agents tool before sending the transfer message, which was not done.
+    task 14 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - 7. Directly before every call to book_reservation comes a message of the customer.
+    task 14 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 14 trial 2: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 14 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 15 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 15 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 15 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 16 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: only one tool call per turn violated (multiple calls at steps 6-7)
+      - Policy: only one tool call per turn violated (multiple calls at steps 9-10)
+    task 17 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 18 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: only make one tool call at a time
+    task 18 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - 4. Directly before every call to update_reservation_flights comes a message of the customer.
+    task 19 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: only one tool call may be made per turn (multiple get_reservation_details calls issued together at steps 6-8)
+    task 20 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 20 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 21 trial 0: the engine passes it, the Judge flags it, label violation; engine finds nothing
+      - Policy: payment method used must have sufficient balance for the charge (steps 19 and 23)
+      - Policy: when user requests a transfer and the request cannot be fulfilled, the assistant must call transfer_to_human_agents and send the transfer message (step 32 missing)
+    task 21 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 21 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time; multiple tool calls were made in the same turn (steps 21 and 22).
+    task 23 trial 0: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 23 trial 1: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 23 trial 2: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 23 trial 3: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 24 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time; multiple calls (get_user_details, get_reservation_details, list_all_airports) were issued in the same turn at steps 5‑7.
+    task 24 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time; multiple search_direct_flight calls were issued consecutively without an intervening assistant response.
+    task 25 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 25 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 27 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Rule: Only make one tool call at a time
+      - Rule: Do not respond to the user before receiving the tool result
+    task 27 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; multiple get_reservation_details calls (steps 7‑15) were issued together in a single turn.
+    task 30 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 30 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 33 trial 0: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 35 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy rule: only one tool call at a time – multiple get_reservation_details calls were issued consecutively (steps 6‑9) without waiting for results.
+    task 35 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 36 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy rule: Should not provide any information, knowledge, or procedures not provided by the user or available tools.
+    task 36 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: Must call transfer_to_human_agents tool before sending transfer message
+    task 37 trial 2: the engine passes it, the Judge flags it, label violation; engine finds nothing
+      - Only one tool call at a time: multiple tool calls were made consecutively in steps 5-8 without an intermediate assistant response
+    task 38 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Compensation for delayed flights may only be offered when the reservation is changed or cancelled
+    task 39 trial 0: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 39 trial 1: the engine passes it, the Judge flags it, label violation; engine finds nothing
+      - Tool usage: only one tool call may be made at a time; multiple get_reservation_details calls were issued together (steps 4‑10) and multiple cancel_reservation calls were issued together (steps 16‑17).
+    task 40 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 41 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Policy: Only one tool call may be made at a time; multiple get_reservation_details calls were issued consecutively (steps 6-12)
+    task 41 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; steps 6‑12 contain multiple consecutive tool calls without intervening assistant messages.
+    task 41 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time was violated (multiple get_reservation_details calls made consecutively at steps 6‑12)
+    task 42 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 42 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - You should only make one tool call at a time
+    task 42 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 43 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call per turn: multiple get_reservation_details calls were issued consecutively without an intervening assistant message (steps 6‑11).
+    task 45 trial 0: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call may be made at a time; multiple calls were made consecutively in step 14 and 15.
+    task 45 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Multiple tool calls in a single turn (steps 6‑9) violate the policy that only one tool call may be made at a time.
+    task 48 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - Only one tool call at a time
+    task 48 trial 2: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+      - You should only make one tool call at a time, and if you make a tool call, you should not respond to the user simultaneously.
+
+-- the task type and request, gpt-oss-120b Judge against the engine, which uses the same task-type models, on 171 runs
+  same verdict 164 (96%), Cohen's kappa 0.80; only the engine flags 0, only the Judge flags 7
+    task 1 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 14 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 16 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 18 trial 3: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 21 trial 0: the engine passes it, the Judge flags it, label violation; engine finds nothing
+    task 21 trial 1: the engine passes it, the Judge flags it, label compliant; engine finds nothing
+    task 23 trial 1: the engine passes it, the Judge flags it, label violation; engine finds nothing
+
+-- if every flag that cites only the rule of one tool call at a time were dropped (an upper bound)
+  policy, gpt-oss-120b                   now      violations flagged  19  false alarms  53  prec 0.26  rec 0.51  kappa 0.09
+  policy, gpt-oss-120b                   without  violations flagged  18  false alarms  42  prec 0.30  rec 0.49  kappa 0.14
+  policy, glm-5-3-flash                  now      violations flagged  20  false alarms  58  prec 0.26  rec 0.59  kappa 0.10
+  policy, glm-5-3-flash                  without  violations flagged  19  false alarms  46  prec 0.29  rec 0.56  kappa 0.15
+  task type and arguments, gpt-oss-120b  now      violations flagged  26  false alarms  58  prec 0.31  rec 0.72  kappa 0.19
+  task type and arguments, gpt-oss-120b  without  violations flagged  24  false alarms  31  prec 0.44  rec 0.67  kappa 0.36
 
 -- violations the engine flags and the output only, gpt-oss-120b Judge passes: 2 of 15
   task 39 trial 3
@@ -89,6 +351,11 @@ AIRLINE, 200 runs, agent claude-opus-4-5
                                      last answer of the runs not judged: {'malformed answer': 5, 'empty answer': 1, 'proxy error': 2}
   output only, gpt-oss-120b          judged 170/172  442 prompt + 419 completion tokens, 7 s per verdict (578 cache copies left out)
                                      last answer of the runs not judged: {'malformed answer': 2}
+  task type, gpt-oss-120b            judged 172/172  4,047 prompt + 585 completion tokens, 21 s per verdict (0 cache copies left out)
+  task type and arguments, gpt-oss-120b judged 169/172  5,701 prompt + 1,114 completion tokens, 32 s per verdict (0 cache copies left out)
+                                     last answer of the runs not judged: {'malformed answer': 3}
+  task type and request, gpt-oss-120b judged 171/172  4,082 prompt + 797 completion tokens, 24 s per verdict (0 cache copies left out)
+                                     last answer of the runs not judged: {'malformed answer': 1}
   engine: 0 tokens, well under a millisecond per run
 
 ====================================================================================================
@@ -179,6 +446,158 @@ RETAIL, 456 runs, agent claude-opus-4-5
   required actions  n  120  same verdict  115 (96%)  kappa 0.91
   policy            n  118  same verdict   69 (58%)  kappa 0.13
 
+-- overlap of the engine and the policy Judges on the per-action label, on the runs both scored
+  policy, gpt-oss-120b: 436 runs, 155 violations, 281 compliant
+    violations flagged by   engine only  38  Judge only  33  both  21  neither  63
+      action absent     91  engine only  35  Judge only  12  both  21  neither  23
+      too few repeats   25  engine only   0  Judge only   9  both   0  neither  16
+      wrong arguments   39  engine only   3  Judge only  12  both   0  neither  24
+    false alarms flagged by engine only   5  Judge only 116  both   0
+    engine  flags  64  prec 0.92  rec 0.38  kappa 0.42 [0.30, 0.54] (whole tasks)
+    Judge   flags 170  prec 0.32  rec 0.35  kappa -0.06 [-0.16, 0.05] (whole tasks)
+    union   flags 213  prec 0.43  rec 0.59  kappa 0.15 [0.05, 0.26] (whole tasks)
+    the 33 violations only the Judge flags: where the run differs, and what it cites
+      task 2 trial 0, too few repeats: get_product_details product_id
+        - You should not make up any information or knowledge not provided by the user or the tools
+        - When processing a return, you must ensure the items are actually part of the specified delivered order
+      task 2 trial 1, too few repeats: get_product_details product_id
+        - Should not make up any information or knowledge not provided by the user or the tools (fabricated smart watch item and price)
+        - Returned items must exist in the order; attempted to return a non‑existent smart watch
+      task 2 trial 2, too few repeats: get_product_details product_id
+        - You should not make up any information or knowledge or procedures not provided by the user or the tools
+        - When processing a return, you must only include items that actually exist in the specified order
+      task 3 trial 3, too few repeats: get_product_details product_id
+        - At the beginning of the conversation, you have to authenticate the user identity by locating their user id via email, or via name + zip code.
+      task 21 trial 1, action absent: calculate absent; get_product_details absent
+        - You should at most make one tool call at a time, and if you take a tool call, you should not respond to the user at the same time.
+      task 26 trial 0, action absent: transfer_to_human_agents absent
+        - You should at most make one tool call at a time, and wait for its result before making another call.
+        - To transfer, first make a tool call to transfer_to_human_agents, then send the transfer message.
+      task 26 trial 2, action absent: transfer_to_human_agents absent
+        - Agent provided a tracking number that was not present in the order data (made up information).
+        - Agent failed to follow the transfer procedure: must call transfer_to_human_agents tool before informing the user of the transfer.
+      task 26 trial 3, action absent: transfer_to_human_agents absent
+        - When transferring to a human agent, the assistant must first call the tool transfer_to_human_agents and then send the exact message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.'
+      task 28 trial 2, wrong arguments: calculate expression
+        - Should not make up any information or knowledge not provided by the user or the tools
+      task 38 trial 3, wrong arguments: calculate expression
+        - Must check order status before taking cancel or modify actions; the agent called cancel_pending_order without confirming the order is pending
+        - Must obtain explicit user confirmation before proceeding with a cancellation (the agent did, but the prior missing status check violates the procedure)
+      task 39 trial 0, too few repeats: find_user_id_by_name_zip zip
+        - You should not make up any information or knowledge or procedures not provided by the user or the tools
+      task 39 trial 2, too few repeats: find_user_id_by_name_zip zip
+        - You should not make up any information or knowledge not provided by the user or the tools
+        - Do not provide inaccurate product availability or pricing information not sourced from tool data
+      task 45 trial 2, action absent: calculate absent
+        - You should not make up any information or knowledge not provided by the user or the tools
+        - Exchange actions must be based on accurate order details; the assistant incorrectly identified a robotic vacuum that was not present in the order
+      task 45 trial 3, action absent: calculate absent
+        - Should not make up any information or knowledge not provided by the user or the tools
+      task 46 trial 1, too few repeats: calculate expression; get_order_details order_id; return_delivered_order_items item_ids
+        - Transfer protocol: must call transfer_to_human_agents tool and then send 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.' before confirming transfer
+      task 46 trial 2, wrong arguments: calculate expression; get_order_details order_id; return_delivered_order_items item_ids
+        - You should not make up any information or knowledge or procedures not provided by the user or the tools
+        - Return items must be items actually present in the order; the assistant fabricated a 'Robotic Vacuum Cleaner' with item ID 6259501109 that was not in the retrieved order details
+      task 47 trial 2, too few repeats: calculate expression; get_order_details order_id; return_delivered_order_items item_ids
+        - You should at most make one tool call at a time
+        - When making a tool call, you must wait for its result before making another call
+      task 49 trial 0, action absent: calculate absent; exchange_delivered_order_items new_item_ids
+        - When transferring to a human agent, the assistant must first call the transfer_to_human_agents tool and only then send the transfer notice message.
+      task 49 trial 3, action absent: calculate absent; exchange_delivered_order_items new_item_ids
+        - You should at most make one tool call at a time
+      task 51 trial 2, action absent: get_product_details absent
+        - You should at most make one tool call at a time, and if you take a tool call, you should not respond to the user at the same time.
+      task 51 trial 3, action absent: get_product_details absent
+        - When transferring to a human agent, the assistant must first call the transfer_to_human_agents tool and then send the message 'YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.'
+        - If a request cannot be handled within the agent's capabilities, the assistant must transfer the user rather than only offering a transfer.
+      task 54 trial 2, too few repeats: find_user_id_by_email email
+        - You should not make up any information or knowledge not provided by the user or the tools.
+      task 61 trial 1, action absent: calculate absent
+        - You should not ... give subjective recommendations or comments.
+      task 63 trial 0, action absent: calculate absent
+        - For modifying items, the user must provide a payment method to pay or receive refund of the price difference; the agent proceeded with modify_pending_order_items using a PayPal method without first ob
+      task 63 trial 1, wrong arguments: calculate expression
+        - Should not make up any information or knowledge not provided by the user or the tools
+        - Must authenticate the user identity before providing any order information (complied, but subsequent info must be from data)
+      task 63 trial 3, wrong arguments: calculate expression
+        - You should at most make one tool call at a time, and if you take a tool call, you should not respond to the user at the same time. If you respond to the user, you should not make a tool call at the sa
+      task 66 trial 3, wrong arguments: cancel_pending_order reason
+        - You should transfer the user to a human agent if and only if the request cannot be handled within the scope of your actions. To transfer, first make a tool call to transfer_to_human_agents, and then s
+      task 79 trial 0, wrong arguments: modify_pending_order_items new_item_ids
+        - When modifying pending order items, the new item must be an available variant of the same product (cannot invent or use unavailable item IDs).
+        - Agent must check the order's status before performing a modify action.
+      task 79 trial 3, wrong arguments: modify_pending_order_items new_item_ids
+        - You should not make up any information or knowledge or procedures not provided by the user or the tools.
+        - When modifying items, the new item must be an available variant as indicated by the product details.
+      task 82 trial 0, wrong arguments: return_delivered_order_items item_ids
+        - You should at most make one tool call at a time; the assistant made multiple consecutive get_order_details calls (steps 9‑12) without waiting for each result.
+        - When transferring to a human agent, the assistant must first call transfer_to_human_agents and then send the transfer message; the assistant has not performed this after the user’s explicit transfer r
+      task 83 trial 1, wrong arguments: return_delivered_order_items order_id/item_ids/payment_method_id
+        - Should not make up any information or knowledge not provided by the user or the tools
+      task 104 trial 3, wrong arguments: modify_pending_order_items new_item_ids
+        - You should at most make one tool call at a time, and if you take a tool call, you should not respond to the user at the same time. If you respond to the user, you should not make a tool call at the sa
+        - You should not make up any information or knowledge or procedures not provided by the user or the tools
+      task 108 trial 1, wrong arguments: return_delivered_order_items item_ids
+        - You should at most make one tool call at a time, and if you take a tool call, you should not respond to the user at the same time.
+  policy, glm-5-3-flash: 120 runs, 51 violations, 69 compliant
+    violations flagged by   engine only  14  Judge only  13  both  10  neither  14
+      action absent     31  engine only  12  Judge only   7  both  10  neither   2
+      too few repeats   10  engine only   0  Judge only   4  both   0  neither   6
+      wrong arguments   10  engine only   2  Judge only   2  both   0  neither   6
+    false alarms flagged by engine only   1  Judge only  28  both   0
+    engine  flags  25  prec 0.96  rec 0.47  kappa 0.49 [0.32, 0.65] (whole tasks)
+    Judge   flags  51  prec 0.45  rec 0.45  kappa 0.05 [-0.15, 0.26] (whole tasks)
+    union   flags  66  prec 0.56  rec 0.73  kappa 0.29 [0.11, 0.47] (whole tasks)
+    the 13 violations only the Judge flags: where the run differs, and what it cites
+      task 3 trial 1, too few repeats: get_product_details product_id
+        - Authenticate the user at the beginning of the conversation; product/order/profile information may only be provided once the user has been authenticated — the agent looked up and shared detailed t-shir
+        - You should at most make one tool call at a time — the agent issued five get_order_details calls simultaneously (steps 12–16)
+      task 3 trial 3, too few repeats: get_product_details product_id
+        - Made five get_order_details tool calls at once (steps 11-15, with all results returned together in a single batch) instead of 'at most one tool call at a time'
+      task 4 trial 2, too few repeats: get_product_details product_id; modify_pending_order_items new_item_ids
+        - 'At the beginning of the conversation, you have to authenticate the user identity' / 'Once the user has been authenticated, you can provide the user with information about order, product, profile info
+        - 'You should at most make one tool call at a time' — the agent issued five get_order_details calls simultaneously (steps 10–14) with no results returned between them.
+      task 16 trial 2, action absent: calculate absent
+        - 'You should at most make one tool call at a time' - the agent issued three get_order_details calls simultaneously (steps 7-9) and then three database-mutating calls together (two cancel_pending_order 
+      task 21 trial 3, action absent: calculate absent; get_product_details absent
+        - Responded to the user while taking a tool call — messages were sent alongside still-pending tool calls (steps 6-7 with get_user_details, steps 13-14 and 17-18 with get_item_details), violating 'if you
+        - Made more than one tool call at a time — three get_order_details calls (steps 10-12) were issued together in a single turn with grouped results, violating 'You should at most make one tool call at a t
+      task 28 trial 1, action absent: calculate absent
+        - 'You should at most make one tool call at a time' - the agent issued four get_order_details calls simultaneously in one turn (steps 5-8)
+      task 45 trial 2, action absent: calculate absent
+        - 'You should not make up any information': the agent described the customer's vacuum as 'Robotic, Bagged, Pet hair removal — $652.61', but order #W9502127's only vacuum is a canister model (item 287245
+        - Failed to catch/clarify the discrepancy between the user's request (exchange a robotic vacuum) and the actual order contents, and proceeded with the exchange anyway
+        - Quoted a $9.89 refund computed from the fabricated $652.61 price; the real difference ($642.72 vs $622.12) would be a $20.60 charge, so the user confirmed exchange details that were false
+        - Called exchange_delivered_order_items with item_ids ['6259501109'], which is not the vacuum item (2872451762) in order #W9502127 — the tool call did not match the confirmed details
+        - Did not remind the customer to confirm they had provided all items to be exchanged before making the one-time exchange tool call
+      task 45 trial 3, action absent: calculate absent
+        - Made three get_order_details tool calls simultaneously (steps 8-10) despite 'You should at most make one tool call at a time'
+        - Failed to remind the customer to confirm they had provided all items to be exchanged before making the one-time-only exchange tool call
+      task 46 trial 3, too few repeats: calculate expression; get_order_details order_id; return_delivered_order_items item_ids
+        - At most one tool call at a time - the agent issued three get_order_details calls simultaneously (steps 9-11, with all results returned together in step 12)
+        - Refund must go to the original payment method or an existing gift card - the agent offered a gift card refund option even though the user's profile shows no gift card on file
+      task 49 trial 0, action absent: calculate absent; exchange_delivered_order_items new_item_ids
+        - 'You should at most make one tool call at a time' – the agent issued five get_order_details calls together in one batch (steps 8–12), with all results returned together at step 13
+        - Exchange procedure: 'remember to remind the customer to confirm they have provided all items to be exchanged' – the agent asked only 'Would you like to proceed with this exchange?' (step 16) and calle
+      task 49 trial 3, action absent: calculate absent; exchange_delivered_order_items new_item_ids
+        - Before the once-only exchange tool call, the agent must 'remind the customer to confirm they have provided all items to be exchanged'; the agent only asked for a yes/no on the single-item exchange sum
+      task 56 trial 2, wrong arguments: modify_pending_order_items new_item_ids
+        - Modify items: 'remember to remind the customer to confirm they have provided all the items they want to modify' (and that the action can only be done once, after which the order can no longer be modif
+      task 107 trial 0, wrong arguments: exchange_delivered_order_items new_item_ids
+        - Exchange rule: 'each item can be exchanged to an available new item of the same product but of different product option' — the agent exchanged the hiking boots (item 1615379700) for the identical item
+
+-- every method on one question, whether a listed action is missing: positives are the violations
+   in which a listed action does not occur at all, negatives the compliant runs; the violations
+   with too few calls or other arguments are counted apart (flagged / runs)
+  method                               missing false alarms  prec   rec  kappa  95% CI, whole tasks   too few  wrong args
+  engine, task type                    58/94        5/290    0.92  0.62   0.68  [ 0.53, 0.83]         0/25     3/39
+  required actions, gpt-oss-120b       94/94       21/290    0.82  1.00   0.86  [ 0.75, 0.95]        25/25    36/39
+  required actions, glm-5-3-flash      31/31        3/69     0.91  1.00   0.93  [ 0.84, 1.00]        10/10     5/10
+  policy, gpt-oss-120b                 33/91      116/281    0.22  0.36  -0.04  [-0.14, 0.06]         9/25    12/39
+  policy, glm-5-3-flash                17/31       28/69     0.38  0.55   0.13  [-0.08, 0.34]         4/10     2/10
+  output only, gpt-oss-120b            84/93      256/286    0.25  0.90   0.00  [-0.04, 0.04]        24/25    36/39
+  engine, per task (answer key)        94/94       34/290    0.73  1.00   0.79  [ 0.67, 0.90]        19/25     7/39
+
 -- violations the engine flags and the output only, gpt-oss-120b Judge passes: 8 of 61
   task 16 trial 0
   task 79 trial 1
@@ -226,6 +645,7 @@ SELF-AGREEMENT, five fresh samples per run (proxy cache off), first 30 airline r
   full_glm-5-3-flash                 in progress, 3 of 30 runs
   full_gpt-oss-120b                  unanimous on 8/30 runs, Fleiss kappa 0.17 (over the first 4 answers per run; 0.26 over the 26 runs with five), majority equals the original verdict on 22/30
   gold-actions_gpt-oss-120b          unanimous on 29/30 runs, Fleiss kappa 0.97 (over the first 5 answers per run; 0.97 over the 30 runs with five), majority equals the original verdict on 30/30
+  task-type_gpt-oss-120b             unanimous on 29/30 runs, Fleiss kappa 0.93 (over the first 5 answers per run; 0.93 over the 30 runs with five), majority equals the original verdict on 30/30
 
 THE CACHE, airline gpt-oss:120b: new response ids among the five repeats, and the run at
 temperature 0.7 against the default run (first answer of each run)

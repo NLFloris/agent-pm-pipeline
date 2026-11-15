@@ -102,7 +102,7 @@ that answers something else. The Opus airline runs they list were read by hand.
     action        customer-ended among violations   145 of  2785 ( 5.2%), among compliant runs   138 of  3860 ( 3.6%)
     action-or-db  customer-ended among violations   150 of  2878 ( 5.2%), among compliant runs   133 of  3767 ( 3.5%)
     reward        customer-ended among violations    84 of  1565 ( 5.4%), among compliant runs   199 of  5080 ( 3.9%)
-    engine flags 86 of the 283 customer-ended transfers; they are    84 of   875 ( 9.6%) of the engine's true positives against the per-action label
+    engine flags 86 of the 283 customer-ended transfers; they are    84 of   873 ( 9.6%) of the engine's true positives against the per-action label
     constraint kinds of those flags: {'required': 81, 'allowed+required': 2, 'allowed': 1, 'precedence+required': 1, 'directly_before': 1}
     change confirmed at the end: 26 of the 283, of which per-action violations 14, flagged by the engine 13, flagged and a per-action violation 13
     transfer accepted at the end: 169 of the 283, of which per-action violations 90, flagged by the engine 53, flagged and a per-action violation 52
