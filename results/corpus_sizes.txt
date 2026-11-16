@@ -1,0 +1,36 @@
+tau2-bench airline, 15 agents
+  claude-3-7-sonnet_anthropic_2024-06-20        runs   200  events    5088
+  claude-opus-4-5_sierra_2026-02-26             runs   200  events    3990  (main agent)
+  claude-sonnet-4-5_sierra_2026-02-26           runs   200  events    4265
+  gemini-3-flash_sierra_2026-03-02              runs   200  events    4038
+  gemini-3-pro_sierra_2026-03-02                runs   200  events    3599
+  glm-5-think_sierra_2026-03-02                 runs   200  events    3918
+  gpt-4-1-mini_openai_2024-06-20                runs   200  events    4800
+  gpt-4-1_openai_2024-06-20                     runs   200  events    4087
+  gpt-5-2-none_sierra_2026-02-26                runs   200  events    3925
+  gpt-5-2_sierra_2026-02-26                     runs   200  events    3950
+  gpt-5_sierra_2025-08-09                       runs   200  events    3682
+  o4-mini_openai_2024-06-20                     runs   200  events    3341
+  qwen3-max_qwen_2025-10-30                     runs   200  events    5294
+  qwen3-max_qwen_2026-01-23                     runs   200  events    5574
+  qwen3.5-397b-a17b-think_sierra_2026-03-02     runs   200  events    3702
+  all agents                                    runs  3000  events   63253
+
+tau2-bench retail, 15 agents
+  claude-3-7-sonnet_anthropic_2024-06-20        runs   456  events   11983
+  claude-opus-4-5_sierra_2026-02-26             runs   456  events    9357  (main agent)
+  claude-sonnet-4-5_sierra_2026-02-26           runs   456  events    9707
+  gemini-3-flash_sierra_2026-03-02              runs   456  events    7686
+  gemini-3-pro_sierra_2026-03-02                runs   456  events    7638
+  glm-5-think_sierra_2026-03-02                 runs   456  events    9166
+  gpt-4-1-mini_openai_2024-06-20                runs   456  events   11007
+  gpt-4-1_openai_2024-06-20                     runs   456  events    9669
+  gpt-5-2-none_sierra_2026-02-26                runs   456  events    7052
+  gpt-5-2_sierra_2026-02-26                     runs   456  events    8157
+  gpt-5_sierra_2025-08-09                       runs   456  events    8273
+  o4-mini_openai_2024-06-20                     runs   456  events    9686
+  qwen3-max_qwen_2025-10-30                     runs   456  events   12324
+  qwen3-max_qwen_2026-01-23                     runs   456  events   12529
+  qwen3.5-397b-a17b-think_sierra_2026-03-02     runs   456  events    8118
+  all agents                                    runs  6840  events  142352
+

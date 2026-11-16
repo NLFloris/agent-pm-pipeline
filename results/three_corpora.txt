@@ -54,7 +54,7 @@ CONCURRENCY  parallel tool calls and what flattening them costs
   runs containing a parallel turn: 170/200
 
   directly-follows relations: 547 across turns (40%), 830 within a turn (60%)
-  distinct edges 81, of which 6 exist only because of within-turn serialisation
+  distinct edges 81, of which 5 exist only because of within-turn serialisation
   verdicts that change when within-turn order is reshuffled: 0/172
   R4: three full repetitions give one distinct verdict hash(es) -> deterministic: True
 

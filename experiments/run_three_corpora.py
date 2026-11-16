@@ -23,7 +23,9 @@ import statistics
 import sys
 
 from agentpm.analysis.conformance import check
+from agentpm.analysis.discovery import directly_follows
 from agentpm.ingest import agenthallu, tau2, traceelephant
+from agentpm.model import Trace
 from agentpm.reference import Reference
 from data_dir import DATA   # noqa: E402
 
@@ -367,8 +369,15 @@ def concurrency_section(path):
     tot = within + across
     print(f"\n  directly-follows relations: {across} across turns ({across/tot:.0%}), "
           f"{within} within a turn ({within/tot:.0%})")
-    print(f"  distinct edges {len(set(ew) | set(ea))}, of which "
-          f"{len(set(ew) - set(ea))} exist only because of within-turn serialisation")
+    # An edge exists only because of the serialisation when the graph over the steps
+    # lacks it. Counting the edges that occur only within a turn in the flat graph
+    # (set(ew) - set(ea)) would also count update_reservation_flights ->
+    # get_flight_status, which the graph over the steps has between two steps.
+    tool_traces = [Trace(t.case_id, [e for e in t.events if e.activity not in MESSAGES], t.outcome)
+                   for t in traces]
+    flat_edges = set(ew) | set(ea)
+    print(f"  distinct edges {len(flat_edges)}, of which "
+          f"{len(flat_edges - set(directly_follows(tool_traces)))} exist only because of within-turn serialisation")
 
     scored = [(t, check(t, gold_reference(t))) for t in traces]
     scored = [(t, r) for t, r in scored if r.n_constraints]
