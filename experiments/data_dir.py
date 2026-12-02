@@ -1,8 +1,13 @@
 """Where the experiment scripts find the public corpora.
 
-The data folder holds tau-data/, agenthallu/ and optionally traceelephant/, laid
-out as README.md describes. It is ~/Downloads unless the environment variable
-AGENTPM_DATA names another folder, for example
+The data folder is ~/Downloads unless the environment variable AGENTPM_DATA names
+another folder. It holds
+
+    tau-data/        python experiments/mirror_tau.py <data folder>/tau-data  (6.19 GB)
+    agenthallu/      git clone https://github.com/liuxuannan/AgentHallu
+    traceelephant/   optional, huggingface.co/datasets/TraceElephant/TraceElephant
+
+Set the variable with, for example
 
     export AGENTPM_DATA=/path/to/data
 

@@ -18,7 +18,7 @@ venv/
 
 notes/
 
-# output of the README and USAGE examples when run from the repository root
+# output of the README examples when run from the repository root
 /report*/
 /*.ocel.json
 /verdicts.json
@@ -31,3 +31,7 @@ results/local_maf/*/
 
 experiments/explore_object_centric/
 results/judge/hybrid/
+
+# Markdown stays local, except the front page
+*.md
+!/README.md

@@ -80,8 +80,8 @@ The first run passes. The second reports success, but the agent answered
 before retrieving, so conformance flags a `precedence`, a `forbidden_after` and
 an `end_activities` violation: the failure an output-only check cannot see.
 
-[`USAGE.md`](USAGE.md) is the full guide: every command, the reference-model
-format, object rules, OpenTelemetry, and how to add a source.
+`python -m agentpm.cli --help` lists every command, and
+`python -m agentpm.cli <command> --help` its options.
 
 ### As a Python package
 
@@ -185,14 +185,12 @@ agent-pm-pipeline/
 │   ├── local_agents/   the Magentic-One harness that records the own corpus
 │   └── otel_capture/   an OTLP/JSON collector and the Claude Code capture suite
 ├── results/          every output
-├── USAGE.md          the full guide
 ├── CITATION.cff
 └── LICENSE
 ```
 
-[`experiments/README.md`](experiments/README.md) lists every script, what it
-writes and which section of the thesis uses it, and how to regenerate everything.
-[`results/README.md`](results/README.md) says what each result file is.
+Every script in `experiments/` says at the top what it does and which file it
+writes.
 
 ## Main results
 
@@ -230,12 +228,12 @@ full picture.
 |---|---|---|
 | [τ²-bench](https://github.com/sierra-research/tau2-bench) | the airline file of the Claude Opus 4.5 submission, in `examples/demos/`; the rest via `experiments/mirror_tau.py` | MIT |
 | [AgentHallu](https://github.com/liuxuannan/AgentHallu) | the 94 Magentic-One runs, in `examples/demos/` | CC BY 4.0 |
-| harness runs, OpenTelemetry captures, event logs, verdicts, Judge outputs | `results/` | CC BY 4.0 (see `results/LICENSE.md`) |
+| harness runs, OpenTelemetry captures, event logs, verdicts, Judge outputs | `results/` | CC BY 4.0 (see `results/LICENSE.txt`) |
 
 The code is MIT licensed (see `LICENSE`), and the data this repository adds,
-in `results/`, is licensed CC BY 4.0 (see `results/LICENSE.md`). Third-party
-data keep their own licence; `examples/demos/README.md` and `results/README.md`
-give the attribution. pm4py, used by the experiments only, is AGPL-3.0 and is
+in `results/`, is licensed CC BY 4.0 (see `results/LICENSE.txt`). Third-party
+data keep their own licence; `examples/demos/ATTRIBUTION.txt` and
+`results/LICENSE.txt` give the attribution. pm4py, used by the experiments only, is AGPL-3.0 and is
 installed separately.
 
 ### Using the data without the code

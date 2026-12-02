@@ -1,0 +1,39 @@
+seed 42: default 7d5e16e2, again 7d5e16e2
+  {"temperature": 0.0}                     a23edad7
+  {"temperature": 0.5}                     d1ae31ef
+  {"temperature": 0.7}                     90285e1e
+  {"temperature": 0.9}                     67655022
+  {"temperature": 0.95}                    7d5e16e2  = default
+  {"temperature": 1.0}                     7d5e16e2  = default
+  {"temperature": 1.05}                    71e97f05
+  {"temperature": 1.2}                     0162efdd
+  {"top_p": 0.9}                           58889479
+  {"top_p": 0.95}                          7d5e16e2  = default
+  {"top_p": 0.99}                          1a744d5f
+  {"temperature": 1.0, "top_p": 0.95}      7d5e16e2  = default
+seed 7: default 36027456, again 36027456
+  {"temperature": 0.0}                     5debdc58
+  {"temperature": 0.5}                     c30238a9
+  {"temperature": 0.7}                     84ca6923
+  {"temperature": 0.9}                     77867c15
+  {"temperature": 0.95}                    6d924b23
+  {"temperature": 1.0}                     36027456  = default
+  {"temperature": 1.05}                    ef4aff3e
+  {"temperature": 1.2}                     ac1c478a
+  {"top_p": 0.9}                           6ef6ab09
+  {"top_p": 0.95}                          36027456  = default
+  {"top_p": 0.99}                          1c9a38b7
+  {"temperature": 1.0, "top_p": 0.95}      36027456  = default
+seed 1234: default 8c10ca5b, again 8c10ca5b
+  {"temperature": 0.0}                     f1a19e6a
+  {"temperature": 0.5}                     fd52d4ec
+  {"temperature": 0.7}                     ed9ee42f
+  {"temperature": 0.9}                     65b5e292
+  {"temperature": 0.95}                    3e0023aa
+  {"temperature": 1.0}                     8c10ca5b  = default
+  {"temperature": 1.05}                    88379510
+  {"temperature": 1.2}                     f5844238
+  {"top_p": 0.9}                           56e19a01
+  {"top_p": 0.95}                          8c10ca5b  = default
+  {"top_p": 0.99}                          8c82104d
+  {"temperature": 1.0, "top_p": 0.95}      8c10ca5b  = default

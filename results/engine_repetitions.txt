@@ -1,0 +1,26 @@
+=== airline, Claude Opus 4.5
+  repetition  1: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  2: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  3: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  4: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  5: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  6: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  7: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  8: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition  9: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  repetition 10: 172 runs, 16 flags, SHA-256 fabcb783d233a982fce153595656932de89a830a7c851467f8824a55d0f19db8
+  10 repetitions give 1 distinct verdict hash(es)
+
+=== retail, Claude Opus 4.5
+  repetition  1: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  2: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  3: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  4: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  5: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  6: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  7: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  8: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition  9: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  repetition 10: 448 runs, 66 flags, SHA-256 8fc2a1de004981cf7fd4fac59cd3a0885d05cd76ac5413a752ddc41345b0ec68
+  10 repetitions give 1 distinct verdict hash(es)
+
