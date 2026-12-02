@@ -27,7 +27,7 @@ git clone https://github.com/NLFloris/agent-pm-pipeline.git
 cd agent-pm-pipeline
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[pm,dev]"
-pytest -q                                   # 79 passed
+pytest -q                                   # 91 passed
 ```
 
 For the pictures, also install the Graphviz binary (`brew install graphviz` on
